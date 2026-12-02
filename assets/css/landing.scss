@@ -1220,7 +1220,8 @@
 }
 
 .cc-invite figcaption {
-  display: inline-flex;
+  display: flex;
+  justify-content: center;
   align-items: center;
   gap: 6px;
   margin-top: 20px;
