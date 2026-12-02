@@ -593,7 +593,7 @@
     </div>
     <p class="cc-general" data-reveal>{{ co.general_html }}</p>
 
-    <div class="cc-meetup">
+    <div class="cc-meetup{% unless site.show_meetups %} cc-meetup--solo{% endunless %}">
       {%- if site.show_meetups %}
       <div class="cc-meetup-card" data-reveal>
         <p class="cc-eyebrow"><span class="cc-live-dot"></span>{{ c.community.meetup_title }}</p>

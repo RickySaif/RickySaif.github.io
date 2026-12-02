@@ -1161,6 +1161,15 @@
   margin-top: 64px;
 }
 
+/* No meetup card: the WhatsApp invite stands alone, centred. */
+.cc-meetup.cc-meetup--solo {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  .cc-invite { margin-inline: auto; }
+  figcaption { justify-content: center; }
+}
+
 .cc-meetup-card {
   position: relative;
   overflow: hidden;
