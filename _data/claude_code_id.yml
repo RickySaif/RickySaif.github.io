@@ -179,7 +179,7 @@ id:
         title: "Jelaskan, lalu Agen AI yang mengerjakan"
         text: "Anda fokus pada masalahnya. AI yang mengerjakan."
     what_title: "Apa itu Agen AI?"
-    what_text: "Agen AI adalah AI yang bekerja langsung di komputer Anda secara mandiri. Anda cukup menjelaskan apa yang Anda mau dalam bahasa sehari-hari. Bahasa Indonesia juga bisa."
+    what_text: "Agen AI = robot di dalam komputer. Karena agen AI bisa bekerja langsung di komputer Anda secara mandiri, membuat file-file atau aplikasi-aplikasi yang Anda minta -- bahkan bisa menjalankan browser sendiri. Tidak rumit sama sekali, karena Anda cukup menjelaskan apa yang Anda mau dalam bahasa sehari-hari. Bahasa Indonesia jalanan pun AI-nya paham."
     loop:
       - "Anda menjelaskan tujuannya"
       - "AI membuat file, menulis kode, mengolah data"
