@@ -2,24 +2,6 @@
 # One block per language; both blocks have the same keys. Values ending in
 # _html may contain markup. Meetup dates and places come from _data/events.yml.
 
-# The Development track's groups in the WhatsApp community, in order. These
-# are the groups' real names, so they are the same in both languages.
-d_track:
-  - "D-00 Start Here"
-  - "D-01 Why Claude Code"
-  - "D-02 Setup"
-  - "D-03 Terminal 101"
-  - "D-04 First App"
-  - "D-05 CLAUDE.md"
-  - "D-06 Git & GitHub"
-  - "D-07 Supabase"
-  - "D-08 Google Login"
-  - "D-09 E2E Testing"
-  - "D-10 Bug Hunting"
-  - "D-11 Publish"
-  - "D-12 Analytics"
-  - "D-13 Observability"
-
 id:
   hero:
     label: "Komunitas AI (Agentic Indonesia)"
@@ -100,7 +82,7 @@ id:
     features:
       - icon: book
         title: "Tutorial langkah demi langkah"
-        text: "Satu langkah, satu grup. Mulai dari nol, ikuti urutannya."
+        text: "Satu jalur, satu grup, satu panduan. Mulai dari nol, ikuti urutannya."
       - icon: chat
         title: "Tanya di tempat yang tepat"
         text: "Mentok di satu langkah? Tanya di grup langkah itu. Siapa pun boleh jawab."
@@ -108,30 +90,44 @@ id:
         title: "Meetup online mingguan"
         text: "Ketemu lewat online, tanya apa saja, dan lihat live demo."
     course:
-      title: "Satu langkah, satu grup, dibimbing pelan-pelan"
-      intro: "Tutorialnya dibagi ke beberapa grup yang berurutan. Tiap grup punya petunjuk di bio grupnya: langkah yang perlu Anda ikuti. Pertanyaan soal satu langkah tetap di grup langkah itu, jadi tidak tenggelam di obrolan lain."
+      title: "Satu jalur, satu grup, dibimbing pelan-pelan"
+      intro: "Tutorialnya dibagi per jalur, satu grup untuk satu jalur. Panduan lengkapnya ada di dokumen Google Docs yang tertaut di bio grup. Pertanyaan soal satu langkah tetap di grup jalur itu, jadi tidak tenggelam di obrolan lain."
       howto_title: "Cara pakainya"
       howto:
-        - "Masuk grup sesuai urutan"
-        - "Buka bio grup, lalu ikuti langkahnya"
+        - "Masuk grup jalurmu, mulai dari Static Web Dev"
+        - "Buka bio grup, lalu ikuti panduan di dokumennya"
         - "Mentok? Tanya di grup itu. Siapa pun boleh jawab."
       chip: "Tidak ada pertanyaan bodoh"
-      groups_alt: "Daftar grup di komunitas WhatsApp Agentic Indonesia, dari P-00 Setup sampai D-00 Start Here"
-      lesson_label: "Bio grup"
-      lesson_alt: "Bio grup D-04 First App: langkah membuat aplikasi pertama dengan Claude Code"
+      groups_alt: "Daftar grup di komunitas WhatsApp Agentic Indonesia: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev, dan Static Web Dev"
+      lesson_label: "Panduan Google Docs"
+      lesson_alt: "Panduan grup Static Web Dev, bagian First App: langkah membuat aplikasi pertama dengan Claude Code"
       tracks_title: "Empat jalur, pilih sesuai kebutuhan"
       tracks:
         - code: D
           name: "Development"
-          text: "Bikin aplikasi. 14 grup berurutan, dari nol sampai aplikasinya online dan terpantau."
+          text: "Bikin aplikasi, dari nol sampai online dan terpantau. Ikuti dua grupnya berurutan."
+          steps:
+            - icon: static-web-dev
+              abbr: SWD
+              name: "Static Web Dev"
+              text: "Dari folder kosong sampai aplikasimu bisa dibuka lewat link."
+              topics: ["Setup", "Aplikasi pertama", "CLAUDE.md", "Git & GitHub", "Publish", "GitHub Pages"]
+            - icon: dynamic-web-dev
+              abbr: DWD
+              name: "Dynamic Web Dev"
+              text: "Tambah database, login, pengetesan, dan pemantauan."
+              topics: ["Supabase", "Login Google", "E2E testing", "Bug hunting", "Analytics", "Observability"]
         - code: V
           name: "Video Production"
+          icon: video-production
           text: "Bikin video dengan Agen AI."
         - code: M
           name: "Marketing"
+          icon: marketing
           text: "Agen AI untuk kerja pemasaran."
         - code: P
           name: "Paper Works"
+          icon: paper-works
           text: "Dokumen dan kerjaan kantor."
       start_label: "Mulai dari grup"
       general_html: "Ada juga grup umum: <strong>Ngobrol</strong> untuk diskusi bebas, <strong>Member Showcase</strong> untuk karya anggota, dan <strong>Kopdar</strong> untuk info &amp; dokumentasi pertemuan. Boleh jualan, tapi lewat fitur <strong>Member Tag</strong>: makin aktif &amp; kontributif, makin lancar jualan di komunitas ini."
@@ -469,7 +465,7 @@ en:
     features:
       - icon: book
         title: "A step-by-step tutorial"
-        text: "One step, one group. Start from zero and follow the order."
+        text: "One track, one group, one guide. Start from zero and follow the order."
       - icon: chat
         title: "Ask in the right place"
         text: "Stuck on a step? Ask in that step's group. Anyone can answer."
@@ -477,30 +473,44 @@ en:
         title: "Weekly online meetups"
         text: "Meet online, ask anything, and watch a live demo."
     course:
-      title: "One step, one group, guided at your own pace"
-      intro: "The tutorial is split across groups, in order. Each group has its instructions in the group bio: the step to follow. Questions about a step stay in that step's group, so they don't get lost in other chat. The lessons are written in Indonesian."
+      title: "One track, one group, guided at your own pace"
+      intro: "The tutorial is split by track, one group per track. The full guide is a Google Docs document linked in the group bio. Questions about a step stay in that track's group, so they don't get lost in other chat. The guides are written in Indonesian."
       howto_title: "How it works"
       howto:
-        - "Join the groups in order"
-        - "Open the group bio and follow the steps"
+        - "Join your track's group, starting with Static Web Dev"
+        - "Open the group bio and follow the guide in its document"
         - "Stuck? Ask in that group. Anyone can answer."
       chip: "There are no stupid questions"
-      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp community, from P-00 Setup to D-00 Start Here"
-      lesson_label: "Group bio"
-      lesson_alt: "The D-04 First App group bio: the steps to build a first app with Claude Code, in Indonesian"
-      tracks_title: "Four tracks, pick the one you need"
+      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp community: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev and Static Web Dev"
+      lesson_label: "Google Docs guide"
+      lesson_alt: "The Static Web Dev group guide, First App section: the steps to build a first app with Claude Code, in Indonesian"
+      tracks_title: "Four tracks. Pick the one you need."
       tracks:
         - code: D
           name: "Development"
-          text: "Build apps. 14 groups in order, from zero to an app that is live and monitored."
+          text: "Build apps, from zero to live and monitored. Follow the two groups in order."
+          steps:
+            - icon: static-web-dev
+              abbr: SWD
+              name: "Static Web Dev"
+              text: "From an empty folder to an app anyone can open with a link."
+              topics: ["Setup", "First app", "CLAUDE.md", "Git & GitHub", "Publish", "GitHub Pages"]
+            - icon: dynamic-web-dev
+              abbr: DWD
+              name: "Dynamic Web Dev"
+              text: "Add a database, login, testing and monitoring."
+              topics: ["Supabase", "Google login", "E2E testing", "Bug hunting", "Analytics", "Observability"]
         - code: V
           name: "Video Production"
+          icon: video-production
           text: "Make videos with an AI Agent."
         - code: M
           name: "Marketing"
+          icon: marketing
           text: "AI Agents for marketing work."
         - code: P
           name: "Paper Works"
+          icon: paper-works
           text: "Documents and office work."
       start_label: "Start with"
       general_html: "There are general groups too: <strong>Ngobrol</strong> for open chat, <strong>Member Showcase</strong> for members' work, and <strong>Kopdar</strong> for meetup info &amp; documentation. Selling is welcome, but through the <strong>Member Tag</strong> feature: the more active and helpful you are, the better you'll sell in this community."
