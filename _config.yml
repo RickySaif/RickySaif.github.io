@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Ricky Saif
-email: rizky.syaiful@gmail.com
+email: ricky.saif@proton.me
 description: >- # this means to ignore newlines until "baseurl:"
   CEO's Partner in the AI Era. Free AI tools and online sessions that grow sales and revenue.
 baseurl: "" # the subpath of your site, e.g. /blog
