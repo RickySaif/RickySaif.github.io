@@ -45,9 +45,11 @@
       <p class="cc-lead" data-reveal style="--d:2">{{ c.hero.lead }}</p>
       <div class="cc-actions" data-reveal style="--d:3">
         <a class="cc-btn cc-btn--warm" href="{{ site.claude_code_wa_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="chat" size=20 %}{{ c.hero.cta_wa }}</a>
+        {%- if site.show_meetups %}
         <a class="cc-btn cc-btn--ghost" {{ meetup_attrs }}>{{ c.hero.cta_meetup }}{% include cc-icon.html name="arrow" size=18 %}</a>
+        {%- endif %}
       </div>
-      {%- if next %}
+      {%- if next and site.show_meetups %}
       <div class="cc-hero-next" data-events="upcoming" data-reveal style="--d:4">
         <a href="/events/" data-event-end="{{ next.date | date: "%Y-%m-%d" }}T{{ next.end }}:00+07:00">
           {% include cc-icon.html name="calendar" size=18 %}
@@ -490,6 +492,7 @@
 
     <div class="cc-features">
       {%- for f in c.community.features %}
+      {%- if f.icon == "pin" and site.show_meetups != true %}{% continue %}{% endif %}
       <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
         <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
         <h3>{{ f.title }}</h3>
@@ -591,11 +594,13 @@
     <p class="cc-general" data-reveal>{{ co.general_html }}</p>
 
     <div class="cc-meetup">
+      {%- if site.show_meetups %}
       <div class="cc-meetup-card" data-reveal>
         <p class="cc-eyebrow"><span class="cc-live-dot"></span>{{ c.community.meetup_title }}</p>
         {% include events-list.html which="upcoming" next=true %}
         <a class="cc-link" href="/events/">{{ c.community.meetup_more }} {% include cc-icon.html name="arrow" size=16 %}</a>
       </div>
+      {%- endif %}
       <figure class="cc-invite" data-reveal style="--d:2">
         <a class="cc-invite-phone" href="{{ site.claude_code_wa_url }}" target="_blank" rel="noopener">
           <img src="{{ img }}whatsapp-group-invite.png?v=2" alt="{{ c.community.invite_alt }}" width="380" height="375" loading="lazy">
@@ -673,9 +678,11 @@
     <p class="cc-lead" data-reveal style="--d:1">{{ c.final.lead }}</p>
     <div class="cc-actions cc-actions--center" data-reveal style="--d:2">
       <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ site.claude_code_wa_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="chat" size=20 %}{{ c.final.cta_wa }}</a>
+      {%- if site.show_meetups %}
       <a class="cc-btn cc-btn--ghost cc-btn--lg" {{ meetup_attrs }}>{{ c.final.cta_meetup }}{% include cc-icon.html name="arrow" size=18 %}</a>
+      {%- endif %}
     </div>
-    {%- if next %}
+    {%- if next and site.show_meetups %}
     <div class="cc-hero-next cc-hero-next--center" data-events="upcoming" data-reveal style="--d:3">
       <a href="/events/" data-event-end="{{ next.date | date: "%Y-%m-%d" }}T{{ next.end }}:00+07:00">
         {% include cc-icon.html name="pin" size=18 %}
@@ -683,7 +690,9 @@
       </a>
     </div>
     {%- endif %}
+    {%- if site.show_meetups %}
     <p class="cc-small" data-reveal style="--d:4">{{ c.final.small }}</p>
+    {%- endif %}
   </div>
 </section>
 
