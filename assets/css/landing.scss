@@ -290,6 +290,16 @@
   align-items: center;
 }
 
+/* Hero pill with the Padepokan AI avatar at its left edge. */
+.cc .cc-badge.cc-badge--avatar { padding-left: 4px; }
+.cc-badge-avatar {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  margin: 0 !important;
+  flex: none;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .12);
+}
+
 .cc .cc-badge {
   display: inline-flex;
   align-items: center;

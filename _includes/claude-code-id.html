@@ -40,7 +40,7 @@
   </div>
   <div class="cc-container cc-hero-grid">
     <div class="cc-hero-copy">
-      <p class="cc-badge" data-reveal style="--d:0">{{ c.hero.label }}</p>
+      <p class="cc-badge cc-badge--avatar" data-reveal style="--d:0"><img class="cc-badge-avatar" src="{{ img }}padepokan-avatar.jpg" alt="" width="32" height="32">{{ c.hero.label }}</p>
       <h1 data-reveal style="--d:1">{{ c.hero.title_html }}</h1>
       <p class="cc-lead" data-reveal style="--d:2">{{ c.hero.lead }}</p>
       <div class="cc-actions" data-reveal style="--d:3">
@@ -603,7 +603,7 @@
       {%- endif %}
       <figure class="cc-invite" data-reveal style="--d:2">
         <a class="cc-invite-phone" href="{{ site.claude_code_wa_url }}" target="_blank" rel="noopener">
-          <img src="{{ img }}whatsapp-group-invite.png?v=2" alt="{{ c.community.invite_alt }}" width="380" height="375" loading="lazy">
+          <img src="{{ img }}whatsapp-group-invite.png?v=3" alt="{{ c.community.invite_alt }}" width="380" height="375" loading="lazy">
         </a>
         <figcaption>{% include cc-icon.html name="arrow" size=14 %}{{ c.community.invite_caption }}</figcaption>
       </figure>
