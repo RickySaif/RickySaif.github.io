@@ -4,7 +4,7 @@
 
 id:
   hero:
-    label: "Komunitas AI (Agentic Indonesia)"
+    label: "Padepokan AI (Agentic Indonesia)"
     title_html: 'In This Economy, Ga Mau Memecat/Dipecat? <span class="cc-grad">Ini Solusinya</span>'
     lead: "Ada superpower baru bernama Agen AI. Dia bisa tingkatkan pemasukan. Proses juga jadi lebih cepat, hemat, dan efisien. Bisa dipakai oleh siapa saja. Artinya, kalau menunda-nunda belajar superpower ini... ya sudah pasti ketinggalan, apalagi in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia adalah grup WhatsApp gratis berisi tutorial langkah-demi-langkah dan meetup online setiap minggu.<br><span class='cc-lead-gap'></span>Jangan sampai kompetitor-kompetitor kamu belajar duluan."
     cta_wa: "Gabung grup WhatsApp"
@@ -77,8 +77,8 @@ id:
           trend_label: "Tren Instagram"
           trends: ["Reels pendek", "Carousel"]
   community:
-    title: "Satu komunitas, tiga hal yang Anda dapat"
-    intro: "Agentic Indonesia adalah komunitas WhatsApp untuk siapa saja yang ingin mulai belajar Agen AI. Gratis, dan tidak perlu bisa coding dulu."
+    title: "Satu padepokan, tiga hal yang Anda dapat"
+    intro: "Agentic Indonesia adalah padepokan WhatsApp untuk siapa saja yang ingin mulai belajar Agen AI. Gratis, dan tidak perlu bisa coding dulu."
     features:
       - icon: book
         title: "Tutorial langkah demi langkah"
@@ -98,7 +98,7 @@ id:
         - "Buka bio grup, lalu ikuti panduan di dokumennya"
         - "Mentok? Tanya di grup itu. Siapa pun boleh jawab."
       chip: "Tidak ada pertanyaan bodoh"
-      groups_alt: "Daftar grup di komunitas WhatsApp Agentic Indonesia: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev, dan Static Web Dev"
+      groups_alt: "Daftar grup di padepokan WhatsApp Agentic Indonesia: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev, dan Static Web Dev"
       lesson_label: "Panduan Google Docs"
       lesson_alt: "Panduan grup Static Web Dev, bagian First App: langkah membuat aplikasi pertama dengan Claude Code"
       tracks_title: "Empat jalur, pilih sesuai kebutuhan"
@@ -130,7 +130,7 @@ id:
           icon: paper-works
           text: "Dokumen dan kerjaan kantor."
       start_label: "Mulai dari grup"
-      general_html: "Ada juga grup umum: <strong>Ngobrol</strong> untuk diskusi bebas, <strong>Member Showcase</strong> untuk karya anggota, dan <strong>Kopdar</strong> untuk info &amp; dokumentasi pertemuan. Boleh jualan, tapi lewat fitur <strong>Member Tag</strong>: makin aktif &amp; kontributif, makin lancar jualan di komunitas ini."
+      general_html: "Ada juga grup umum: <strong>Ngobrol</strong> untuk diskusi bebas, <strong>Member Showcase</strong> untuk karya anggota, dan <strong>Kopdar</strong> untuk info &amp; dokumentasi pertemuan. Boleh jualan, tapi lewat fitur <strong>Member Tag</strong>: makin aktif &amp; kontributif, makin lancar jualan di padepokan ini."
     meetup_title: "Meetup online berikutnya"
     meetup_more: "Lihat semua acara"
     invite_alt: "Undangan grup WhatsApp Agentic Indonesia"
