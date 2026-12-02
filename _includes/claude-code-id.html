@@ -460,7 +460,7 @@
     </div>
 
     {%- comment -%} Inside the community: screenshots from the real WhatsApp
-      community (group list, and the group bio of D-04). {%- endcomment -%}
+      community (the group list, and the guide of the Static Web Dev group). {%- endcomment -%}
     {%- assign co = c.community.course %}
     <div class="cc-course">
       <div class="cc-course-copy" data-reveal>
@@ -482,32 +482,33 @@
         </figure>
         <figure class="cc-wa-lesson" data-reveal style="--d:2" role="img" aria-label="{{ co.lesson_alt }}">
           <figcaption class="cc-wa-lesson-head">
-            <span class="cc-wa-badge" aria-hidden="true">D-04</span>
-            <span><strong>D-04 First App</strong><small>{% include cc-icon.html name="file" size=12 %}{{ co.lesson_label }}</small></span>
+            <span class="cc-wa-badge" aria-hidden="true">SWD</span>
+            <span><strong>Static Web Dev</strong><small>{% include cc-icon.html name="file" size=12 %}{{ co.lesson_label }}</small></span>
           </figcaption>
-          {%- comment -%} The group bio as live text (the lessons are written in Indonesian). It scrolls by itself like the group list. {%- endcomment -%}
+          {%- comment -%} The guide as live text (the guides are written in Indonesian). It scrolls by itself like the group list. {%- endcomment -%}
           <div class="cc-wa-bio" aria-hidden="true">
             <div class="cc-wa-bio-text">
-              <p><strong>READ ME first</strong><br><strong>Bikin aplikasi pertama</strong></p>
+              <p><strong>First App</strong><br><strong>Bikin aplikasi pertamamu</strong></p>
+              <p>Gak perlu bisa coding. Kamu jelasin maunya apa, Claude yang bikin, kamu coba hasilnya di browser.</p>
               <ol>
-                <li>Bikin folder kosong, masuk, jalanin <code>claude</code></li>
-                <li>Minta yang jelas. Contoh:<br><em>"Bikinin halaman web to-do list sederhana pakai HTML, CSS, JavaScript. Tampilannya rapi dan enak dipakai di HP."</em></li>
-                <li>Plan mode: tekan Shift+Tab sampai muncul "plan mode". Claude bikin rencana dulu tanpa ngubah file. Baca, kalau cocok baru setujui.</li>
-                <li>Buka hasilnya di browser, coba pakai.</li>
+                <li>Bikin folder baru di Documents, misal: <code>app-pertama</code></li>
+                <li>Di Claude (tab Code), pilih folder itu lewat Open folder…</li>
+                <li>Ganti ke mode Plan. Claude bikin rencana dulu tanpa ngubah file. Baca, kalau cocok baru setujui.</li>
+                <li>Ketik permintaanmu. Contoh:<br><em>"Bikinin halaman web to-do list sederhana pakai HTML, CSS, JavaScript biasa. Tampilannya rapi dan enak dipakai di HP."</em></li>
+                <li>Buka <code>index.html</code> di browser, coba pakai.</li>
               </ol>
-              <p>Biar prompt-nya enak:</p>
+              <p>Prompt yang enak:</p>
               <ul>
                 <li>Bilang tujuannya, jangan cuma "bikinin app"</li>
-                <li>Sebut batasannya (teknologi, tampilan)</li>
+                <li>Sebut batasan (tampilan, bahasa, buat siapa)</li>
                 <li>Minta yang kecil dulu, tambah pelan-pelan</li>
               </ul>
-              <p>Kalau error atau hasilnya aneh:</p>
+              <p>Kalau error atau aneh:</p>
               <ul>
                 <li>Copy pesan error, tempel ke Claude, suruh benerin</li>
-                <li>Tekan Esc buat nyetop Claude kalau arahnya salah</li>
-                <li><code>/clear</code> buat mulai percakapan baru</li>
+                <li>Klik Stop kalau arahnya salah. Mau mulai bersih? Klik + New</li>
               </ul>
-              <p>Aplikasinya udah jalan di browser? Lanjut ke grup D-05.</p>
+              <p>Udah jalan di browser? Lanjut ke bagian berikutnya: CLAUDE.md.</p>
             </div>
           </div>
         </figure>
@@ -520,19 +521,30 @@
       {%- for t in co.tracks %}
       <article class="cc-track cc-track--{{ t.code | downcase }}" data-reveal style="--d:{{ forloop.index0 }}">
         <div class="cc-track-info">
-          <span class="cc-track-code" aria-hidden="true">{{ t.code }}</span>
+          {%- if t.icon %}
+          <img class="cc-track-icon" src="{{ img }}groups/{{ t.icon }}.svg" alt="" width="64" height="64" loading="lazy">
+          {%- endif %}
           <h4>{{ t.name }}</h4>
           <p>{{ t.text }}</p>
         </div>
-        {%- if t.code == "D" %}
-        <ol class="cc-track-steps">
-          {%- for g in site.data.claude_code_id.d_track %}
-          {%- assign g_code = g | split: " " | first %}
-          <li><span>{{ g_code }}</span>{{ g | remove_first: g_code | strip }}</li>
+        {%- if t.steps %}
+        {%- comment -%} Development is a journey of two groups: each step shows its own group icon and what its guide covers. {%- endcomment %}
+        <ol class="cc-journey">
+          {%- for s in t.steps %}
+          <li class="cc-journey-step">
+            <img class="cc-journey-icon" src="{{ img }}groups/{{ s.icon }}.svg" alt="" width="64" height="64" loading="lazy">
+            <div>
+              <strong class="cc-journey-name">{{ s.name }}</strong>
+              <p class="cc-journey-text">{{ s.text }}</p>
+              <ul class="cc-topics">
+                {%- for tp in s.topics %}<li>{{ tp }}</li>{% endfor %}
+              </ul>
+            </div>
+          </li>
           {%- endfor %}
         </ol>
         {%- else %}
-        <p class="cc-track-start">{{ co.start_label }} <strong>{{ t.code }}-00 Setup</strong></p>
+        <p class="cc-track-start">{{ co.start_label }} <strong>{{ t.name }}</strong></p>
         {%- endif %}
       </article>
       {%- endfor %}

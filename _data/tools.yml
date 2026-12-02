@@ -27,8 +27,8 @@
     src: "/assets/video/servicerr-demo.mp4"
     poster: "/assets/video/servicerr-demo-poster.jpg"
   summary:
-    en: "Customer Servicerr is your own AI customer service for WhatsApp chats, with Tokopedia and Shopee (experimental). It runs on your computer with your own Claude, so there are no per-chat fees. It answers in your shop's voice, hands the hard ones to you, and writes down everything it does. Start in Draft mode, approve each reply, and switch to Auto when you trust it."
-    id: "Customer Servicerr adalah customer service AI milik kamu sendiri untuk chat WhatsApp, plus Tokopedia dan Shopee (masih eksperimental). Jalan di komputer kamu dengan Claude kamu sendiri, jadi tanpa biaya per chat. Dia menjawab dengan gaya bicara tokomu, menyerahkan chat yang sulit ke kamu, dan mencatat semua yang dia lakukan. Mulai dari mode Draft, setujui tiap balasan, lalu pindah ke Auto kalau sudah percaya."
+    en: "Customer Servicerr is your own AI customer service for one WhatsApp number. Claude interviews you about your shop once, then answers customers in your shop's voice and hands the hard ones to you. It runs on your computer with your own Claude, so there are no per-chat fees. Start in Draft mode, approve each reply with one click, and switch to Auto when you trust it."
+    id: "Customer Servicerr adalah customer service AI milik kamu sendiri untuk satu nomor WhatsApp. Claude wawancara kamu soal toko sekali, lalu menjawab pelanggan dengan gaya bicara tokomu dan menyerahkan chat yang sulit ke kamu. Jalan di komputer kamu dengan Claude kamu sendiri, jadi tanpa biaya per chat. Mulai dari mode Draft, setujui tiap balasan sekali klik, lalu pindah ke Auto kalau sudah percaya."
 
 - name: "Marketerr"
   lever: profit
@@ -46,8 +46,8 @@
     src: "/assets/video/marketerr-demo.mp4"
     poster: "/assets/video/marketerr-demo-poster.jpg"
   summary:
-    en: "Marketerr helps you find prospective buyers living near your store. Not to push them to buy, but to interact naturally from your personal account. If it clicks, they can become buyers -- or even brand ambassadors who help promote your store to friends nearby."
-    id: "Marketerr bantu kamu menemukan calon pembeli yang tinggal di dekat toko kamu. Bukan untuk disuruh beli, tapi untuk berinteraksi secara alami dengan akun pribadi kamu. Kalau jodoh, mereka bisa jadi pembeli -- atau bahkan brand ambassador yang bantu promosi toko kamu ke teman-teman di sekitarnya."
+    en: "Marketerr finds the Threads and TikTok accounts that keep posting about your neighbourhood, and puts their latest posts on one page. Not to push them to buy, but to interact naturally from your personal account. If it clicks, they can become buyers -- or even brand ambassadors who help promote your store to friends nearby."
+    id: "Marketerr bantu kamu menemukan akun Threads dan TikTok yang rajin posting soal daerah sekitar toko kamu, lalu kumpulkan postingan terbaru mereka di satu halaman. Bukan untuk disuruh beli, tapi untuk berinteraksi secara alami dengan akun pribadi kamu. Kalau jodoh, mereka bisa jadi pembeli -- atau bahkan brand ambassador yang bantu promosi toko kamu ke teman-teman di sekitarnya."
 
 - name: "Scouterr"
   lever: profit
@@ -66,8 +66,8 @@
     poster: "/assets/video/scouterr-demo-poster.jpg"
     landscape: true
   summary:
-    en: "Scouterr gives you a list of people who meet your specifications and have plenty of positive recommendations from their LinkedIn peers. Thousands of profiles scanned. Your company deserves the best people."
-    id: "Scouterr akan memberikan daftar orang-orang yang memenuhi spesifikasi dan juga  mendapatkan banyak rekomendasi positif dari rekan Linkedin mereka. Ribuan profile bisa ditelusuri. Perusahaan kamu layak dapat orang terbaik."
+    en: "Tell Claude about the role, and Scouterr searches LinkedIn, reads each profile, and gives you a ranked list of people who fit, each with the reasons. It never contacts anyone: you do. Your company deserves the best people."
+    id: "Ceritakan perannya ke Claude, lalu Scouterr mencari di LinkedIn, membaca tiap profil, dan memberi daftar orang yang cocok, diurutkan lengkap dengan alasannya. Scouterr tidak pernah menghubungi siapa pun: kamu yang melakukannya. Perusahaan kamu layak dapat orang terbaik."
 
 - name: "BugHunterr"
   lever: cost
