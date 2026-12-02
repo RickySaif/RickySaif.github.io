@@ -37,7 +37,7 @@ whatsapp_channel_url: "https://wa.me/6289678601060?text=Halo%20Mas%20Ricky%2C%20
 whatsapp_channel_url_en: "https://whatsapp.com/channel/0029VbBuAJD2UPBOhpeowq26"
 whatsapp_channel_url_id: "https://whatsapp.com/channel/0029VbA90wsEAKWG14Kij70x"
 
-# Agentic Indonesia community (a WhatsApp group). Used only on /komunitas-ai/ and
+# Agentic Indonesia community (a WhatsApp group). Used only on /padepokan-ai/ and
 # /events/. Kept apart from whatsapp_channel_url on purpose: different audience.
 claude_code_wa_url: "https://wa.me/6289678601060?text=Halo%20Mas%20Ricky%2C%20salam%20kenal.%20Saya%20minat%20gabung%20ke%20grup%20Agentic%20Indonesia"
 
