@@ -11,10 +11,7 @@
     <div class="site-header-main">
       <div class="site-brand">
         <a class="site-title" href="{{ "/" | relative_url }}" aria-label="{{ site.title | escape }}, {{ t.identity }}">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="{{ "/assets/images/brand/rs-lockup-reverse.svg" | relative_url }}">
-            <img class="site-lockup" src="{{ "/assets/images/brand/rs-lockup.svg" | relative_url }}" alt="{{ site.title | escape }}, {{ t.identity }}" width="244" height="50">
-          </picture>
+          {% capture lockup_label %}{{ site.title }}, {{ t.identity }}{% endcapture %}{% include rs-lockup.svg label=lockup_label %}
         </a>
       </div>
 
@@ -53,3 +50,19 @@
     </nav>
   </div>
 </header>
+
+<script>
+/* Header lockup: hide the divider, name and tagline while scrolling down; show them
+   again on scroll up and near the top of the page. */
+(function () {
+  var h = document.querySelector('.site-header'); if (!h) return;
+  var last = window.scrollY, ticking = false;
+  function update() {
+    var y = window.scrollY;
+    if (y < 40 || y < last - 4) h.classList.remove('is-scrolling-down');
+    else if (y > last + 4) h.classList.add('is-scrolling-down');
+    last = y; ticking = false;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+})();
+</script>

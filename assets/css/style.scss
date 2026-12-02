@@ -2203,6 +2203,16 @@ pre, code { background: var(--rs-surface-sunken); border-color: var(--rs-hairlin
 }
 .site-header .site-title { display: inline-flex; align-items: center; line-height: 0; }
 .site-lockup { display: block; height: 46px; width: auto; }
+.site-lockup .lk-ink { fill: #1B2430; }
+.site-lockup .lk-gold { fill: #B8925A; }
+.site-lockup .lk-sub { fill: #5A6370; }
+@media (prefers-color-scheme: dark) {
+  .site-lockup .lk-ink { fill: #FFFFFF; }
+  .site-lockup .lk-sub { fill: #A9B4C4; }
+}
+.site-lockup .lk-words { transition: opacity .35s ease; }
+.site-header.is-scrolling-down .site-lockup .lk-words { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .site-lockup .lk-words { transition: none; } }
 .site-mobile-menu { background: var(--rs-surface); }
 .menu-toggle-button { background: var(--rs-surface); border-radius: var(--rs-radius-sm); }
 
