@@ -393,9 +393,9 @@ id:
 
 en:
   hero:
-    label: "AI Community (Agentic Indonesia)"
+    label: "Padepokan AI (Agentic Indonesia)"
     title_html: 'In This Economy, Don''t Want to Fire or Get Fired? <span class="cc-grad">Here''s the Answer</span>'
-    lead: "There's a new superpower called AI Agents. It can grow your revenue. Work gets faster, cheaper and more efficient too. Anyone can use it. Which means, if you keep putting off learning it... you'll get left behind, especially in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia is a free WhatsApp group with step-by-step tutorials.<br><span class='cc-lead-gap'></span>Don't let your competitors learn it first."
+    lead: "There's a new superpower called AI Agents. It can grow your revenue. Work gets faster, cheaper and more efficient too. Anyone can use it. Which means, if you keep putting off learning it... you'll get left behind, especially in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia is where brave individuals learn to tame AI agents (digital robots, because they live inside your computer), then turn them into income. Step one of training at Padepokan AI: join and stay active in the WhatsApp group. Step two will be shared there.<br><span class='cc-lead-gap'></span>Don't let your competitors learn it first."
     cta_wa: "Join the WhatsApp group"
     cta_meetup: "Register for the online meetup"
     next_label: "Next online meetup"
@@ -463,8 +463,8 @@ en:
           trend_label: "Instagram trends"
           trends: ["Short Reels", "Carousels"]
   community:
-    title: "One community, three things you get"
-    intro: "Agentic Indonesia is a WhatsApp community for anyone who wants to start learning AI Agents. It's free, and you don't need to code first."
+    title: "One padepokan, three things you get"
+    intro: "Padepokan Agentic Indonesia runs a free WhatsApp group for anyone who wants to start learning AI Agents. There are also affordable online classes for those who don't have time to learn on their own."
     features:
       - icon: book
         title: "A step-by-step tutorial"
@@ -487,7 +487,7 @@ en:
         - "Open the group bio and follow the guide in its document"
         - "Stuck? Ask in that group. Anyone can answer."
       chip: "There are no stupid questions"
-      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp community: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev and Static Web Dev"
+      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp padepokan: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev and Static Web Dev"
       lesson_label: "Google Docs guide"
       lesson_alt: "The Static Web Dev group guide, First App section: the steps to build a first app with Claude Code, in Indonesian"
       tracks_title: "Four tracks. Pick the one you need."
@@ -519,7 +519,7 @@ en:
           icon: paper-works
           text: "Documents and office work."
       start_label: "Start with"
-      general_html: "There are general groups too: <strong>Ngobrol</strong> for open chat, <strong>Member Showcase</strong> for members' work, and <strong>Kopdar</strong> for meetup info &amp; documentation. Selling is welcome, but through the <strong>Member Tag</strong> feature: the more active and helpful you are, the better you'll sell in this community."
+      general_html: "There are general groups too: <strong>Ngobrol</strong> for open chat, <strong>Member Showcase</strong> for members' work, and <strong>Kopdar</strong> for meetup info &amp; documentation. Selling is welcome, but through the <strong>Member Tag</strong> feature: the more active and helpful you are, the better you'll sell in this padepokan."
     meetup_title: "Next online meetup"
     meetup_more: "See all events"
     invite_alt: "Agentic Indonesia WhatsApp group invite"
@@ -568,7 +568,7 @@ en:
         title: "Explain it, and an AI Agent does the work"
         text: "You focus on the problem. It does the work."
     what_title: "What is an AI Agent?"
-    what_text: "An AI Agent is an AI that works directly on your computer, on its own. You explain what you want in everyday language. Bahasa Indonesia works too."
+    what_text: "AI Agent = a robot inside your computer. It works directly on your computer, on its own: it creates the files or apps you ask for, and can even drive a browser by itself. Nothing complicated, because you just explain what you want in everyday language. Even street-level Bahasa Indonesia, the AI gets it."
     loop:
       - "You explain the goal"
       - "It creates files, writes code, crunches data"
