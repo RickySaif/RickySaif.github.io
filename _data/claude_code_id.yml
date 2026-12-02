@@ -86,6 +86,9 @@ id:
       - icon: chat
         title: "Tanya di tempat yang tepat"
         text: "Mentok di satu langkah? Tanya di grup langkah itu. Siapa pun boleh jawab."
+      - icon: school
+        title: "Kelas online yang terjangkau"
+        text: "Tidak sempat belajar mandiri? Ikut kelas online. Ada mentor yang menemani langkah demi langkah, dan biayanya terjangkau."
       - icon: pin
         title: "Meetup online mingguan"
         text: "Ketemu lewat online, tanya apa saja, dan lihat live demo."
@@ -469,6 +472,9 @@ en:
       - icon: chat
         title: "Ask in the right place"
         text: "Stuck on a step? Ask in that step's group. Anyone can answer."
+      - icon: school
+        title: "Affordable online classes"
+        text: "No time to learn on your own? Join an online class. A mentor guides you step by step, at an affordable price."
       - icon: pin
         title: "Weekly online meetups"
         text: "Meet online, ask anything, and watch a live demo."
