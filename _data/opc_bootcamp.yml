@@ -13,7 +13,7 @@ id:
   hero:
     badge: "Bootcamp 1 hari · 1 orang, 1 produk"
     title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
-    lead: "Untuk Scrum Master, Project Manager, dan Product Manager. Developer di timmu sudah bekerja dengan agen AI. Jangan sampai kamu jadi satu-satunya yang tidak tahu bagaimana development bisa dipercepat dengan aman. Senin pagi, kamu yang memamerkan produk buatanmu sendiri: sudah di production, dan sudah bisa menerima uang lewat QRIS."
+    lead: "Kamu Scrum Master, Project Manager, atau Product Manager. Ada dua kemungkinan yang sama-sama merugikan kamu: developer kamu sudah pakai agen AI, tapi sengaja ditutupi sebagian agar pekerjaan tidak ditambah banyak, ATAU developer kamu sama sekali belum pernah mencoba agen AI, hanya menggunakan chat AI untuk tanya-tanya. Inti keduanya sama: produktivitas tim kamu belum optimal.<br><span class='cc-lead-gap'></span>Solusinya sederhana. Kamu harus rasakan sendiri kecepatan dan ketepatan agen AI dalam mengembangkan produk. Senin pagi besok, pamerkan aplikasi buatan kamu yang bahkan sudah bisa menerima uang lewat QRIS. Mau tidak mau mereka akan belajar."
     cta_primary: "Daftar sekarang"
     cta_secondary: "Lihat agenda"
     early_html: "Early bird <strong>Rp 3,5 jt</strong> sampai 10 Des 2026"
@@ -54,20 +54,21 @@ id:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Bukti dari lapangan"
-    title: "Pekerjaan yang dulu butuh tim dan berbulan-bulan, kini selesai dalam hitungan jam."
-    items:
-      - stat: "2 jam"
-        name: "Kebun Makna · game belajar Al-Qur'an"
-        text: "Versi pertama dibuat Nurul Bahirah, konsultan pendidikan yang tidak bisa coding, dengan Claude Code."
-        old: "Cara lama: 4–6 bulan, 5 orang digaji (perkiraan kami)."
-      - stat: "38 menit"
-        name: "Scrum: AI Addendum · website 2 bahasa"
-        text: "Website beranimasi dengan blog, dua bahasa, dan kutipan yang dicek ke sumber asli. Waktu kerja Claude, dari brief sampai versi akhir."
-        old: "Tanpa AI: desainer, developer, animator, 2–3 minggu (perkiraan Ricky)."
-      - stat: "100+"
-        name: "Tim growth marketing Anthropic"
-        text: "Variasi desain iklan dicetak otomatis oleh sub-agen dan plugin Figma, dari ratusan iklan yang dianalisis dalam hitungan menit."
-        old: "Pelakunya bukan tim programmer. Sumber: claude.com"
+    title: "Nurul tidak bisa coding. Versi pertama aplikasinya jadi dalam 2 jam."
+    img_alt: "Kebun Makna: game berkebun untuk belajar arti Al-Qur'an"
+    img_caption: "Kebun Makna, versi pertama. Dibuat dengan Claude Code."
+    intro: "Nurul Bahirah, konsultan pendidikan, ingin mengajarkan makna Al-Qur'an ke anaknya. Dengan agen AI, ia membuat Kebun Makna: game berkebun untuk belajar arti kata demi kata surat-surat pendek Juz 30."
+    features:
+      - { icon: book, title: "10 surat, An-Nas sampai Al-Fil", text: "Setiap kata punya arti dan audio bacaannya sendiri." }
+      - { icon: mic, title: "Bacaan diperiksa di HP", text: "Anak membaca ayat dengan suaranya sendiri, lalu aplikasinya memeriksa." }
+      - { icon: spark, title: "Belajar sambil bermain", text: "Anak menolong warga desa dan mendapat Koin Makna setiap kali memahami arti ayat." }
+    compare_title: "Kalau dibuat dengan cara lama"
+    ai_label: "Dengan agen AI"
+    ai_value: "2 jam · 1 orang"
+    before_label: "Sebelum ada AI"
+    before_value: "4–6 bulan · 5 orang"
+    compare_note: "Game designer, ilustrator, dua programmer (satu khusus pengenalan suara), dan penguji. Angka sebelum ada AI adalah perkiraan kami."
+    lesson: "Kalau satu orang yang tidak bisa coding bisa sejauh ini dalam 2 jam, bayangkan tim developer kamu."
   agenda:
     eyebrow: "Satu hari, satu aplikasi"
     title: "Dari ide di kepala sampai produk di production, dengan pengaman yang kamu pahami."
@@ -131,7 +132,7 @@ en:
   hero:
     badge: "1-day bootcamp · 1 person, 1 product"
     title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
-    lead: "For Scrum Masters, Project Managers and Product Managers. The developers on your team already work with AI agents. Don't be the one person who doesn't know how development can be safely sped up. On Monday morning, you're the one showing off a product you built yourself: in production, and already taking money by QRIS."
+    lead: "You're a Scrum Master, Project Manager or Product Manager. There are two possibilities, and both cost you: your developers already use AI agents but quietly hide part of it so they don't get handed more work, OR your developers have never tried an AI agent at all and only use chat AI to ask questions. Either way, the bottom line is the same: your team isn't as productive as it could be.<br><span class='cc-lead-gap'></span>The fix is simple. Feel the speed and precision of AI agents in product development yourself. Next Monday morning, show off an app you built that already takes money by QRIS. Like it or not, they'll start learning."
     cta_primary: "Register now"
     cta_secondary: "See the agenda"
     early_html: "Early bird <strong>Rp 3.5M</strong> until 10 Dec 2026"
@@ -172,20 +173,21 @@ en:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Proof from the field"
-    title: "Work that used to take a team and months now takes hours."
-    items:
-      - stat: "2 hours"
-        name: "Kebun Makna · a Qur'an learning game"
-        text: "The first version was built by Nurul Bahirah, an education consultant who can't code, with Claude Code."
-        old: "The old way: 4–6 months, 5 paid people (our estimate)."
-      - stat: "38 minutes"
-        name: "Scrum: AI Addendum · a bilingual website"
-        text: "An animated website with a blog, two languages, and quotes checked against the originals. Claude's working time, from brief to final version."
-        old: "Without AI: designer, developer, animator, 2–3 weeks (Ricky's estimate)."
-      - stat: "100+"
-        name: "Anthropic's growth marketing team"
-        text: "Ad design variations produced automatically by sub-agents and a Figma plugin, from hundreds of ads analysed in minutes."
-        old: "Not a team of programmers. Source: claude.com"
+    title: "Nurul can't code. The first version of her app took 2 hours."
+    img_alt: "Kebun Makna: a farming game for learning the meaning of the Qur'an"
+    img_caption: "Kebun Makna, first version. Built with Claude Code."
+    intro: "Nurul Bahirah, an education consultant, wanted to teach her child the meaning of the Qur'an. With an AI agent she built Kebun Makna: a farming game for learning the word-by-word meaning of the short surahs of Juz 30."
+    features:
+      - { icon: book, title: "10 surahs, An-Nas to Al-Fil", text: "Every word has its meaning and its own recitation audio." }
+      - { icon: mic, title: "Recitation checked on the phone", text: "The child recites a verse in their own voice, and the app checks it." }
+      - { icon: spark, title: "Learning through play", text: "The child helps villagers and earns Meaning Coins each time they understand a verse." }
+    compare_title: "Built the old way"
+    ai_label: "With an AI agent"
+    ai_value: "2 hours · 1 person"
+    before_label: "Before AI"
+    before_value: "4–6 months · 5 people"
+    compare_note: "A game designer, an illustrator, two programmers (one just for speech recognition) and a tester. The before-AI figure is our estimate."
+    lesson: "If one person who can't code gets this far in 2 hours, imagine your development team."
   agenda:
     eyebrow: "One day, one app"
     title: "From an idea in your head to a product in production, with safeguards you understand."

@@ -84,7 +84,7 @@
 /* Proof */
 .opc-proof { display: grid; gap: 18px; }
 .opc-proof-card {
-  padding: 30px 26px; border: 1px solid var(--rs-hairline); border-radius: 24px; background: var(--rs-bg, #fff);
+  padding: 30px 26px; border: 1px solid var(--rs-hairline); border-radius: 24px; background: var(--rs-surface);
   h3 { margin: 6px 0 10px !important; font-size: 19px !important; }
   p { margin: 0 !important; }
 }
@@ -131,14 +131,14 @@
 /* Price */
 .opc-prices { display: grid; gap: 18px; max-width: 820px; }
 .opc-price {
-  padding: 32px 28px; border: 1px solid var(--rs-hairline); border-radius: 26px; background: var(--rs-bg, #fff);
+  padding: 32px 28px; border: 1px solid var(--rs-hairline); border-radius: 26px; background: var(--rs-surface);
   p { margin: 0 !important; }
   .cc-btn { margin-top: 22px; }
 }
 .opc-price--early {
   border: 2px solid transparent;
   background:
-    linear-gradient(var(--rs-bg, #fff), var(--rs-bg, #fff)) padding-box,
+    linear-gradient(var(--rs-surface), var(--rs-surface)) padding-box,
     linear-gradient(135deg, var(--cc-warm), var(--cc-blue)) border-box;
   box-shadow: 0 30px 60px -36px rgba(240, 135, 95, .55);
 }
@@ -183,3 +183,36 @@
 @media (prefers-reduced-motion: reduce) {
   .opc-bar-fill, .opc-crow-fill { transition: none; }
 }
+
+/* Proof: one app story, Kebun Makna */
+.opc-story { display: grid; gap: 32px; align-items: start; }
+.opc-story-art {
+  margin: 0;
+  text-align: center;
+  img { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; border-radius: 24px; box-shadow: var(--rs-shadow-md); }
+  figcaption { margin-top: 10px; font-family: var(--rs-font-sans); font-size: 13px; color: var(--rs-text-tertiary); }
+}
+.cc .opc-story-intro { margin: 0 !important; font-size: 18px !important; color: var(--rs-text); }
+.opc-story-feats {
+  display: grid; gap: 12px; margin: 22px 0 0; padding: 0; list-style: none;
+  li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px !important; color: var(--rs-text); }
+  .cc-icon { flex: none; margin-top: 3px; color: var(--cc-warm); }
+  b { color: var(--rs-ink); }
+}
+.opc-story-compare {
+  margin-top: 28px; padding: 24px; border: 1px solid var(--rs-hairline); border-radius: 20px; background: var(--rs-surface);
+  font-family: var(--rs-font-sans);
+}
+.cc .opc-story-compare-title { margin: 0 0 16px !important; font-weight: 700; font-size: 15px !important; color: var(--rs-ink); }
+.opc-sc-row { display: grid; gap: 6px; & + & { margin-top: 16px; } }
+.opc-sc-head { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--rs-text); b { color: var(--rs-ink); white-space: nowrap; } }
+.opc-sc-bar { height: 14px; border-radius: 999px; background: var(--rs-text-tertiary); opacity: .45; transform-origin: left; transition: transform 1s var(--cc-ease); }
+.opc-sc-row--ai .opc-sc-bar { width: 6px; opacity: 1; background: linear-gradient(90deg, var(--cc-warm), #E0A878); }
+.opc-sc-row--ai .opc-sc-head b { color: var(--cc-warm-text); }
+.cc-armed:not(.is-in) .opc-sc-bar { transform: scaleX(0); }
+.cc .opc-sc-note { margin: 6px 0 0 !important; font-size: 13px !important; color: var(--rs-text-tertiary); }
+.cc .opc-story-lesson {
+  margin: 28px 0 0 !important; padding-left: 16px; border-left: 3px solid var(--cc-warm);
+  font-family: var(--rs-font-display); font-size: 21px !important; line-height: 1.4; color: var(--rs-ink);
+}
+@media (min-width: 1000px) { .opc-story { grid-template-columns: .95fr 1.05fr; gap: 56px; } .opc-story-art { position: sticky; top: 96px; } }

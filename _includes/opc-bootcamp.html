@@ -109,15 +109,30 @@
       <p class="cc-eyebrow">{{ o.proof.eyebrow }}</p>
       <h2>{{ o.proof.title }}</h2>
     </header>
-    <div class="opc-proof">
-      {%- for p in o.proof.items %}
-      <article class="opc-proof-card" data-reveal style="--d:{{ forloop.index }}">
-        <p class="opc-proof-stat">{{ p.stat }}</p>
-        <h3>{{ p.name }}</h3>
-        <p>{{ p.text }}</p>
-        <p class="opc-proof-old">{{ p.old }}</p>
-      </article>
-      {%- endfor %}
+    <div class="opc-story">
+      <figure class="opc-story-art" data-reveal>
+        <img src="{{ "/assets/images/claude-code-id/kebun-makna-farm.jpg" | relative_url }}" alt="{{ o.proof.img_alt }}" loading="lazy">
+        <figcaption>{{ o.proof.img_caption }}</figcaption>
+      </figure>
+      <div>
+        <p class="opc-story-intro" data-reveal>{{ o.proof.intro }}</p>
+        <ul class="opc-story-feats" data-reveal style="--d:1">
+          {%- for f in o.proof.features %}<li>{% include cc-icon.html name=f.icon size=18 %}<span><b>{{ f.title }}.</b> {{ f.text }}</span></li>{% endfor %}
+        </ul>
+        <div class="opc-story-compare" data-reveal style="--d:2">
+          <p class="opc-story-compare-title">{{ o.proof.compare_title }}</p>
+          <div class="opc-sc-row opc-sc-row--ai">
+            <span class="opc-sc-head">{{ o.proof.ai_label }}<b>{{ o.proof.ai_value }}</b></span>
+            <span class="opc-sc-bar"></span>
+          </div>
+          <div class="opc-sc-row">
+            <span class="opc-sc-head">{{ o.proof.before_label }}<b>{{ o.proof.before_value }}</b></span>
+            <span class="opc-sc-bar"></span>
+          </div>
+          <p class="opc-sc-note">{{ o.proof.compare_note }}</p>
+        </div>
+        <p class="opc-story-lesson" data-reveal style="--d:3">{{ o.proof.lesson }}</p>
+      </div>
     </div>
   </div>
 </section>
