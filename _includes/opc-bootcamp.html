@@ -24,10 +24,42 @@
       </div>
       <p class="opc-early" data-reveal style="--d:4">{% include cc-icon.html name="clock" size=16 %}<span>{{ o.hero.early_html }}</span></p>
     </div>
-    <figure class="opc-hero-art" data-reveal style="--d:2">
-      <img src="{{ "/assets/images/opc/ceo-of-yourself.jpg" | relative_url }}" alt="{{ o.hero.img_alt }}" width="1200" height="800">
-      <span class="cc-chip opc-hero-chip">{% include cc-icon.html name="check" size=16 %}{{ o.hero.chip }}</span>
-    </figure>
+    {%- comment -%} The app scene from /agentic-indonesia/ (words: _data/claude_code_id.yml terminal.scenes[0]). {%- endcomment -%}
+    {%- assign cid = site.data.claude_code_id[site.active_lang] | default: site.data.claude_code_id.id -%}
+    {%- assign sc = cid.terminal.scenes[0] -%}
+    {%- assign r = sc.result -%}
+    <div class="cc-hero-visual opc-hero-visual" data-reveal style="--d:2">
+      <div class="cc-term" data-cc-terminal>
+        <div class="cc-term-bar">
+          <span class="cc-dots"><i></i><i></i><i></i></span>
+          <span class="cc-term-title"><span data-scene="0" class="is-scene">{{ sc.title }}</span></span>
+          <span class="cc-term-note">{{ cid.terminal.note }}</span>
+        </div>
+        <div class="cc-term-body">
+          <div class="cc-term-scene is-scene" data-scene="0">
+            <p class="cc-term-prompt"><span class="cc-term-caret">&gt;</span> <span data-cc-type>{{ sc.prompt }}</span><span class="cc-cursor" aria-hidden="true"></span></p>
+            <ul class="cc-term-steps">
+              {%- for st in sc.steps %}
+              <li class="cc-term-step{% if forloop.last %} cc-term-step--done{% endif %}">{% if forloop.last %}{% include cc-icon.html name="spark" size=16 %}{% else %}{% include cc-icon.html name="check" size=16 %}{% endif %}<span>{{ st }}</span></li>
+              {%- endfor %}
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="cc-preview cc-preview--app is-scene" data-scene="0" aria-hidden="true">
+        <div class="cc-app">
+          <div class="cc-app-top"><strong>{{ r.title }}</strong><span>{{ r.month }}</span></div>
+          <p class="cc-app-label">{{ r.label }}</p>
+          <p class="cc-app-big">{{ r.value }}</p>
+          <span class="cc-app-meter"><i></i></span>
+          <ul class="cc-app-cats">
+            {%- for cat in r.cats %}<li><i></i>{{ cat.name }}<b>{{ cat.amount }}</b></li>{%- endfor %}
+          </ul>
+          <span class="cc-app-fab">+</span>
+        </div>
+      </div>
+      <span class="cc-chip cc-chip--b cc-chip--app is-scene" data-scene="0">{% include cc-icon.html name=sc.chip_icon size=16 %}{{ sc.chip }}</span>
+    </div>
   </div>
 </section>
 
@@ -58,15 +90,29 @@
       <h2>{{ o.why.title }}</h2>
       <p class="cc-sub">{{ o.why.intro }}</p>
     </header>
-    <div class="opc-bars" data-reveal>
-      {%- for b in o.why.bars %}
-      <div class="opc-bar" style="--pct:{{ b.pct }}%">
-        <span class="opc-bar-value">{{ b.value }}</span>
-        <span class="opc-bar-track"><span class="opc-bar-fill"></span></span>
-        <span class="opc-bar-label">{{ b.label }}</span>
-      </div>
-      {%- endfor %}
-    </div>
+    {%- comment -%} Line chart, x = months since Oct 2024 (0–20), y = share 0–100%.
+      Plot area: x 60–700, y 20–260 in a 720×310 box. {%- endcomment -%}
+    <figure class="opc-chart" data-reveal>
+      <svg viewBox="0 0 720 310" role="img" aria-label="{{ o.why.title }}">
+        {%- for g in (0..4) %}{% assign gy = 260 | minus: g | times: 60 %}{% assign gy = g | times: 60 %}{% assign gy = 260 | minus: gy %}
+        <line class="opc-grid" x1="60" x2="700" y1="{{ gy }}" y2="{{ gy }}"/>
+        <text class="opc-ytick" x="48" y="{{ gy | plus: 4 }}" text-anchor="end">{{ g | times: 25 }}%</text>
+        {%- endfor %}
+        {%- for t in o.why.axis %}{% assign tx = forloop.index0 | times: 6 | times: 32 | plus: 60 %}
+        <line class="opc-xtick-line" x1="{{ tx }}" x2="{{ tx }}" y1="260" y2="266"/>
+        <text class="opc-xtick" x="{{ tx }}" y="288" text-anchor="middle">{{ t }}</text>
+        {%- endfor %}
+        {%- capture pts %}{% for b in o.why.bars %}{{ b.m | times: 32 | plus: 60 }},{{ 260 | minus: b.pct | times: 1 | minus: b.pct | times: 1 }}{% endfor %}{% endcapture %}
+        {%- assign path = "" -%}
+        {%- for b in o.why.bars -%}{%- assign px = b.m | times: 32 | plus: 60 -%}{%- assign py = b.pct | times: 24 | divided_by: 10 -%}{%- assign py = 260 | minus: py -%}{%- capture seg %}{% if forloop.first %}M{% else %} L{% endif %}{{ px }} {{ py }}{% endcapture %}{%- assign path = path | append: seg -%}{%- endfor %}
+        <path class="opc-area" d="{{ path }} L{{ o.why.bars.last.m | times: 32 | plus: 60 }} 260 L60 260 Z"/>
+        <path class="opc-line" d="{{ path }}" pathLength="1"/>
+        {%- for b in o.why.bars %}{% assign px = b.m | times: 32 | plus: 60 %}{% assign py = b.pct | times: 24 | divided_by: 10 %}{% assign py = 260 | minus: py %}
+        <circle class="opc-dot" cx="{{ px }}" cy="{{ py }}" r="7"/>
+        <text class="opc-dot-label" x="{{ px }}" y="{{ py | minus: 18 }}" text-anchor="{% if forloop.last %}end{% elsif forloop.first %}start{% else %}middle{% endif %}">{{ b.value }}</text>
+        {%- endfor %}
+      </svg>
+    </figure>
     <p class="opc-note" data-reveal>{{ o.why.note }}</p>
     <p class="opc-source" data-reveal>{{ o.why.source }}</p>
   </div>
@@ -103,37 +149,24 @@
 </section>
 
 <!-- =============================== Proof ============================ -->
-<section class="cc-section cc-section--surface">
+<section class="cc-section cc-section--surface opc-proof-sec">
   <div class="cc-container">
-    <header class="cc-head" data-reveal>
+    <header class="cc-head cc-head--tight" data-reveal>
       <p class="cc-eyebrow">{{ o.proof.eyebrow }}</p>
       <h2>{{ o.proof.title }}</h2>
     </header>
-    <div class="opc-story">
-      <figure class="opc-story-art" data-reveal>
-        <img src="{{ "/assets/images/claude-code-id/kebun-makna-farm.jpg" | relative_url }}" alt="{{ o.proof.img_alt }}" loading="lazy">
-        <figcaption>{{ o.proof.img_caption }}</figcaption>
-      </figure>
-      <div>
-        <p class="opc-story-intro" data-reveal>{{ o.proof.intro }}</p>
-        <ul class="opc-story-feats" data-reveal style="--d:1">
-          {%- for f in o.proof.features %}<li>{% include cc-icon.html name=f.icon size=18 %}<span><b>{{ f.title }}.</b> {{ f.text }}</span></li>{% endfor %}
-        </ul>
-        <div class="opc-story-compare" data-reveal style="--d:2">
-          <p class="opc-story-compare-title">{{ o.proof.compare_title }}</p>
-          <div class="opc-sc-row opc-sc-row--ai">
-            <span class="opc-sc-head">{{ o.proof.ai_label }}<b>{{ o.proof.ai_value }}</b></span>
-            <span class="opc-sc-bar"></span>
-          </div>
-          <div class="opc-sc-row">
-            <span class="opc-sc-head">{{ o.proof.before_label }}<b>{{ o.proof.before_value }}</b></span>
-            <span class="opc-sc-bar"></span>
-          </div>
-          <p class="opc-sc-note">{{ o.proof.compare_note }}</p>
-        </div>
-        <p class="opc-story-lesson" data-reveal style="--d:3">{{ o.proof.lesson }}</p>
-      </div>
+    <div class="opc-proof">
+      {%- for p in o.proof.items %}
+      <article class="opc-proof-card" data-reveal style="--d:{{ forloop.index }}">
+        <p class="opc-proof-who">{{ p.who }}</p>
+        <p class="opc-proof-stat">{{ p.stat }}</p>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.text }}</p>
+        <p class="opc-proof-old">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.source }}</a>{% else %}{{ p.source }}{% endif %}</p>
+      </article>
+      {%- endfor %}
     </div>
+    <p class="opc-story-lesson" data-reveal>{{ o.proof.lesson }}</p>
   </div>
 </section>
 

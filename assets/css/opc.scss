@@ -216,3 +216,34 @@
   font-family: var(--rs-font-display); font-size: 21px !important; line-height: 1.4; color: var(--rs-ink);
 }
 @media (min-width: 1000px) { .opc-story { grid-template-columns: .95fr 1.05fr; gap: 56px; } .opc-story-art { position: sticky; top: 96px; } }
+
+/* Hero: the terminal + app scene, no scene tabs */
+.opc-hero-visual { margin-top: 24px; }
+@media (min-width: 1000px) { .opc-hero-visual { margin-top: 0; } }
+
+/* Proof: three compact cards, fits one laptop screen */
+.opc-proof-sec { padding: clamp(56px, 7vw, 88px) 0; }
+.opc-proof-sec .cc-head h2 { font-size: clamp(28px, 3.4vw, 40px) !important; }
+.opc-proof-sec .opc-proof-card { padding: 24px 22px; }
+.cc .opc-proof-who { margin: 0 0 10px !important; font-family: var(--rs-font-sans); font-size: 12px !important; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--rs-text-tertiary); }
+.opc-proof-sec .opc-proof-stat { font-size: clamp(38px, 4vw, 48px) !important; }
+.opc-proof-sec .opc-proof-card p { font-size: 15px !important; }
+.opc-proof-old a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.opc-proof-sec .opc-story-lesson { margin-top: 24px !important; font-size: 19px !important; }
+
+.cc .opc-proof-sec .opc-proof-card .opc-proof-stat { margin: 0 !important; font-size: clamp(38px, 4vw, 48px) !important; }
+
+/* Why: cartesian line chart */
+.opc-chart { max-width: 760px; margin: 8px auto 0; svg { display: block; width: 100%; height: auto; overflow: visible; } }
+.opc-grid { stroke: var(--rs-hairline); stroke-width: 1; }
+.opc-ytick, .opc-xtick { font-family: var(--rs-font-sans); font-size: 13px; fill: var(--rs-text-tertiary); }
+.opc-xtick-line { stroke: var(--rs-text-tertiary); }
+.opc-area { fill: var(--cc-warm); opacity: .12; }
+.opc-line { fill: none; stroke: var(--cc-warm); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.4s var(--cc-ease); }
+.cc-armed:not(.is-in) .opc-line { stroke-dashoffset: 1; }
+.opc-dot { fill: var(--rs-surface); stroke: var(--cc-warm); stroke-width: 4; }
+.opc-dot-label { font-family: var(--rs-font-display); font-size: 26px; font-weight: 600; fill: var(--rs-ink); }
+@media (prefers-reduced-motion: reduce) { .opc-line { transition: none; } }
+
+.opc-why .opc-note, .opc-why .opc-source { margin-left: auto !important; margin-right: auto !important; text-align: center; }

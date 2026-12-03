@@ -21,24 +21,25 @@ id:
     chip: "Tidak perlu bisa coding"
   monday:
     eyebrow: "Senin pagi"
-    title: "Bayangkan rapat Senin pagi minggu depan."
+    title: "Bayangkan rapat Senin pagi minggu depan"
     items:
       - { icon: globe, title: "Produkmu sudah di production", text: "Bukan mockup, bukan slide. Link yang bisa dibuka siapa saja di ruangan itu." }
       - { icon: store, title: "Sudah bisa menerima uang", text: "Pembayaran lewat QRIS tersambung. Scan, bayar, dan transaksinya tercatat." }
       - { icon: shield, title: "Kamu tahu kenapa ia aman", text: "Test, backup, dan pemantauan error. Kamu bisa menjelaskan pengamannya, bukan sekadar bilang 'AI yang bikin'." }
   why:
     eyebrow: "Kenapa sekarang"
-    title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI."
+    title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI"
     intro: "Porsi kode baru di Google yang dihasilkan AI, lalu ditinjau dan disetujui insinyur."
+    axis: ["Okt 2024", "Apr 2025", "Okt 2025", "Apr 2026"]
     bars:
-      - { pct: 25, value: ">25%", label: "Okt 2024" }
-      - { pct: 50, value: "50%", label: "Musim gugur 2025" }
-      - { pct: 75, value: "75%", label: "Apr 2026" }
+      - { pct: 25, m: 0, value: ">25%", label: "Okt 2024" }
+      - { pct: 50, m: 12, value: "50%", label: "Musim gugur 2025" }
+      - { pct: 75, m: 18, value: "75%", label: "Apr 2026" }
     note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Cara tim bekerja berubah, dan yang memimpin tim harus paham perubahannya. Scrum Master, Project Manager, dan Product Manager yang tidak pernah merasakannya sendiri akan sulit membedakan percepatan yang aman dari yang nekat."
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "Teknologinya"
-    title: "Agen AI adalah robot di dalam komputer. Kamu menjelaskan, dia yang mengerjakan."
+    title: "Agen AI adalah robot di dalam komputer, kamu menjelaskan, dia yang mengerjakan"
     steps:
       - "Kamu menjelaskan tujuannya, dalam bahasa sehari-hari."
       - "AI membuat file, menulis kode, dan mengolah data."
@@ -54,24 +55,29 @@ id:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Bukti dari lapangan"
-    title: "Nurul tidak bisa coding. Versi pertama aplikasinya jadi dalam 2 jam."
-    img_alt: "Kebun Makna: game berkebun untuk belajar arti Al-Qur'an"
-    img_caption: "Kebun Makna, versi pertama. Dibuat dengan Claude Code."
-    intro: "Nurul Bahirah, konsultan pendidikan, ingin mengajarkan makna Al-Qur'an ke anaknya. Dengan agen AI, ia membuat Kebun Makna: game berkebun untuk belajar arti kata demi kata surat-surat pendek Juz 30."
-    features:
-      - { icon: book, title: "10 surat, An-Nas sampai Al-Fil", text: "Setiap kata punya arti dan audio bacaannya sendiri." }
-      - { icon: mic, title: "Bacaan diperiksa di HP", text: "Anak membaca ayat dengan suaranya sendiri, lalu aplikasinya memeriksa." }
-      - { icon: spark, title: "Belajar sambil bermain", text: "Anak menolong warga desa dan mendapat Koin Makna setiap kali memahami arti ayat." }
-    compare_title: "Kalau dibuat dengan cara lama"
-    ai_label: "Dengan agen AI"
-    ai_value: "2 jam · 1 orang"
-    before_label: "Sebelum ada AI"
-    before_value: "4–6 bulan · 5 orang"
-    compare_note: "Game designer, ilustrator, dua programmer (satu khusus pengenalan suara), dan penguji. Angka sebelum ada AI adalah perkiraan kami."
-    lesson: "Kalau satu orang yang tidak bisa coding bisa sejauh ini dalam 2 jam, bayangkan tim developer kamu."
+    title: "Mereka bukan programmer, produknya sudah dipakai orang"
+    items:
+      - who: "Konsultan pendidikan, tidak bisa coding"
+        stat: "2 jam"
+        name: "Kebun Makna · Nurul Bahirah"
+        text: "Game belajar arti Al-Qur'an untuk anak, lengkap dengan audio dan pemeriksa bacaan di HP. Versi pertamanya jadi dalam 2 jam dengan Claude Code."
+        source: "Cara lama: 4–6 bulan, 5 orang (perkiraan kami)"
+      - who: "Project manager, belum pernah coding"
+        stat: "72 jam"
+        name: "Respiro · Kostiantyn Vlasenko"
+        text: "Aplikasi iOS untuk mengelola stres. Prototipe dalam 72 jam, lalu kurang dari enam minggu kemudian sudah live di App Store dengan ratusan pengguna."
+        source: "Sumber: claude.com, Mei 2026"
+        url: "https://claude.com/blog/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks"
+      - who: "Pendiri tanpa latar engineering"
+        stat: "4 bulan"
+        name: "Vulcan Technologies"
+        text: "Analisis regulasi berbasis AI untuk pemerintah. Dalam empat bulan: kontrak pemerintah negara bagian dan federal AS, plus pendanaan seed US$11 juta."
+        source: "Sumber: claude.com, Nov 2025"
+        url: "https://claude.com/blog/building-companies-with-claude-code"
+    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini, bayangkan tim developer kamu."
   agenda:
     eyebrow: "Satu hari, satu aplikasi"
-    title: "Dari ide di kepala sampai produk di production, dengan pengaman yang kamu pahami."
+    title: "Dari ide di kepala sampai produk di production, dengan pengaman yang kamu pahami"
     sessions:
       - when: "Pagi"
         icon: terminal
@@ -92,7 +98,7 @@ id:
     note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
-    title: "Bukan sertifikat. Produk yang sudah jalan, dan cara berpikir baru untuk memimpin tim."
+    title: "Bukan sertifikat, produk yang sudah jalan, dan cara berpikir baru untuk memimpin tim"
     items:
       - "Website pribadi dan MVP aplikasimu, online dengan link yang bisa dibagikan."
       - "Database dan login dengan Supabase, plus pembayaran lewat QRIS yang tersambung."
@@ -105,7 +111,7 @@ id:
     bring: "Laptop, koneksi internet, dan satu ide aplikasi. Panduan persiapan dikirim sebelum hari H."
   price:
     eyebrow: "Investasi"
-    title: "Satu hari penuh, satu produk milikmu."
+    title: "Satu hari penuh, satu produk milikmu"
     early_label: "Early bird · sebelum 10 Desember 2026"
     early_sub: "per peserta, sekali bayar. Hemat Rp 1.200.000."
     regular_label: "Harga reguler"
@@ -123,7 +129,7 @@ id:
     compare_note: "Beda utamanya: siapa yang memegang kendali. Vendor menagih per revisi; di bootcamp, kamu membangun dan merawatnya sendiri, lalu mengubah fitur langsung dengan agen AI."
     compare_source: "Harga vendor: Fastwork, “Vibecode Buat Webapps Cepat Murah” (harga awal per paket), dan software house vibe coding WHITE. Diakses Desember 2026. Yang dibangun di bootcamp adalah MVP buatanmu sendiri, bukan sistem enterprise; perbandingan ini soal biaya dan kendali."
   final:
-    title: "Senin pagi, kamu yang demo."
+    title: "Senin pagi, kamu yang demo"
     lead: "Satu hari cukup untuk merasakan langsung cara kerja tim di era agen AI, dan pulang membawa produk yang sudah di production."
     cta: "Daftar sekarang"
     small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
@@ -140,24 +146,25 @@ en:
     chip: "No coding needed"
   monday:
     eyebrow: "Monday morning"
-    title: "Picture next Monday's morning meeting."
+    title: "Picture next Monday's morning meeting"
     items:
       - { icon: globe, title: "Your product is in production", text: "Not a mockup, not a slide. A link anyone in the room can open." }
       - { icon: store, title: "It already takes money", text: "QRIS payments are connected. Scan, pay, and the transaction is recorded." }
       - { icon: shield, title: "You know why it's safe", text: "Tests, backups and error monitoring. You can explain the safeguards, not just say 'AI built it'." }
   why:
     eyebrow: "Why now"
-    title: "At Google, three in four new lines of code are now written by AI."
+    title: "At Google, three in four new lines of code are now written by AI"
     intro: "The share of new code at Google generated by AI, then reviewed and approved by engineers."
+    axis: ["Oct 2024", "Apr 2025", "Oct 2025", "Apr 2026"]
     bars:
-      - { pct: 25, value: ">25%", label: "Oct 2024" }
-      - { pct: 50, value: "50%", label: "Fall 2025" }
-      - { pct: 75, value: "75%", label: "Apr 2026" }
+      - { pct: 25, m: 0, value: ">25%", label: "Oct 2024" }
+      - { pct: 50, m: 12, value: "50%", label: "Fall 2025" }
+      - { pct: 75, m: 18, value: "75%", label: "Apr 2026" }
     note: "Google's engineers aren't idle: they direct agents, check the results and approve them. The way teams work is changing, and whoever leads the team has to understand that change. Scrum Masters, Project Managers and Product Managers who have never felt it first-hand will struggle to tell safe speed from reckless speed."
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "The technology"
-    title: "An AI agent is a robot inside your computer. You explain, it does the work."
+    title: "An AI agent is a robot inside your computer, you explain, it does the work"
     steps:
       - "You explain the goal, in everyday language."
       - "The AI creates files, writes code and processes data."
@@ -173,24 +180,29 @@ en:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Proof from the field"
-    title: "Nurul can't code. The first version of her app took 2 hours."
-    img_alt: "Kebun Makna: a farming game for learning the meaning of the Qur'an"
-    img_caption: "Kebun Makna, first version. Built with Claude Code."
-    intro: "Nurul Bahirah, an education consultant, wanted to teach her child the meaning of the Qur'an. With an AI agent she built Kebun Makna: a farming game for learning the word-by-word meaning of the short surahs of Juz 30."
-    features:
-      - { icon: book, title: "10 surahs, An-Nas to Al-Fil", text: "Every word has its meaning and its own recitation audio." }
-      - { icon: mic, title: "Recitation checked on the phone", text: "The child recites a verse in their own voice, and the app checks it." }
-      - { icon: spark, title: "Learning through play", text: "The child helps villagers and earns Meaning Coins each time they understand a verse." }
-    compare_title: "Built the old way"
-    ai_label: "With an AI agent"
-    ai_value: "2 hours · 1 person"
-    before_label: "Before AI"
-    before_value: "4–6 months · 5 people"
-    compare_note: "A game designer, an illustrator, two programmers (one just for speech recognition) and a tester. The before-AI figure is our estimate."
-    lesson: "If one person who can't code gets this far in 2 hours, imagine your development team."
+    title: "They aren't programmers, their products are in use"
+    items:
+      - who: "Education consultant, can't code"
+        stat: "2 hours"
+        name: "Kebun Makna · Nurul Bahirah"
+        text: "A Qur'an meaning game for children, with audio and recitation checking on the phone. The first version took 2 hours with Claude Code."
+        source: "The old way: 4–6 months, 5 people (our estimate)"
+      - who: "Project manager, had never coded"
+        stat: "72 hours"
+        name: "Respiro · Kostiantyn Vlasenko"
+        text: "An iOS stress-management app. A prototype in 72 hours, then live on the App Store with hundreds of users in under six weeks."
+        source: "Source: claude.com, May 2026"
+        url: "https://claude.com/blog/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks"
+      - who: "Founders without an engineering background"
+        stat: "4 months"
+        name: "Vulcan Technologies"
+        text: "AI regulatory analysis for government. In four months: US state and federal contracts, plus an $11M seed round."
+        source: "Source: claude.com, Nov 2025"
+        url: "https://claude.com/blog/building-companies-with-claude-code"
+    lesson: "If people who aren't programmers can get this far, imagine your development team."
   agenda:
     eyebrow: "One day, one app"
-    title: "From an idea in your head to a product in production, with safeguards you understand."
+    title: "From an idea in your head to a product in production, with safeguards you understand"
     sessions:
       - when: "Morning"
         icon: terminal
@@ -211,7 +223,7 @@ en:
     note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian."
   takeaway:
     eyebrow: "What you take home"
-    title: "Not a certificate. A working product, and a new way of thinking about leading your team."
+    title: "Not a certificate, a working product, and a new way of thinking about leading your team"
     items:
       - "Your personal website and app MVP, online with a link you can share."
       - "A database and login with Supabase, plus QRIS payments connected."
@@ -224,7 +236,7 @@ en:
     bring: "A laptop, an internet connection, and one app idea. A preparation guide is sent before the day."
   price:
     eyebrow: "Investment"
-    title: "One full day, one product of your own."
+    title: "One full day, one product of your own"
     early_label: "Early bird · before 10 December 2026"
     early_sub: "per participant, one-time. Save Rp 1,200,000."
     regular_label: "Regular price"
@@ -242,7 +254,7 @@ en:
     compare_note: "The real difference: who holds control. A vendor charges per revision; at the bootcamp you build and maintain it yourself, and change features directly with an AI agent."
     compare_source: "Vendor prices: Fastwork, “Vibecode Buat Webapps Cepat Murah” (starting price per package), and the vibe-coding software house WHITE. Accessed December 2026. What you build at the bootcamp is your own MVP, not an enterprise system; this comparison is about cost and control."
   final:
-    title: "Monday morning, you do the demo."
+    title: "Monday morning, you do the demo"
     lead: "One day is enough to experience first-hand how teams work in the age of AI agents, and to go home with a product already in production."
     cta: "Register now"
     small: "Want this bootcamp for your team or community? Email"
