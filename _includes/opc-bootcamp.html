@@ -31,6 +31,25 @@
   </div>
 </section>
 
+<!-- ============================= Monday ============================= -->
+<section class="cc-section opc-monday">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.monday.eyebrow }}</p>
+      <h2>{{ o.monday.title }}</h2>
+    </header>
+    <div class="cc-features">
+      {%- for f in o.monday.items %}
+      <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
+        <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
 <!-- =============================== Why ============================== -->
 <section class="cc-section cc-section--surface">
   <div class="cc-container opc-why">

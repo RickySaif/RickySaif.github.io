@@ -1,4 +1,4 @@
-# Words for /one-person-company-bootcamp/ (template: _includes/opc-bootcamp.html).
+# Words for /one-person-company-bootcamp/ (page name: AI-Era Web Dev) (template: _includes/opc-bootcamp.html).
 # Source: trainings/Agentic Web Development/proposal-harga.html. Prices and the
 # early-bird date live under "numbers" so both languages stay in step.
 numbers:
@@ -11,14 +11,21 @@ numbers:
 
 id:
   hero:
-    badge: "Bootcamp 1 hari · Agentic Web Development"
-    title_html: 'One Person <span class="cc-grad">Company</span> Bootcamp'
-    lead: "Satu orang, satu perusahaan. Kamu jadi CEO-nya, agen AI jadi timnya. Dalam satu hari, ide aplikasi di kepalamu jadi aplikasi yang online, bisa dibayar lewat QRIS, dan siap dirawat."
+    badge: "Bootcamp 1 hari · 1 orang, 1 produk"
+    title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
+    lead: "Untuk Scrum Master, Project Manager, dan Product Manager. Developer di timmu sudah bekerja dengan agen AI. Jangan sampai kamu jadi satu-satunya yang tidak tahu bagaimana development bisa dipercepat dengan aman. Senin pagi, kamu yang memamerkan produk buatanmu sendiri: sudah di production, dan sudah bisa menerima uang lewat QRIS."
     cta_primary: "Daftar sekarang"
     cta_secondary: "Lihat agenda"
     early_html: "Early bird <strong>Rp 3,5 jt</strong> sampai 10 Des 2026"
     img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
     chip: "Tidak perlu bisa coding"
+  monday:
+    eyebrow: "Senin pagi"
+    title: "Bayangkan rapat Senin pagi minggu depan."
+    items:
+      - { icon: globe, title: "Produkmu sudah di production", text: "Bukan mockup, bukan slide. Link yang bisa dibuka siapa saja di ruangan itu." }
+      - { icon: store, title: "Sudah bisa menerima uang", text: "Pembayaran lewat QRIS tersambung. Scan, bayar, dan transaksinya tercatat." }
+      - { icon: shield, title: "Kamu tahu kenapa ia aman", text: "Test, backup, dan pemantauan error. Kamu bisa menjelaskan pengamannya, bukan sekadar bilang 'AI yang bikin'." }
   why:
     eyebrow: "Kenapa sekarang"
     title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI."
@@ -27,7 +34,7 @@ id:
       - { pct: 25, value: ">25%", label: "Okt 2024" }
       - { pct: 50, value: "50%", label: "Musim gugur 2025" }
       - { pct: 75, value: "75%", label: "Apr 2026" }
-    note: "Insinyur Google pun tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Ini tidak bisa dihindari. Yang bisa dipilih: ikut merasakannya, atau menonton dari pinggir."
+    note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Cara tim bekerja berubah, dan yang memimpin tim harus paham perubahannya. Scrum Master, Project Manager, dan Product Manager yang tidak pernah merasakannya sendiri akan sulit membedakan percepatan yang aman dari yang nekat."
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "Teknologinya"
@@ -63,7 +70,7 @@ id:
         old: "Pelakunya bukan tim programmer. Sumber: claude.com"
   agenda:
     eyebrow: "Satu hari, satu aplikasi"
-    title: "Dari ide di kepala sampai aplikasi yang bisa dipakai, dibayar, dan dirawat."
+    title: "Dari ide di kepala sampai produk di production, dengan pengaman yang kamu pahami."
     sessions:
       - when: "Pagi"
         icon: terminal
@@ -84,26 +91,27 @@ id:
     note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
-    title: "Bukan hanya ilmu. Aplikasi yang sudah jalan, dan bekal untuk merawatnya."
+    title: "Bukan sertifikat. Produk yang sudah jalan, dan cara berpikir baru untuk memimpin tim."
     items:
       - "Website pribadi dan MVP aplikasimu, online dengan link yang bisa dibagikan."
       - "Database dan login dengan Supabase, plus pembayaran lewat QRIS yang tersambung."
       - "Observability, supaya kamu langsung tahu kalau ada yang error."
       - "Bekal merawat dan mengembangkan aplikasi setelah bootcamp, dari sisi teknis maupun non-teknis."
+      - "Pemahaman langsung soal di mana AI aman mempercepat development, dan di mana tim tetap harus mengecek, untuk dibawa ke sprint berikutnya."
     who_title: "Untuk siapa"
-    who: "Siapa pun yang punya ide aplikasi: pemilik bisnis, tim produk, marketer, guru, mahasiswa. Tidak perlu bisa coding."
+    who: "Scrum Master, Project Manager, dan Product Manager yang ingin tetap relevan dan memimpin timnya di era agen AI. Tidak perlu bisa coding."
     bring_title: "Yang perlu disiapkan"
     bring: "Laptop, koneksi internet, dan satu ide aplikasi. Panduan persiapan dikirim sebelum hari H."
   price:
     eyebrow: "Investasi"
-    title: "Satu hari penuh, satu aplikasi milikmu."
+    title: "Satu hari penuh, satu produk milikmu."
     early_label: "Early bird · sebelum 10 Desember 2026"
     early_sub: "per peserta, sekali bayar. Hemat Rp 1.200.000."
     regular_label: "Harga reguler"
     regular_sub: "per peserta, sekali bayar"
     cta: "Daftar di s.id/awd26"
-    compare_title: "Dibanding menyewa vendor"
-    compare_intro: "Vendor yang sudah memakai AI pun menagih Rp 4,9 juta sampai Rp 50 juta."
+    compare_title: "Bonus: kamu jadi tahu harga wajar sebuah MVP"
+    compare_intro: "Vendor yang sudah memakai AI menagih Rp 4,9 juta sampai Rp 50 juta. Setelah membangunnya sendiri, kamu bisa menilai penawaran vendor dengan lebih jernih."
     rows:
       - { label: "Bootcamp ini · early bird", value: "Rp 3,5 jt", juta: 3.5, ours: true }
       - { label: "Bootcamp ini · reguler", value: "Rp 4,7 jt", juta: 4.7, ours: true }
@@ -114,21 +122,28 @@ id:
     compare_note: "Beda utamanya: siapa yang memegang kendali. Vendor menagih per revisi; di bootcamp, kamu membangun dan merawatnya sendiri, lalu mengubah fitur langsung dengan agen AI."
     compare_source: "Harga vendor: Fastwork, “Vibecode Buat Webapps Cepat Murah” (harga awal per paket), dan software house vibe coding WHITE. Diakses Desember 2026. Yang dibangun di bootcamp adalah MVP buatanmu sendiri, bukan sistem enterprise; perbandingan ini soal biaya dan kendali."
   final:
-    title: "Make it reality."
-    lead: "Revolusi ini sudah berjalan. Satu hari cukup untuk merasakannya langsung, sambil mewujudkan aplikasi yang selama ini hanya ada di kepala."
+    title: "Senin pagi, kamu yang demo."
+    lead: "Satu hari cukup untuk merasakan langsung cara kerja tim di era agen AI, dan pulang membawa produk yang sudah di production."
     cta: "Daftar sekarang"
     small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
 
 en:
   hero:
-    badge: "1-day bootcamp · Agentic Web Development"
-    title_html: 'One Person <span class="cc-grad">Company</span> Bootcamp'
-    lead: "One person, one company. You are the CEO, AI agents are your team. In one day, the app idea in your head becomes an app that is online, takes payment by QRIS, and is ready to maintain."
+    badge: "1-day bootcamp · 1 person, 1 product"
+    title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
+    lead: "For Scrum Masters, Project Managers and Product Managers. The developers on your team already work with AI agents. Don't be the one person who doesn't know how development can be safely sped up. On Monday morning, you're the one showing off a product you built yourself: in production, and already taking money by QRIS."
     cta_primary: "Register now"
     cta_secondary: "See the agenda"
     early_html: "Early bird <strong>Rp 3.5M</strong> until 10 Dec 2026"
     img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
     chip: "No coding needed"
+  monday:
+    eyebrow: "Monday morning"
+    title: "Picture next Monday's morning meeting."
+    items:
+      - { icon: globe, title: "Your product is in production", text: "Not a mockup, not a slide. A link anyone in the room can open." }
+      - { icon: store, title: "It already takes money", text: "QRIS payments are connected. Scan, pay, and the transaction is recorded." }
+      - { icon: shield, title: "You know why it's safe", text: "Tests, backups and error monitoring. You can explain the safeguards, not just say 'AI built it'." }
   why:
     eyebrow: "Why now"
     title: "At Google, three in four new lines of code are now written by AI."
@@ -137,7 +152,7 @@ en:
       - { pct: 25, value: ">25%", label: "Oct 2024" }
       - { pct: 50, value: "50%", label: "Fall 2025" }
       - { pct: 75, value: "75%", label: "Apr 2026" }
-    note: "Google's engineers aren't idle: they direct agents, check the results and approve them. There is no avoiding this. The only choice: experience it yourself, or watch from the sidelines."
+    note: "Google's engineers aren't idle: they direct agents, check the results and approve them. The way teams work is changing, and whoever leads the team has to understand that change. Scrum Masters, Project Managers and Product Managers who have never felt it first-hand will struggle to tell safe speed from reckless speed."
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "The technology"
@@ -173,7 +188,7 @@ en:
         old: "Not a team of programmers. Source: claude.com"
   agenda:
     eyebrow: "One day, one app"
-    title: "From an idea in your head to an app people can use, pay for, and you can maintain."
+    title: "From an idea in your head to a product in production, with safeguards you understand."
     sessions:
       - when: "Morning"
         icon: terminal
@@ -194,26 +209,27 @@ en:
     note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian."
   takeaway:
     eyebrow: "What you take home"
-    title: "Not just knowledge. A working app, and what you need to keep it running."
+    title: "Not a certificate. A working product, and a new way of thinking about leading your team."
     items:
       - "Your personal website and app MVP, online with a link you can share."
       - "A database and login with Supabase, plus QRIS payments connected."
       - "Observability, so you know right away when something breaks."
       - "What you need to maintain and grow the app after the bootcamp, technical and non-technical."
+      - "First-hand understanding of where AI can safely speed up development, and where the team still has to check, to take into your next sprint."
     who_title: "Who it's for"
-    who: "Anyone with an app idea: business owners, product teams, marketers, teachers, students. No coding needed."
+    who: "Scrum Masters, Project Managers and Product Managers who want to stay relevant and lead their teams in the age of AI agents. No coding needed."
     bring_title: "What to bring"
     bring: "A laptop, an internet connection, and one app idea. A preparation guide is sent before the day."
   price:
     eyebrow: "Investment"
-    title: "One full day, one app of your own."
+    title: "One full day, one product of your own."
     early_label: "Early bird · before 10 December 2026"
     early_sub: "per participant, one-time. Save Rp 1,200,000."
     regular_label: "Regular price"
     regular_sub: "per participant, one-time"
     cta: "Register at s.id/awd26"
-    compare_title: "Compared with hiring a vendor"
-    compare_intro: "Even vendors who already use AI charge Rp 4.9 million to Rp 50 million."
+    compare_title: "Bonus: you'll know what an MVP should cost"
+    compare_intro: "Vendors who already use AI charge Rp 4.9 million to Rp 50 million. Once you've built one yourself, you can judge vendor quotes far more clearly."
     rows:
       - { label: "This bootcamp · early bird", value: "Rp 3.5M", juta: 3.5, ours: true }
       - { label: "This bootcamp · regular", value: "Rp 4.7M", juta: 4.7, ours: true }
@@ -224,7 +240,7 @@ en:
     compare_note: "The real difference: who holds control. A vendor charges per revision; at the bootcamp you build and maintain it yourself, and change features directly with an AI agent."
     compare_source: "Vendor prices: Fastwork, “Vibecode Buat Webapps Cepat Murah” (starting price per package), and the vibe-coding software house WHITE. Accessed December 2026. What you build at the bootcamp is your own MVP, not an enterprise system; this comparison is about cost and control."
   final:
-    title: "Make it reality."
-    lead: "This revolution is already under way. One day is enough to experience it first-hand, while building the app that has only lived in your head."
+    title: "Monday morning, you do the demo."
+    lead: "One day is enough to experience first-hand how teams work in the age of AI agents, and to go home with a product already in production."
     cta: "Register now"
     small: "Want this bootcamp for your team or community? Email"
