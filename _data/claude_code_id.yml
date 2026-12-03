@@ -1,12 +1,12 @@
-# Words for /padepokan-ai/ (template: _includes/claude-code-id.html).
+# Words for /agentic-indonesia/ (template: _includes/claude-code-id.html).
 # One block per language; both blocks have the same keys. Values ending in
 # _html may contain markup. Meetup dates and places come from _data/events.yml.
 
 id:
   hero:
-    label: "Padepokan AI (Agentic Indonesia)"
+    label: "Grup WA Agentic Indonesia"
     title_html: 'In This Economy, Ga Mau Memecat/Dipecat? <span class="cc-grad">Ini Solusinya</span>'
-    lead: "Ada superpower baru bernama Agen AI. Dia bisa tingkatkan pemasukan. Proses juga jadi lebih cepat, hemat, dan efisien. Bisa dipakai oleh siapa saja. Artinya, kalau menunda-nunda belajar superpower ini... ya sudah pasti ketinggalan, apalagi in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia adalah tempat individu-individu pemberani belajar cara menjinakkan lalu menguangkan agen AI (robot digital karena hidup di dalam komputer). Langkah pertama untuk berguru di Padepokan AI adalah dengan gabung &amp; aktif di grup WhatsApp. Langkah kedua, akan diberitahu di sana.<br><span class='cc-lead-gap'></span>Jangan sampai kompetitor-kompetitor kamu belajar duluan."
+    lead: "Ada superpower baru bernama Agen AI. Dia bisa tingkatkan pemasukan. Proses juga jadi lebih cepat, hemat, dan efisien. Bisa dipakai oleh siapa saja. Artinya, kalau menunda-nunda belajar superpower ini... ya sudah pasti ketinggalan, apalagi in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia adalah tempat individu-individu pemberani belajar cara menjinakkan lalu menguangkan agen AI (robot digital karena hidup di dalam komputer). Langkah pertama untuk berguru adalah dengan gabung &amp; aktif di grup WA. Langkah kedua, akan diberitahu di sana.<br><span class='cc-lead-gap'></span>Jangan sampai kompetitor-kompetitor kamu belajar duluan."
     cta_wa: "Gabung grup WhatsApp"
     cta_meetup: "Daftar meetup online"
     next_label: "Meetup online berikutnya"
@@ -77,8 +77,8 @@ id:
           trend_label: "Tren Instagram"
           trends: ["Reels pendek", "Carousel"]
   community:
-    title: "Satu padepokan, tiga hal yang Anda dapat"
-    intro: "Padepokan Agentic Indonesia menyediakan WhatsApp gratis untuk siapa saja yang ingin mulai belajar Agen AI. Terdapat juga kelas online yang terjangkau untuk menemani mereka yang tidak sempat belajar mandiri."
+    title: "Satu grup WA, tiga hal yang Anda dapat"
+    intro: "Grup WA Agentic Indonesia terbuka gratis untuk siapa saja yang ingin mulai belajar Agen AI. Terdapat juga kelas online yang terjangkau untuk menemani mereka yang tidak sempat belajar mandiri."
     features:
       - icon: book
         title: "Tutorial langkah demi langkah"
@@ -101,7 +101,7 @@ id:
         - "Buka bio grup, lalu ikuti panduan di dokumennya"
         - "Mentok? Tanya di grup itu. Siapa pun boleh jawab."
       chip: "Tidak ada pertanyaan bodoh"
-      groups_alt: "Daftar grup di padepokan WhatsApp Agentic Indonesia: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev, dan Static Web Dev"
+      groups_alt: "Daftar grup di grup WA Agentic Indonesia: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev, dan Static Web Dev"
       lesson_label: "Panduan Google Docs"
       lesson_alt: "Panduan grup Static Web Dev, bagian First App: langkah membuat aplikasi pertama dengan Claude Code"
       tracks_title: "Empat jalur, pilih sesuai kebutuhan"
@@ -133,7 +133,7 @@ id:
           icon: paper-works
           text: "Dokumen dan kerjaan kantor."
       start_label: "Mulai dari grup"
-      general_html: "Ada juga grup umum: <strong>Ngobrol</strong> untuk diskusi bebas, <strong>Member Showcase</strong> untuk karya anggota, dan <strong>Kopdar</strong> untuk info &amp; dokumentasi pertemuan. Boleh jualan, tapi lewat fitur <strong>Member Tag</strong>: makin aktif &amp; kontributif, makin lancar jualan di padepokan ini."
+      general_html: "Ada juga grup umum: <strong>Ngobrol</strong> untuk diskusi bebas, <strong>Member Showcase</strong> untuk karya anggota, dan <strong>Kopdar</strong> untuk info &amp; dokumentasi pertemuan. Boleh jualan, tapi lewat fitur <strong>Member Tag</strong>: makin aktif &amp; kontributif, makin lancar jualan di grup WA ini."
     meetup_title: "Meetup online berikutnya"
     meetup_more: "Lihat semua acara"
     invite_alt: "Undangan grup WhatsApp Agentic Indonesia"
@@ -393,9 +393,9 @@ id:
 
 en:
   hero:
-    label: "Padepokan AI (Agentic Indonesia)"
+    label: "Agentic Indonesia WhatsApp Group"
     title_html: 'In This Economy, Don''t Want to Fire or Get Fired? <span class="cc-grad">Here''s the Answer</span>'
-    lead: "There's a new superpower called AI Agents. It can grow your revenue. Work gets faster, cheaper and more efficient too. Anyone can use it. Which means, if you keep putting off learning it... you'll get left behind, especially in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia is where brave individuals learn to tame AI agents (digital robots, because they live inside your computer), then turn them into income. Step one of training at Padepokan AI: join and stay active in the WhatsApp group. Step two will be shared there.<br><span class='cc-lead-gap'></span>Don't let your competitors learn it first."
+    lead: "There's a new superpower called AI Agents. It can grow your revenue. Work gets faster, cheaper and more efficient too. Anyone can use it. Which means, if you keep putting off learning it... you'll get left behind, especially in this economy.<br><span class='cc-lead-gap'></span>Agentic Indonesia is where brave individuals learn to tame AI agents (digital robots, because they live inside your computer), then turn them into income. Step one: join and stay active in the WhatsApp group. Step two will be shared there.<br><span class='cc-lead-gap'></span>Don't let your competitors learn it first."
     cta_wa: "Join the WhatsApp group"
     cta_meetup: "Register for the online meetup"
     next_label: "Next online meetup"
@@ -463,8 +463,8 @@ en:
           trend_label: "Instagram trends"
           trends: ["Short Reels", "Carousels"]
   community:
-    title: "One padepokan, three things you get"
-    intro: "Padepokan Agentic Indonesia runs a free WhatsApp group for anyone who wants to start learning AI Agents. There are also affordable online classes for those who don't have time to learn on their own."
+    title: "One WhatsApp group, three things you get"
+    intro: "The Agentic Indonesia WhatsApp group is free for anyone who wants to start learning AI Agents. There are also affordable online classes for those who don't have time to learn on their own."
     features:
       - icon: book
         title: "A step-by-step tutorial"
@@ -487,7 +487,7 @@ en:
         - "Open the group bio and follow the guide in its document"
         - "Stuck? Ask in that group. Anyone can answer."
       chip: "There are no stupid questions"
-      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp padepokan: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev and Static Web Dev"
+      groups_alt: "The list of groups in the Agentic Indonesia WhatsApp group: Paper Works, Marketing, Video Production, Kop Dar, Member Showcase, Ngobrol, Navigasi & Aturan, Dynamic Web Dev and Static Web Dev"
       lesson_label: "Google Docs guide"
       lesson_alt: "The Static Web Dev group guide, First App section: the steps to build a first app with Claude Code, in Indonesian"
       tracks_title: "Four tracks. Pick the one you need."
@@ -519,7 +519,7 @@ en:
           icon: paper-works
           text: "Documents and office work."
       start_label: "Start with"
-      general_html: "There are general groups too: <strong>Ngobrol</strong> for open chat, <strong>Member Showcase</strong> for members' work, and <strong>Kopdar</strong> for meetup info &amp; documentation. Selling is welcome, but through the <strong>Member Tag</strong> feature: the more active and helpful you are, the better you'll sell in this padepokan."
+      general_html: "There are general groups too: <strong>Ngobrol</strong> for open chat, <strong>Member Showcase</strong> for members' work, and <strong>Kopdar</strong> for meetup info &amp; documentation. Selling is welcome, but through the <strong>Member Tag</strong> feature: the more active and helpful you are, the better you'll sell in this group."
     meetup_title: "Next online meetup"
     meetup_more: "See all events"
     invite_alt: "Agentic Indonesia WhatsApp group invite"

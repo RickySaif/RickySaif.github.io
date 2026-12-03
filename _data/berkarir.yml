@@ -203,7 +203,7 @@ id:
             text: "Presentasi capstone di depan pemilik"
       - code: "B"
         name: "Build"
-        text: "Praktik langsung Claude Code + Supabase + GitHub Pages untuk membangun solusinya. Mengikuti urutan jalur D di padepokan Claude Code Indonesia."
+        text: "Praktik langsung Claude Code + Supabase + GitHub Pages untuk membangun solusinya. Mengikuti urutan jalur D di grup WA Claude Code Indonesia."
         steps:
           - code: "D-04"
             text: "First App"
@@ -352,7 +352,7 @@ id:
         link: "Tonton di YouTube"
       - label: "Bukti 4 · Build"
         title: "Situs Scrum AI Addendum: 38 menit waktu Claude"
-        text_html: "Ricky membangun situsnya sendiri dengan Claude Code, ditambah tiga alat gratis: Customer Servicerr, Marketerr, dan Scouterr. Ia juga menjalankan padepokan Claude Code Indonesia."
+        text_html: "Ricky membangun situsnya sendiri dengan Claude Code, ditambah tiga alat gratis: Customer Servicerr, Marketerr, dan Scouterr. Ia juga menjalankan grup WA Claude Code Indonesia."
         url: "https://rizkysyaiful.github.io/scrum-ai-addendum/"
         link: "Lihat hasilnya"
       - label: "Bukti 5 · Belum ada"

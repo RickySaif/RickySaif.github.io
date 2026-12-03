@@ -1,5 +1,5 @@
 # Agentic Indonesia meetups. Listed on /events/ (upcoming first, then past) and the
-# next upcoming one is announced on /padepokan-ai/.
+# next upcoming one is announced on /agentic-indonesia/.
 #
 # One entry per event. Order in this file does not matter: pages sort by date.
 #   date          YYYY-MM-DD
@@ -31,7 +31,7 @@
   start: "20:00"
   end: "21:00"
   title:
-    id: "Online Meetup Padepokan Agentic Indonesia (Minggu 48)"
+    id: "Online Meetup Grup WA Agentic Indonesia (Minggu 48)"
     en: "Agentic Indonesia Online Meetup (Week 48)"
   venue:
     id: "Online"
