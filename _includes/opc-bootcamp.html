@@ -1,0 +1,203 @@
+{% comment %}
+  /one-person-company-bootcamp/ in the active language. Words: _data/opc_bootcamp.yml.
+  Base styles: landing.scss; page styles: assets/css/opc.scss.
+{% endcomment %}
+{%- assign od = site.data.opc_bootcamp -%}
+{%- assign o = od[site.active_lang] | default: od.id -%}
+{%- assign num = od.numbers -%}
+<link rel="stylesheet" href="{{ "/assets/css/opc.css" | relative_url }}">
+
+<!-- ============================== Hero ============================== -->
+<section class="cc-hero cc-dark opc-hero">
+  <div class="cc-hero-bg" aria-hidden="true">
+    <span class="cc-glow cc-glow--warm"></span>
+    <span class="cc-glow cc-glow--blue"></span>
+  </div>
+  <div class="cc-container cc-hero-grid">
+    <div class="cc-hero-copy">
+      <p class="cc-badge" data-reveal><span class="cc-live-dot"></span>{{ o.hero.badge }}</p>
+      <h1 data-reveal style="--d:1">{{ o.hero.title_html }}</h1>
+      <p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead }}</p>
+      <div class="cc-actions" data-reveal style="--d:3">
+        <a class="cc-btn cc-btn--warm" href="{{ num.register_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
+        <a class="cc-btn cc-btn--ghost" href="#agenda">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
+      </div>
+      <p class="opc-early" data-reveal style="--d:4">{% include cc-icon.html name="clock" size=16 %}<span>{{ o.hero.early_html }}</span></p>
+    </div>
+    <figure class="opc-hero-art" data-reveal style="--d:2">
+      <img src="{{ "/assets/images/opc/ceo-of-yourself.jpg" | relative_url }}" alt="{{ o.hero.img_alt }}" width="1200" height="800">
+      <span class="cc-chip opc-hero-chip">{% include cc-icon.html name="check" size=16 %}{{ o.hero.chip }}</span>
+    </figure>
+  </div>
+</section>
+
+<!-- =============================== Why ============================== -->
+<section class="cc-section cc-section--surface">
+  <div class="cc-container opc-why">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.why.eyebrow }}</p>
+      <h2>{{ o.why.title }}</h2>
+      <p class="cc-sub">{{ o.why.intro }}</p>
+    </header>
+    <div class="opc-bars" data-reveal>
+      {%- for b in o.why.bars %}
+      <div class="opc-bar" style="--pct:{{ b.pct }}%">
+        <span class="opc-bar-value">{{ b.value }}</span>
+        <span class="opc-bar-track"><span class="opc-bar-fill"></span></span>
+        <span class="opc-bar-label">{{ b.label }}</span>
+      </div>
+      {%- endfor %}
+    </div>
+    <p class="opc-note" data-reveal>{{ o.why.note }}</p>
+    <p class="opc-source" data-reveal>{{ o.why.source }}</p>
+  </div>
+</section>
+
+<!-- ============================ Technology ========================== -->
+<section class="cc-section">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.tech.eyebrow }}</p>
+      <h2>{{ o.tech.title }}</h2>
+    </header>
+    <ol class="opc-steps">
+      {%- for s in o.tech.steps %}
+      <li data-reveal style="--d:{{ forloop.index }}"><span class="opc-step-num">{{ forloop.index }}</span><p>{{ s }}</p></li>
+      {%- endfor %}
+    </ol>
+    <div class="opc-vs">
+      <article class="opc-vs-card" data-reveal style="--d:1">
+        <span class="opc-vs-icon">{% include cc-icon.html name="phone" size=22 %}</span>
+        <p class="opc-vs-label">{{ o.tech.chat_label }}</p>
+        <h3>{{ o.tech.chat_title }}</h3>
+        <p>{{ o.tech.chat_text }}</p>
+      </article>
+      <article class="opc-vs-card opc-vs-card--agent" data-reveal style="--d:2">
+        <span class="opc-vs-icon">{% include cc-icon.html name="terminal" size=22 %}</span>
+        <p class="opc-vs-label">{{ o.tech.agent_label }}</p>
+        <h3>{{ o.tech.agent_title }}</h3>
+        <p>{{ o.tech.agent_text }}</p>
+      </article>
+    </div>
+    <p class="opc-tools" data-reveal><span>{{ o.tech.tools_label }}:</span>{% for t in o.tech.tools %}<b>{{ t }}</b>{% endfor %}</p>
+  </div>
+</section>
+
+<!-- =============================== Proof ============================ -->
+<section class="cc-section cc-section--surface">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.proof.eyebrow }}</p>
+      <h2>{{ o.proof.title }}</h2>
+    </header>
+    <div class="opc-proof">
+      {%- for p in o.proof.items %}
+      <article class="opc-proof-card" data-reveal style="--d:{{ forloop.index }}">
+        <p class="opc-proof-stat">{{ p.stat }}</p>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.text }}</p>
+        <p class="opc-proof-old">{{ p.old }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Agenda ============================ -->
+<section class="cc-section cc-dark opc-agenda" id="agenda">
+  <div class="cc-hero-bg" aria-hidden="true"><span class="cc-glow cc-glow--warm cc-glow--low"></span></div>
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.agenda.eyebrow }}</p>
+      <h2>{{ o.agenda.title }}</h2>
+    </header>
+    <ol class="opc-timeline">
+      {%- for s in o.agenda.sessions %}
+      <li class="opc-session" data-reveal style="--d:{{ forloop.index }}">
+        <span class="opc-session-dot">{% include cc-icon.html name=s.icon size=20 %}</span>
+        <p class="opc-session-when">{{ s.when }}</p>
+        <h3>{{ s.title }}</h3>
+        <ul>{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul>
+      </li>
+      {%- endfor %}
+    </ol>
+    <p class="opc-agenda-note" data-reveal>{{ o.agenda.note }}</p>
+  </div>
+</section>
+
+<!-- ============================= Takeaway =========================== -->
+<section class="cc-section">
+  <div class="cc-container opc-take">
+    <div data-reveal>
+      <p class="cc-eyebrow">{{ o.takeaway.eyebrow }}</p>
+      <h2>{{ o.takeaway.title }}</h2>
+      <ul class="opc-checks">
+        {%- for x in o.takeaway.items %}<li>{% include cc-icon.html name="check" size=18 %}<span>{{ x }}</span></li>{% endfor %}
+      </ul>
+    </div>
+    <div class="opc-take-side">
+      <article class="opc-info" data-reveal style="--d:1">
+        <span class="opc-info-icon">{% include cc-icon.html name="users" size=22 %}</span>
+        <h3>{{ o.takeaway.who_title }}</h3>
+        <p>{{ o.takeaway.who }}</p>
+      </article>
+      <article class="opc-info" data-reveal style="--d:2">
+        <span class="opc-info-icon">{% include cc-icon.html name="briefcase" size=22 %}</span>
+        <h3>{{ o.takeaway.bring_title }}</h3>
+        <p>{{ o.takeaway.bring }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Price ============================= -->
+<section class="cc-section cc-section--surface" id="price">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.price.eyebrow }}</p>
+      <h2>{{ o.price.title }}</h2>
+    </header>
+    <div class="opc-prices">
+      <article class="opc-price opc-price--early" data-reveal style="--d:1">
+        <p class="opc-price-label">{{ o.price.early_label }}</p>
+        <p class="opc-price-amount">{{ num.price_early }}</p>
+        <p class="opc-price-sub">{{ o.price.early_sub }}</p>
+        <a class="cc-btn cc-btn--warm" href="{{ num.register_url }}" target="_blank" rel="noopener">{{ o.price.cta }}{% include cc-icon.html name="arrow" size=18 %}</a>
+      </article>
+      <article class="opc-price" data-reveal style="--d:2">
+        <p class="opc-price-label">{{ o.price.regular_label }}</p>
+        <p class="opc-price-amount">{{ num.price_regular }}</p>
+        <p class="opc-price-sub">{{ o.price.regular_sub }}</p>
+      </article>
+    </div>
+
+    <div class="opc-compare" data-reveal>
+      <h3>{{ o.price.compare_title }}</h3>
+      <p class="opc-compare-intro">{{ o.price.compare_intro }}</p>
+      <div class="opc-compare-rows">
+        {%- for r in o.price.rows %}
+        {%- assign w = r.juta | times: 2 -%}
+        <div class="opc-crow{% if r.ours %} opc-crow--ours{% endif %}" style="--w:{{ w }}%">
+          <span class="opc-crow-label">{{ r.label }}</span>
+          <span class="opc-crow-track"><span class="opc-crow-fill"></span><b>{{ r.value }}</b></span>
+        </div>
+        {%- endfor %}
+      </div>
+      <p class="opc-note">{{ o.price.compare_note }}</p>
+      <p class="opc-source">{{ o.price.compare_source }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== Final ============================= -->
+<section class="cc-final cc-dark">
+  <div class="cc-hero-bg" aria-hidden="true"><span class="cc-glow cc-glow--warm cc-glow--center"></span></div>
+  <div class="cc-container cc-final-inner">
+    <h2 data-reveal>{{ o.final.title }}</h2>
+    <p class="cc-lead" data-reveal style="--d:1">{{ o.final.lead }}</p>
+    <div class="cc-actions cc-actions--center" data-reveal style="--d:2">
+      <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ num.register_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.final.cta }}</a>
+    </div>
+    <p class="cc-small" data-reveal style="--d:3">{{ o.final.small }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+</section>

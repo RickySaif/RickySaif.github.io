@@ -1,0 +1,230 @@
+# Words for /one-person-company-bootcamp/ (template: _includes/opc-bootcamp.html).
+# Source: trainings/Agentic Web Development/proposal-harga.html. Prices and the
+# early-bird date live under "numbers" so both languages stay in step.
+numbers:
+  register_url: "https://s.id/awd26"
+  price_regular: "Rp 4.700.000"
+  price_early: "Rp 3.500.000"
+  early_until: "10 Desember 2026"
+  early_until_en: "10 December 2026"
+  save: "Rp 1.200.000"
+
+id:
+  hero:
+    badge: "Bootcamp 1 hari · Agentic Web Development"
+    title_html: 'One Person <span class="cc-grad">Company</span> Bootcamp'
+    lead: "Satu orang, satu perusahaan. Kamu jadi CEO-nya, agen AI jadi timnya. Dalam satu hari, ide aplikasi di kepalamu jadi aplikasi yang online, bisa dibayar lewat QRIS, dan siap dirawat."
+    cta_primary: "Daftar sekarang"
+    cta_secondary: "Lihat agenda"
+    early_html: "Early bird <strong>Rp 3,5 jt</strong> sampai 10 Des 2026"
+    img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
+    chip: "Tidak perlu bisa coding"
+  why:
+    eyebrow: "Kenapa sekarang"
+    title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI."
+    intro: "Porsi kode baru di Google yang dihasilkan AI, lalu ditinjau dan disetujui insinyur."
+    bars:
+      - { pct: 25, value: ">25%", label: "Okt 2024" }
+      - { pct: 50, value: "50%", label: "Musim gugur 2025" }
+      - { pct: 75, value: "75%", label: "Apr 2026" }
+    note: "Insinyur Google pun tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Ini tidak bisa dihindari. Yang bisa dipilih: ikut merasakannya, atau menonton dari pinggir."
+    source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
+  tech:
+    eyebrow: "Teknologinya"
+    title: "Agen AI adalah robot di dalam komputer. Kamu menjelaskan, dia yang mengerjakan."
+    steps:
+      - "Kamu menjelaskan tujuannya, dalam bahasa sehari-hari."
+      - "AI membuat file, menulis kode, dan mengolah data."
+      - "AI menjalankan hasilnya di browser dan mengeceknya sendiri."
+      - "Kamu menilai dan memberi masukan. Sebelum melakukan hal penting, AI minta izin dulu."
+    chat_label: "Chat AI"
+    chat_title: "Konsultan di telepon"
+    chat_text: "Sarannya bagus, tapi kamu sendiri yang menyalin kode, mencoba, dan memperbaiki kalau error."
+    agent_label: "Agen AI"
+    agent_title: "Tukang yang datang membawa perkakas"
+    agent_text: "Dia yang mengerjakan, kamu tinggal menilai hasilnya."
+    tools_label: "Agen yang dipakai"
+    tools: ["Claude Code", "Codex", "Antigravity"]
+  proof:
+    eyebrow: "Bukti dari lapangan"
+    title: "Pekerjaan yang dulu butuh tim dan berbulan-bulan, kini selesai dalam hitungan jam."
+    items:
+      - stat: "2 jam"
+        name: "Kebun Makna · game belajar Al-Qur'an"
+        text: "Versi pertama dibuat Nurul Bahirah, konsultan pendidikan yang tidak bisa coding, dengan Claude Code."
+        old: "Cara lama: 4–6 bulan, 5 orang digaji (perkiraan kami)."
+      - stat: "38 menit"
+        name: "Scrum: AI Addendum · website 2 bahasa"
+        text: "Website beranimasi dengan blog, dua bahasa, dan kutipan yang dicek ke sumber asli. Waktu kerja Claude, dari brief sampai versi akhir."
+        old: "Tanpa AI: desainer, developer, animator, 2–3 minggu (perkiraan Ricky)."
+      - stat: "100+"
+        name: "Tim growth marketing Anthropic"
+        text: "Variasi desain iklan dicetak otomatis oleh sub-agen dan plugin Figma, dari ratusan iklan yang dianalisis dalam hitungan menit."
+        old: "Pelakunya bukan tim programmer. Sumber: claude.com"
+  agenda:
+    eyebrow: "Satu hari, satu aplikasi"
+    title: "Dari ide di kepala sampai aplikasi yang bisa dipakai, dibayar, dan dirawat."
+    sessions:
+      - when: "Pagi"
+        icon: terminal
+        title: "Setup & studi kasus website pribadi"
+        items: ["Pasang Claude Code, buka folder proyek, belajar mode Plan", "Bangun website pribadi dari satu brief", "Publish ke GitHub Pages: online dengan link sendiri"]
+      - when: "Siang"
+        icon: spark
+        title: "MVP dari ide aplikasimu"
+        items: ["Dari ide ke brief yang jelas", "Development bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Versi pertama yang sudah bisa dicoba"]
+      - when: "Sore"
+        icon: chart
+        title: "QRIS & observability"
+        items: ["Menyambungkan pembayaran lewat QRIS", "Memantau aplikasi: error, pemakaian, dan kesehatannya", "Exploratory bug hunting"]
+      - when: "Malam"
+        icon: shield
+        title: "Maintenance & scale-up"
+        items: ["Teknis: regression test, backup, keamanan, dan performa saat pengguna bertambah", "Non-teknis: menampung masukan pengguna, marketing & fundraising"]
+    note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta."
+  takeaway:
+    eyebrow: "Yang kamu bawa pulang"
+    title: "Bukan hanya ilmu. Aplikasi yang sudah jalan, dan bekal untuk merawatnya."
+    items:
+      - "Website pribadi dan MVP aplikasimu, online dengan link yang bisa dibagikan."
+      - "Database dan login dengan Supabase, plus pembayaran lewat QRIS yang tersambung."
+      - "Observability, supaya kamu langsung tahu kalau ada yang error."
+      - "Bekal merawat dan mengembangkan aplikasi setelah bootcamp, dari sisi teknis maupun non-teknis."
+    who_title: "Untuk siapa"
+    who: "Siapa pun yang punya ide aplikasi: pemilik bisnis, tim produk, marketer, guru, mahasiswa. Tidak perlu bisa coding."
+    bring_title: "Yang perlu disiapkan"
+    bring: "Laptop, koneksi internet, dan satu ide aplikasi. Panduan persiapan dikirim sebelum hari H."
+  price:
+    eyebrow: "Investasi"
+    title: "Satu hari penuh, satu aplikasi milikmu."
+    early_label: "Early bird · sebelum 10 Desember 2026"
+    early_sub: "per peserta, sekali bayar. Hemat Rp 1.200.000."
+    regular_label: "Harga reguler"
+    regular_sub: "per peserta, sekali bayar"
+    cta: "Daftar di s.id/awd26"
+    compare_title: "Dibanding menyewa vendor"
+    compare_intro: "Vendor yang sudah memakai AI pun menagih Rp 4,9 juta sampai Rp 50 juta."
+    rows:
+      - { label: "Bootcamp ini · early bird", value: "Rp 3,5 jt", juta: 3.5, ours: true }
+      - { label: "Bootcamp ini · reguler", value: "Rp 4,7 jt", juta: 4.7, ours: true }
+      - { label: "Vendor AI: web app login & formulir, 14 hari", value: "Rp 4,9 jt", juta: 4.9 }
+      - { label: "Vendor AI: toko online dengan pembayaran, 30 hari", value: "Rp 9,8 jt", juta: 9.8 }
+      - { label: "Vendor AI: aplikasi web kustom, 30 hari", value: "Rp 20 jt", juta: 20 }
+      - { label: "Vendor AI: platform skala besar, 60 hari", value: "Rp 50 jt", juta: 50 }
+    compare_note: "Beda utamanya: siapa yang memegang kendali. Vendor menagih per revisi; di bootcamp, kamu membangun dan merawatnya sendiri, lalu mengubah fitur langsung dengan agen AI."
+    compare_source: "Harga vendor: Fastwork, “Vibecode Buat Webapps Cepat Murah” (harga awal per paket), dan software house vibe coding WHITE. Diakses Desember 2026. Yang dibangun di bootcamp adalah MVP buatanmu sendiri, bukan sistem enterprise; perbandingan ini soal biaya dan kendali."
+  final:
+    title: "Make it reality."
+    lead: "Revolusi ini sudah berjalan. Satu hari cukup untuk merasakannya langsung, sambil mewujudkan aplikasi yang selama ini hanya ada di kepala."
+    cta: "Daftar sekarang"
+    small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
+
+en:
+  hero:
+    badge: "1-day bootcamp · Agentic Web Development"
+    title_html: 'One Person <span class="cc-grad">Company</span> Bootcamp'
+    lead: "One person, one company. You are the CEO, AI agents are your team. In one day, the app idea in your head becomes an app that is online, takes payment by QRIS, and is ready to maintain."
+    cta_primary: "Register now"
+    cta_secondary: "See the agenda"
+    early_html: "Early bird <strong>Rp 3.5M</strong> until 10 Dec 2026"
+    img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
+    chip: "No coding needed"
+  why:
+    eyebrow: "Why now"
+    title: "At Google, three in four new lines of code are now written by AI."
+    intro: "The share of new code at Google generated by AI, then reviewed and approved by engineers."
+    bars:
+      - { pct: 25, value: ">25%", label: "Oct 2024" }
+      - { pct: 50, value: "50%", label: "Fall 2025" }
+      - { pct: 75, value: "75%", label: "Apr 2026" }
+    note: "Google's engineers aren't idle: they direct agents, check the results and approve them. There is no avoiding this. The only choice: experience it yourself, or watch from the sidelines."
+    source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
+  tech:
+    eyebrow: "The technology"
+    title: "An AI agent is a robot inside your computer. You explain, it does the work."
+    steps:
+      - "You explain the goal, in everyday language."
+      - "The AI creates files, writes code and processes data."
+      - "The AI runs the result in a browser and checks it itself."
+      - "You review and give feedback. Before anything important, the AI asks permission first."
+    chat_label: "Chat AI"
+    chat_title: "A consultant on the phone"
+    chat_text: "Good advice, but you copy the code, try it, and fix it yourself when it breaks."
+    agent_label: "AI agent"
+    agent_title: "A builder who shows up with tools"
+    agent_text: "It does the work, you just review the result."
+    tools_label: "Agents we use"
+    tools: ["Claude Code", "Codex", "Antigravity"]
+  proof:
+    eyebrow: "Proof from the field"
+    title: "Work that used to take a team and months now takes hours."
+    items:
+      - stat: "2 hours"
+        name: "Kebun Makna · a Qur'an learning game"
+        text: "The first version was built by Nurul Bahirah, an education consultant who can't code, with Claude Code."
+        old: "The old way: 4–6 months, 5 paid people (our estimate)."
+      - stat: "38 minutes"
+        name: "Scrum: AI Addendum · a bilingual website"
+        text: "An animated website with a blog, two languages, and quotes checked against the originals. Claude's working time, from brief to final version."
+        old: "Without AI: designer, developer, animator, 2–3 weeks (Ricky's estimate)."
+      - stat: "100+"
+        name: "Anthropic's growth marketing team"
+        text: "Ad design variations produced automatically by sub-agents and a Figma plugin, from hundreds of ads analysed in minutes."
+        old: "Not a team of programmers. Source: claude.com"
+  agenda:
+    eyebrow: "One day, one app"
+    title: "From an idea in your head to an app people can use, pay for, and you can maintain."
+    sessions:
+      - when: "Morning"
+        icon: terminal
+        title: "Setup & a personal website case study"
+        items: ["Install Claude Code, open a project folder, learn Plan mode", "Build a personal website from one brief", "Publish to GitHub Pages: online with your own link"]
+      - when: "Midday"
+        icon: spark
+        title: "An MVP of your app idea"
+        items: ["From idea to a clear brief", "Building with the agent, step by step", "Database and login with Supabase", "A first version people can try"]
+      - when: "Afternoon"
+        icon: chart
+        title: "QRIS & observability"
+        items: ["Connecting payments via QRIS", "Monitoring the app: errors, usage and health", "Exploratory bug hunting"]
+      - when: "Evening"
+        icon: shield
+        title: "Maintenance & scale-up"
+        items: ["Technical: regression tests, backups, security, and performance as users grow", "Non-technical: handling user feedback, marketing & fundraising"]
+    note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian."
+  takeaway:
+    eyebrow: "What you take home"
+    title: "Not just knowledge. A working app, and what you need to keep it running."
+    items:
+      - "Your personal website and app MVP, online with a link you can share."
+      - "A database and login with Supabase, plus QRIS payments connected."
+      - "Observability, so you know right away when something breaks."
+      - "What you need to maintain and grow the app after the bootcamp, technical and non-technical."
+    who_title: "Who it's for"
+    who: "Anyone with an app idea: business owners, product teams, marketers, teachers, students. No coding needed."
+    bring_title: "What to bring"
+    bring: "A laptop, an internet connection, and one app idea. A preparation guide is sent before the day."
+  price:
+    eyebrow: "Investment"
+    title: "One full day, one app of your own."
+    early_label: "Early bird · before 10 December 2026"
+    early_sub: "per participant, one-time. Save Rp 1,200,000."
+    regular_label: "Regular price"
+    regular_sub: "per participant, one-time"
+    cta: "Register at s.id/awd26"
+    compare_title: "Compared with hiring a vendor"
+    compare_intro: "Even vendors who already use AI charge Rp 4.9 million to Rp 50 million."
+    rows:
+      - { label: "This bootcamp · early bird", value: "Rp 3.5M", juta: 3.5, ours: true }
+      - { label: "This bootcamp · regular", value: "Rp 4.7M", juta: 4.7, ours: true }
+      - { label: "AI vendor: web app with login & forms, 14 days", value: "Rp 4.9M", juta: 4.9 }
+      - { label: "AI vendor: online store with payments, 30 days", value: "Rp 9.8M", juta: 9.8 }
+      - { label: "AI vendor: custom web app, 30 days", value: "Rp 20M", juta: 20 }
+      - { label: "AI vendor: large-scale platform, 60 days", value: "Rp 50M", juta: 50 }
+    compare_note: "The real difference: who holds control. A vendor charges per revision; at the bootcamp you build and maintain it yourself, and change features directly with an AI agent."
+    compare_source: "Vendor prices: Fastwork, “Vibecode Buat Webapps Cepat Murah” (starting price per package), and the vibe-coding software house WHITE. Accessed December 2026. What you build at the bootcamp is your own MVP, not an enterprise system; this comparison is about cost and control."
+  final:
+    title: "Make it reality."
+    lead: "This revolution is already under way. One day is enough to experience it first-hand, while building the app that has only lived in your head."
+    cta: "Register now"
+    small: "Want this bootcamp for your team or community? Email"
