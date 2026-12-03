@@ -39,7 +39,7 @@ id:
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "Teknologinya"
-    title: "Agen AI adalah robot di dalam komputer, kamu menjelaskan, dia yang mengerjakan"
+    title: "Agen AI adalah robot di dalam komputer: kamu menjelaskan, dia yang mengerjakan"
     steps:
       - "Kamu menjelaskan tujuannya, dalam bahasa sehari-hari."
       - "AI membuat file, menulis kode, dan mengolah data."
@@ -55,7 +55,7 @@ id:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Bukti dari lapangan"
-    title: "Mereka bukan programmer, produknya sudah dipakai orang"
+    title: "Mereka bukan programmer, tapi produknya sudah dipakai orang"
     items:
       - who: "Konsultan pendidikan, tidak bisa coding"
         stat: "2 jam"
@@ -98,7 +98,7 @@ id:
     note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
-    title: "Bukan sertifikat, produk yang sudah jalan, dan cara berpikir baru untuk memimpin tim"
+    title: "Bukan sertifikat, tapi produk yang sudah jalan dan cara berpikir baru untuk memimpin tim"
     items:
       - "Website pribadi dan MVP aplikasimu, online dengan link yang bisa dibagikan."
       - "Database dan login dengan Supabase, plus pembayaran lewat QRIS yang tersambung."
@@ -164,7 +164,7 @@ en:
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "The technology"
-    title: "An AI agent is a robot inside your computer, you explain, it does the work"
+    title: "An AI agent is a robot inside your computer: you explain, it does the work"
     steps:
       - "You explain the goal, in everyday language."
       - "The AI creates files, writes code and processes data."
@@ -180,7 +180,7 @@ en:
     tools: ["Claude Code", "Codex", "Antigravity"]
   proof:
     eyebrow: "Proof from the field"
-    title: "They aren't programmers, their products are in use"
+    title: "They aren't programmers, but their products are in use"
     items:
       - who: "Education consultant, can't code"
         stat: "2 hours"
@@ -223,7 +223,7 @@ en:
     note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian."
   takeaway:
     eyebrow: "What you take home"
-    title: "Not a certificate, a working product, and a new way of thinking about leading your team"
+    title: "Not a certificate, but a working product and a new way of thinking about leading your team"
     items:
       - "Your personal website and app MVP, online with a link you can share."
       - "A database and login with Supabase, plus QRIS payments connected."
