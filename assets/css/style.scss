@@ -2206,10 +2206,9 @@ pre, code { background: var(--rs-surface-sunken); border-color: var(--rs-hairlin
 .site-lockup .lk-ink { fill: #1B2430; }
 .site-lockup .lk-gold { fill: #B8925A; }
 .site-lockup .lk-sub { fill: #5A6370; }
-@media (prefers-color-scheme: dark) {
-  .site-lockup .lk-ink { fill: #FFFFFF; }
-  .site-lockup .lk-sub { fill: #A9B4C4; }
-}
+/* Dark is the only theme (data-theme="dark" on <html>). */
+.site-lockup .lk-ink { fill: #FFFFFF; }
+.site-lockup .lk-sub { fill: #A9B4C4; }
 .site-lockup .lk-words { transition: opacity .35s ease; }
 .site-header.is-scrolling-down .site-lockup .lk-words { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .site-lockup .lk-words { transition: none; } }
@@ -2273,7 +2272,7 @@ pre, code { background: var(--rs-surface-sunken); border-color: var(--rs-hairlin
 /* Buttons: one filled Sovereign button per view. */
 .rs-btn, .site-nav-cta { border-radius: var(--rs-radius-sm); transition: background var(--rs-motion-base) var(--rs-motion-ease), opacity var(--rs-motion-base) var(--rs-motion-ease); }
 .rs-btn--primary:hover, .site-nav-cta:hover { opacity: 1; background: var(--rs-sovereign-raised); border-color: var(--rs-sovereign-raised); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rs-btn--primary:hover, :root:not([data-theme="light"]) .site-nav-cta:hover { background: var(--rs-accent-hover); border-color: var(--rs-accent-hover); } }
+:root[data-theme="dark"] .rs-btn--primary:hover, :root[data-theme="dark"] .site-nav-cta:hover { background: var(--rs-accent-hover); border-color: var(--rs-accent-hover); }
 
 /* Footer: Sovereign band with the reverse mark. */
 .site-footer {
