@@ -8,16 +8,12 @@ lang: id
 
 <div class="home">
 
-  <div class="rs-hero-banner">
-    {% include visuals/lever.html id="hero" revenue="Pendapatan" profit=t.lever_profit cost="Pengeluaran" fulcrum="Menggunakan AI" fulcrum_width=142 time="Waktu" %}
-  </div>
-
   <section class="rs-hero">
     <div class="rs-hero-grid">
       <div class="rs-hero-content">
-        <p class="rs-hero-name">Ricky Saif &middot; {{ t.identity }}</p>
-        <h1>Tools AI gratis.<br>Sales naik,<br>pendapatan tumbuh.</h1>
-        <p class="rs-hero-subhead">AI bukan keren-kerenan. Sales harus naik. Pendapatan harus ikut tumbuh. <strong>Saya membuat tools AI gratis agar CEO bisa menemukan lebih banyak pembeli, memenangkan lebih banyak deal, dan menaikkan pendapatan.</strong></p>
+        <p class="rs-hero-name">Ricky Saif &middot; Training karier di era AI</p>
+        <h1>AI tidak akan mengambil pekerjaanmu.<br>AI bisa mengamankan kariermu.</h1>
+        <p class="rs-hero-subhead">Khawatir tergantikan AI? Wajar, tapi itu baru separuh cerita. Profesional yang menguasai AI justru jadi orang yang paling sulit digantikan. <strong>Ricky Saif melatih orang Indonesia menjadikan AI sebagai pengaman karier, lewat salah satu dari dua jalur.</strong></p>
       </div>
 
       <div class="rs-hero-portrait-wrap">
@@ -26,23 +22,35 @@ lang: id
     </div>
   </section>
 
-  <section class="rs-section">
-    <div class="rs-tool-stack">
-      {% assign flagship = site.data.tools | where: "flagship", true | slice: 0, 3 %}
-      {% for tool in flagship %}{% include tool-card.html tool=tool %}{% endfor %}
+  <section class="rs-section" id="paths">
+    <p class="rs-eyebrow">Dua jalur</p>
+    <h2>Pilih yang paling cocok untukmu</h2>
+    <div class="rs-paths">
+      <a class="rs-card rs-path" href="/agentic-indonesia/">
+        <span class="rs-path-num">1</span>
+        <h3>Jadi AI Consultant</h3>
+        <p>Pengalamanmu bertahun-tahun di industri adalah modal utamanya. Belajar menjalankan agen AI untuk perusahaan, lalu dibayar karena tahu di mana AI benar-benar membantu bisnis mereka.</p>
+        <span class="rs-path-link">Gabung grup WA gratis &rarr;</span>
+      </a>
+      <a class="rs-card rs-path" href="/ai-era-web-dev-bootcamp/">
+        <span class="rs-path-num">2</span>
+        <h3>Bikin aplikasi atau game premium</h3>
+        <p>Rilis produkmu sendiri dengan agen AI, tanpa tim developer. Satu orang, satu produk yang sudah bisa menerima pembayaran sejak hari pertama.</p>
+        <span class="rs-path-link">Lihat Bootcamp AI-Era Web Dev &rarr;</span>
+      </a>
     </div>
   </section>
 
   <section class="rs-section" id="bio">
     <p class="rs-eyebrow">Siapa Ricky</p>
-    <h2>Developer yang terbiasa di ruang rapat CEO</h2>
+    <h2>Developer yang sudah 13 tahun melatih tim</h2>
 
     <div class="rs-bio-grid">
       <div class="rs-bio-narrative">
         <p>Lulusan Ilmu Komputer Universitas Indonesia (2013) dengan 13 tahun pengalaman mendampingi organisasi, merancang struktur tim, dan memimpin transformasi operasional &amp; teknologi.</p>
         <p>Mengawali karier sebagai trainer manajemen pengembangan software (termasuk membangun software ujian &amp; sertifikasinya); melatih tim di <strong>BAPPENAS</strong>, <strong>Telkom Indigo</strong>, dan <strong>IDEMIA</strong>; memimpin inisiatif budaya &amp; Employee Engagement di <strong>Alterra</strong> (menaikkan Gallup engagement score 17%); hingga memfasilitasi transformasi agile berskala besar (LeSS) di <strong>Dkatalis / Bank Jago</strong> untuk 4 tim (total 35 developer dan product manager).</p>
         <p>Ricky lalu bergabung ke perusahaan internasional, <strong>Paxful / Echo Base Global</strong>. Di sana dia memimpin riset kompetitor termasuk membangun tool scraper dengan bantuan AI di tahun 2024. Dia juga berhasil menginisiasi kemitraan strategis dengan institusi edukasi terkemuka dunia di bidang corporate treasury, lalu memimpin proses produksi dan pemasarannya.</p>
-        <p>Kombinasi inilah yang Ricky bawa ke hadapan para CEO: pengalaman terkait apa yang secara teknis bisa dieksekusi oleh AI, dan dampaknya ke angka penjualan dan pendapatan.</p>
+        <p>Perpaduan itulah yang Ricky bawa ke setiap peserta: apa yang benar-benar bisa dibangun AI, dan bagaimana itu menjadi penghasilan.</p>
       </div>
 
       <figure class="rs-bio-figure">
@@ -95,10 +103,10 @@ lang: id
     </ul>
   </section>
 
-  <section class="rs-section">
-    <div class="rs-lever-center">
-      {% include visuals/lever.html revenue="Pendapatan" profit=t.lever_profit cost="Pengeluaran" fulcrum="Menggunakan AI" fulcrum_width=142 time="Waktu" id="why" caption='Setiap CEO mendengar "pakai AI". Sedikit yang bisa menunjukkan hasilnya di angka penjualan.' %}
-    </div>
+  <section class="rs-section rs-closing">
+    <h2>Dari khawatir jadi bersyukur</h2>
+    <p>AI bisa jadi hal terbaik untuk kariermu, asal kamu tahu cara memakainya. Mulai dari grup WhatsApp gratis, hari ini.</p>
+    <a class="rs-btn rs-btn--primary" href="/agentic-indonesia/#grup-wa">Gabung Grup WA Agentic Indonesia</a>
   </section>
 
 </div>

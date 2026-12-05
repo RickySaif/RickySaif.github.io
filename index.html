@@ -7,16 +7,12 @@ lang: en
 
 <div class="home">
 
-  <div class="rs-hero-banner">
-    {% include visuals/lever.html id="hero" %}
-  </div>
-
   <section class="rs-hero">
     <div class="rs-hero-grid">
       <div class="rs-hero-content">
-        <p class="rs-hero-name">Ricky Saif &middot; {{ t.identity }}</p>
-        <h1>Free AI tools.<br>More sales,<br>more revenue.</h1>
-        <p class="rs-hero-subhead">AI is not for show. Sales must go up. Revenue must follow. <strong>I build free AI tools that help CEOs find more buyers, win more deals, and grow revenue.</strong></p>
+        <p class="rs-hero-name">Ricky Saif &middot; AI career training for Indonesians</p>
+        <h1>AI won't take your job.<br>It can secure your career.</h1>
+        <p class="rs-hero-subhead">Worried AI will replace you? That worry is fair, but it is only half the story. The professionals who master AI become the ones companies cannot replace. <strong>Ricky Saif trains Indonesians to turn AI into career security, along one of two paths.</strong></p>
       </div>
 
       <div class="rs-hero-portrait-wrap">
@@ -25,23 +21,35 @@ lang: en
     </div>
   </section>
 
-  <section class="rs-section">
-    <div class="rs-tool-stack">
-      {% assign flagship = site.data.tools | where: "flagship", true | slice: 0, 3 %}
-      {% for tool in flagship %}{% include tool-card.html tool=tool %}{% endfor %}
+  <section class="rs-section" id="paths">
+    <p class="rs-eyebrow">Two paths</p>
+    <h2>Pick the one that fits you</h2>
+    <div class="rs-paths">
+      <a class="rs-card rs-path" href="/en/agentic-indonesia/">
+        <span class="rs-path-num">1</span>
+        <h3>Become an AI Consultant</h3>
+        <p>Your years of industry experience are the asset. Learn to put AI agents to work for companies, and get paid for knowing where AI really helps their business.</p>
+        <span class="rs-path-link">Join the free WA group &rarr;</span>
+      </a>
+      <a class="rs-card rs-path" href="/en/ai-era-web-dev-bootcamp/">
+        <span class="rs-path-num">2</span>
+        <h3>Build a premium app or game</h3>
+        <p>Ship your own product with AI agents, without a team of developers. One person, one product that accepts payment from its first day.</p>
+        <span class="rs-path-link">See the AI-Era Web Dev bootcamp &rarr;</span>
+      </a>
     </div>
   </section>
 
   <section class="rs-section" id="bio">
     <p class="rs-eyebrow">Who's Ricky</p>
-    <h2>A developer who has sat in the CEO's meetings</h2>
+    <h2>A developer who has trained teams for 13 years</h2>
 
     <div class="rs-bio-grid">
       <div class="rs-bio-narrative">
         <p>Computer Science graduate from Universitas Indonesia (2013) with 13 years of experience advising organizations through agile transformation, team redesign, and software execution.</p>
         <p>Began as a software development management trainer (including building the exam &amp; certification software); coaching teams across <strong>BAPPENAS</strong>, <strong>Telkom Indigo</strong>, and <strong>IDEMIA</strong>; leading culture and employee engagement at <strong>Alterra</strong> (improving Gallup engagement by 17%); and guiding large-scale agile transformation (LeSS) across 4 squads and 35 developers and product managers at <strong>Dkatalis / Bank Jago</strong>.</p>
         <p>Ricky then joined an international company, <strong>Paxful / Echo Base Global</strong>. There, he led competitor research including building a scraper tool with the help of AI in 2024. He also successfully initiated a strategic partnership with a leading global educational institution in corporate treasury, then led its production and marketing.</p>
-        <p>That mix is what Ricky brings to CEOs: experience with what AI can technically execute, and its impact on sales and revenue.</p>
+        <p>That mix is what Ricky brings to every learner: what AI can actually build, and how it turns into income.</p>
       </div>
 
       <figure class="rs-bio-figure">
@@ -94,10 +102,10 @@ lang: en
     </ul>
   </section>
 
-  <section class="rs-section">
-    <div class="rs-lever-center">
-      {% include visuals/lever.html id="why" caption='Every CEO hears "use AI". Few can point to where it shows up in their sales.' %}
-    </div>
+  <section class="rs-section rs-closing">
+    <h2>From worried to grateful</h2>
+    <p>AI is the best thing that can happen to your career, once you know how to use it. Start in the free WhatsApp group, today.</p>
+    <a class="rs-btn rs-btn--primary" href="/en/agentic-indonesia/#grup-wa">Join Grup WA Agentic Indonesia</a>
   </section>
 
 </div>
