@@ -1,6 +1,6 @@
 {% assign t = site.data.translations[site.active_lang] | default: site.data.translations[site.default_lang] %}
 {% capture page_title %}{% if page.title %}{{ page.title }} &middot; {{ site.title }}{% else %}{{ site.title }} &middot; {{ t.identity }}{% endif %}{% endcapture %}
-{% capture page_desc %}{{ page.description | default: page.summary | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}{% endcapture %}
+{% capture page_desc %}{{ page.description | default: page.summary | default: page.subtitle | default: page.excerpt | default: t.site_description | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}{% endcapture %}
 {% assign og_image = "/assets/images/og/og-" | append: site.active_lang | append: ".png" | absolute_url | append: "?v=20261209" %}
 <head>
   <meta charset="utf-8">

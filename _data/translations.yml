@@ -3,6 +3,7 @@
 # Header order is: Agentic Indonesia, Events (set in header.html).
 en:
   identity: "Securing Income Using AI"
+  site_description: "Turn AI into steady income, as an AI consultant or by launching your own app or game with AI. Free AI tools from Ricky Saif."
   tagline: "Free AI tools. More sales, more revenue."
   consulting: "Consulting"
   cases: "Cases"
@@ -51,6 +52,7 @@ en:
 
 id:
   identity: "Securing Income Using AI"
+  site_description: "Sebelumnya khawatir karena AI, sekarang jadi bersyukur."
   tagline: "Tools AI gratis. Sales naik, pendapatan tumbuh."
   consulting: "Konsultasi"
   cases: "Studi Kasus"
