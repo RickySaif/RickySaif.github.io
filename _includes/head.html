@@ -1,6 +1,7 @@
 {% assign t = site.data.translations[site.active_lang] | default: site.data.translations[site.default_lang] %}
 {% capture page_title %}{% if page.title %}{{ page.title }} &middot; {{ site.title }}{% else %}{{ site.title }} &middot; {{ t.identity }}{% endif %}{% endcapture %}
 {% capture page_desc %}{{ page.description | default: page.summary | default: page.subtitle | default: page.excerpt | default: t.site_description | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}{% endcapture %}
+{% assign asset_v = site.time | date: "%s" %}
 {% assign og_image = "/assets/images/og/og-" | append: site.active_lang | append: ".png" | absolute_url | append: "?v=20261209" %}
 <head>
   <meta charset="utf-8">
@@ -13,6 +14,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.title }}">
+  {% if page.url == "/" %}{% if site.active_lang == "en" %}<meta property="og:url" content="{{ "/en/" | absolute_url }}">{% else %}<meta property="og:url" content="{{ "/" | absolute_url }}">{% endif %}{% endif %}
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_desc }}">
   <meta property="og:image" content="{{ og_image }}">
@@ -54,8 +56,8 @@
   <meta name="theme-color" content="#0B1320">
   <meta name="color-scheme" content="dark">
 
-  <link rel="stylesheet" href="{{ "/assets/css/brand-tokens.css" | relative_url }}">
-  <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/brand-tokens.css" | relative_url }}?v={{ asset_v }}">
+  <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}?v={{ asset_v }}">
   <link rel="canonical" {% static_href %}href="{% if site.active_lang != site.default_lang %}{{ site.url }}/{{ site.active_lang }}{{ page.url | replace:'index.html','' }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"{% endstatic_href %}>
   {% i18n_headers %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ "/feed.xml" | relative_url }}">
