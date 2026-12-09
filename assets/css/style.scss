@@ -2265,6 +2265,28 @@ pre, code { background: var(--rs-surface-sunken); border-color: var(--rs-hairlin
   .rs-hero-portrait { border: 0; border-radius: var(--rs-radius-md); box-shadow: none; }
 }
 @media (max-width: 600px) { .rs-hero { padding: var(--rs-space-8) var(--rs-space-6); } }
+/* Hero eyebrow sits under the portrait, as its caption. */
+.rs-hero-portrait-wrap .rs-hero-name { margin: var(--rs-space-4) 0 0 !important; line-height: 1.5; text-wrap: balance; }
+/* The brass rule moves with it: it was above the title, where it now floats alone. */
+.rs-hero h1.rs-hero-title::before { display: none; }
+.rs-hero-portrait-wrap .rs-hero-name::before { content: ""; display: block; width: 40px; height: 2px; background: var(--rs-brass); margin: 0 0 var(--rs-space-3) 0; }
+/* Desktop: the photo is as tall as the text beside it (title + paragraph); the caption hangs below. */
+@media (min-width: 860px) {
+  .rs-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; grid-template-rows: auto 1fr; gap: 0 48px; align-items: start; }
+  .rs-hero-content { grid-column: 1; grid-row: 1; }
+  .rs-hero-content .rs-hero-subhead { margin-bottom: 0 !important; }
+  .rs-hero-portrait-wrap { display: contents; }
+  .rs-hero-photo { grid-column: 2; grid-row: 1; position: relative; align-self: stretch; min-height: 240px; }
+  .rs-hero-photo .rs-hero-portrait { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; }
+  .rs-hero-portrait-wrap .rs-hero-name { grid-column: 2; grid-row: 2; }
+}
+/* Hero title: a smaller, crossed-out first line, then the claim. */
+.rs-hero h1.rs-hero-title { max-width: 20ch; }
+.rs-hero-struck {
+  display: block; margin-bottom: .3em;
+  font-size: .56em; line-height: 1.15; letter-spacing: 0; color: var(--rs-on-sovereign-muted);
+}
+.rs-hero-struck s { text-decoration-line: line-through; text-decoration-color: var(--rs-critical); text-decoration-thickness: .09em; }
 
 /* Case header subhead sits on the canvas, not on Sovereign. */
 .rs-case-header .rs-hero-subhead { color: var(--rs-text-secondary); font-family: var(--rs-font-sans); font-weight: 400; }
@@ -2534,12 +2556,103 @@ pre, code { background: var(--rs-surface-sunken); border-color: var(--rs-hairlin
 
 /* Home: the two career paths. */
 .rs-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--rs-space-6); margin-top: var(--rs-space-6); }
-@media (max-width: 720px) { .rs-paths { grid-template-columns: 1fr; } }
-.rs-path { display: flex; flex-direction: column; gap: var(--rs-space-3); padding: var(--rs-space-8); color: var(--rs-text-secondary); text-decoration: none; transition: transform var(--rs-motion-base) var(--rs-motion-ease); }
-.rs-path:hover { transform: translateY(-3px); }
-.rs-path h3 { margin: 0; color: var(--rs-ink); }
-.rs-path p { margin: 0; flex: 1; }
-.rs-path-num { font-family: var(--rs-font-mono); color: var(--rs-brass); font-size: 28px; line-height: 1; }
-.rs-path-link { color: var(--rs-brass-text); font-weight: 600; }
+@media (max-width: 960px) { .rs-paths { grid-template-columns: 1fr; } }
+.rs-path {
+  position: relative; display: flex; flex-direction: column; gap: var(--rs-space-3);
+  padding: var(--rs-space-8);
+  color: var(--rs-text); overflow: hidden; isolation: isolate;
+  background:
+    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--rs-brass) 11%, transparent) 0%, transparent 55%),
+    var(--rs-surface);
+  box-shadow: var(--rs-shadow-sm), inset 0 0 0 1px var(--rs-hairline);
+}
+/* Brass tab on the top edge. */
+.rs-path::before {
+  content: ""; position: absolute; top: 0; left: 0; height: 3px; width: 72px;
+  background: linear-gradient(90deg, var(--rs-brass), color-mix(in srgb, var(--rs-brass) 0%, transparent));
+}
+/* Number badge and title share one line. */
+.rs-path-head { display: flex; align-items: center; gap: 14px; margin-bottom: var(--rs-space-1); }
+.rs-path-num {
+  display: inline-grid; place-items: center; flex: 0 0 auto;
+  width: 40px; height: 40px; border-radius: var(--rs-radius-md);
+  font-family: var(--rs-font-mono); font-weight: 500; font-size: 18px; line-height: 1; font-variant-numeric: tabular-nums;
+  color: var(--rs-brass-text); background: color-mix(in srgb, var(--rs-brass) 14%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rs-brass) 38%, transparent);
+}
+.rs-path h3 { margin: 0; min-width: 0; color: var(--rs-ink); font-size: 22px !important; line-height: 1.2; letter-spacing: -0.005em; }
+.rs-path p { margin: 0 0 var(--rs-space-1); font-size: 16px; line-height: 1.65; color: var(--rs-text-secondary); max-width: 52ch; }
+/* The animated drawing: click it to replay. */
+.rs-path-visual {
+  margin: var(--rs-space-1) 0 var(--rs-space-4); padding: 10px 10px 4px;
+  border-radius: var(--rs-radius-md); background: color-mix(in srgb, var(--rs-surface-sunken) 70%, transparent);
+  box-shadow: inset 0 0 0 1px var(--rs-hairline);
+}
+.rs-path-visual .rs-lever svg { max-width: 270px; }
+.rs-path-visual .rs-ship svg { display: block; width: 100%; max-width: 372px; height: auto; margin: 0 auto; }
+/* Only the link rows are clickable, not the card. */
+.rs-path-links { display: flex; flex-direction: column; margin-top: auto; border-top: 1px solid var(--rs-hairline); }
+.rs-path .rs-path-link, .rs-path .rs-path-link:visited, .rs-path .rs-path-link:hover, .rs-path .rs-path-link:focus-visible {
+  color: var(--rs-brass-text); text-decoration: none;
+}
+.rs-path-link {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--rs-space-4);
+  padding: var(--rs-space-4) 0; font-weight: 600; border-radius: var(--rs-radius-sm);
+}
+.rs-path-link + .rs-path-link { border-top: 1px solid var(--rs-hairline); border-radius: 0; }
+.rs-path-link:focus-visible { outline: 2px solid var(--rs-focus); outline-offset: 2px; border-radius: var(--rs-radius-sm); }
+.rs-path-arrow {
+  display: inline-grid; place-items: center; flex: 0 0 auto; width: 32px; height: 32px; border-radius: var(--rs-radius-pill);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rs-brass) 45%, transparent);
+  transition: transform var(--rs-motion-base) var(--rs-motion-ease), background var(--rs-motion-base) var(--rs-motion-ease), color var(--rs-motion-base) var(--rs-motion-ease);
+}
+.rs-path-link:hover .rs-path-arrow, .rs-path-link:focus-visible .rs-path-arrow { transform: translateX(4px); background: var(--rs-brass); color: var(--rs-on-primary); }
+@media (max-width: 720px) { .rs-path { padding: var(--rs-space-6); } .rs-path h3 { font-size: 20px !important; } }
+@media (prefers-reduced-motion: reduce) { .rs-path-arrow { transition: none; } .rs-path-link:hover .rs-path-arrow, .rs-path-link:focus-visible .rs-path-arrow { transform: none; } }
 .rs-closing { text-align: center; max-width: 640px; margin-left: auto; margin-right: auto; }
 .rs-closing p { color: var(--rs-text-secondary); }
+
+/* "From worried to grateful": a coil unwinds into a calm line and a seedling grows from it. */
+.rs-grow { max-width: 560px; margin: 0 auto var(--rs-space-6); }
+.rs-grow svg { display: block; width: 100%; height: auto; overflow: visible; }
+.rs-grow text { font-family: var(--rs-font-display); font-style: italic; font-weight: 400; }
+.rs-grow .g-from { fill: var(--rs-text-tertiary); opacity: .55; }
+.rs-grow .g-to { fill: var(--rs-brass-text); }
+.rs-grow .g-dots { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .rs-grow--armed .g-line, .rs-grow--armed .g-stem { stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+  .rs-grow--armed .g-leaf { opacity: 0; transform: scale(0); transform-box: fill-box; }
+  .rs-grow--armed .g-leaf--l { transform-origin: 100% 100%; }
+  .rs-grow--armed .g-leaf--r { transform-origin: 0% 100%; }
+  .rs-grow--armed .g-glow, .rs-grow--armed .g-to { opacity: 0; }
+  .rs-grow--armed .g-from { opacity: 1; }
+
+  .rs-grow--armed.is-in .g-line { animation: rs-grow-draw 5s linear .2s forwards; }
+  .rs-grow--armed.is-in .g-stem { animation: rs-grow-stem 1s cubic-bezier(.3,.7,.3,1) 4.8s forwards; }
+  .rs-grow--armed.is-in .g-leaf { animation: rs-grow-leaf 1s cubic-bezier(.34,1.56,.64,1) 5.5s forwards; }
+  .rs-grow--armed.is-in .g-leaf--r { animation-delay: 5.75s; }
+  .rs-grow--armed.is-in .g-glow { animation: rs-grow-fade 1.8s ease 5.5s forwards, rs-grow-breathe 6s ease-in-out 7.4s infinite alternate; }
+  .rs-grow--armed.is-in .g-from { animation: rs-grow-dim 1.6s ease 3.2s forwards; }
+  .rs-grow--armed.is-in .g-to { animation: rs-grow-fade 1.4s ease 6s forwards; }
+  .rs-grow--armed.is-in .g-dots { opacity: 1; }
+  .rs-grow--armed.is-in .g-dot { opacity: 0; animation: rs-grow-rise 6.5s linear infinite; animation-delay: calc(6.4s + var(--d)); }
+}
+@keyframes rs-grow-draw {
+  0% { stroke-dashoffset: 1; }
+  40% { stroke-dashoffset: .295; }
+  70% { stroke-dashoffset: .147; }
+  90% { stroke-dashoffset: .06; }
+  100% { stroke-dashoffset: 0; }
+}
+@keyframes rs-grow-stem { to { stroke-dashoffset: 0; } }
+@keyframes rs-grow-leaf { 0% { opacity: 0; transform: scale(0) rotate(-12deg); } 30% { opacity: 1; } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+@keyframes rs-grow-fade { to { opacity: 1; } }
+@keyframes rs-grow-dim { to { opacity: .5; } }
+@keyframes rs-grow-breathe { from { opacity: 1; transform: scale(1); } to { opacity: .7; transform: scale(1.08); } }
+@keyframes rs-grow-rise {
+  0% { opacity: 0; transform: translate(0, 0); }
+  15% { opacity: .85; }
+  100% { opacity: 0; transform: translate(var(--x), -86px); }
+}
+.rs-grow .g-glow { transform-box: fill-box; transform-origin: center; }
+

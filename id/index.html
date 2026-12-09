@@ -11,13 +11,13 @@ lang: id
   <section class="rs-hero">
     <div class="rs-hero-grid">
       <div class="rs-hero-content">
-        <p class="rs-hero-name">Ricky Saif &middot; Training karier di era AI</p>
-        <h1>Buat AI Menyelamatkan Karir Anda</h1>
+        <h1 class="rs-hero-title"><span class="rs-hero-struck"><s>Pekerjaan Kamu Dicuri AI</s>;</span> AI Kasih Kamu Pemasukan Rutin</h1>
         <p class="rs-hero-subhead">Khawatir tergantikan AI? Wajar, tapi itu baru separuh cerita. Profesional yang menguasai AI justru jadi orang yang paling sulit digantikan. <strong>Ricky Saif melatih orang Indonesia menjadikan AI sebagai pengaman karier, lewat salah satu dari dua jalur.</strong></p>
       </div>
 
       <div class="rs-hero-portrait-wrap">
-        <img class="rs-hero-portrait" src="{{ "/assets/images/ricky-portrait.jpg" | relative_url }}" alt="Ricky Saif" width="260" height="325">
+        <div class="rs-hero-photo"><img class="rs-hero-portrait" src="{{ "/assets/images/ricky-portrait.jpg" | relative_url }}" alt="Ricky Saif" width="260" height="325"></div>
+        <p class="rs-hero-name">Ricky Saif &middot; Developer Game Islami "Kebun Makna"</p>
       </div>
     </div>
   </section>
@@ -26,18 +26,27 @@ lang: id
     <p class="rs-eyebrow">Dua jalur</p>
     <h2>Pilih yang paling cocok untukmu</h2>
     <div class="rs-paths">
-      <a class="rs-card rs-path" href="/agentic-indonesia/">
-        <span class="rs-path-num">1</span>
-        <h3>Jadi AI Consultant</h3>
-        <p>Pengalamanmu bertahun-tahun di industri adalah modal utamanya. Belajar menjalankan agen AI untuk perusahaan, lalu dibayar karena tahu di mana AI benar-benar membantu bisnis mereka.</p>
-        <span class="rs-path-link">Gabung grup WA gratis &rarr;</span>
-      </a>
-      <a class="rs-card rs-path" href="/ai-era-web-dev-bootcamp/">
-        <span class="rs-path-num">2</span>
-        <h3>Bikin aplikasi atau game premium</h3>
-        <p>Rilis produkmu sendiri dengan agen AI, tanpa tim developer. Satu orang, satu produk yang sudah bisa menerima pembayaran sejak hari pertama.</p>
-        <span class="rs-path-link">Lihat Bootcamp AI-Era Web Dev &rarr;</span>
-      </a>
+      <article class="rs-card rs-path">
+        <div class="rs-path-head"><span class="rs-path-num">1</span><h3>Jadi Konsultan AI</h3></div>
+        <p>Pengalaman kamu di kantor jadi modal utamanya. Kamu paham kondisi lapangan sebelum era AI &amp; sesudah dioptimalkan AI. Perusahaan &amp; profesional lainnya membayar kamu, karena kamu terbukti berhasil meningkatkan pemasukan mereka atau mengurangi pengeluaran mereka.</p>
+        <div class="rs-path-visual">
+          {% include visuals/lever.html id="path" revenue="Pendapatan" profit=t.lever_profit cost="Pengeluaran" fulcrum="Menggunakan AI" fulcrum_width=142 time="Waktu" %}
+        </div>
+        <div class="rs-path-links">
+          <a class="rs-path-link" href="/agentic-indonesia/"><span>Gabung grup WA gratis</span><span class="rs-path-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="rs-path-link" href="https://github.com/RickySaif" target="_blank" rel="noopener"><span>Tools gratis dari Github-nya Ricky Saif</span><span class="rs-path-arrow" aria-hidden="true">&nearr;</span></a>
+        </div>
+      </article>
+      <article class="rs-card rs-path">
+        <div class="rs-path-head"><span class="rs-path-num">2</span><h3>Bikin aplikasi atau game premium</h3></div>
+        <p>Rilis produkmu sendiri dengan bantuan AI, tidak perlu modal besar &amp; menggaji tim. Pasang fitur QRIS untuk menerima pembayaran dalam aplikasi atau game kamu. Mesin yang memberikan kamu uang saat kamu tidur. Lebih suka membuat mesin pahala seperti Ricky Saif? Gratiskan saja. Kalau kualitasnya cukup bagus, kamu juga bisa gunakan bisnis model nonprofit agar kamu bisa fokus mengembangkan produk sosial kamu.</p>
+        <div class="rs-path-visual">
+          {% include visuals/ship.html %}
+        </div>
+        <div class="rs-path-links">
+          <a class="rs-path-link" href="/ai-era-web-dev-bootcamp/"><span>Ikuti Bootcamp AI-Era Web Dev (19 Des)</span><span class="rs-path-arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -54,7 +63,7 @@ lang: id
       </div>
 
       <figure class="rs-bio-figure">
-        <a class="rs-bio-photo-link" href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener" aria-label="Tonton rekaman lengkap pidato yang membuat saya bawa pulang Nintendo Switch di YouTube">
+        <a class="rs-bio-photo-link" href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener" aria-label="Tonton rekaman lengkap pidato yang membuat Ricky membawa pulang Nintendo Switch di YouTube">
           <img class="rs-bio-photo" src="{{ "/assets/images/ricky-saif-winning-speech.jpg" | relative_url }}" alt="Pidato pemenang Ricky Saif di AgileNE: Why Culture Comes First" width="300" height="400" loading="lazy">
           <span class="rs-bio-play-badge">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
@@ -62,14 +71,14 @@ lang: id
           </span>
         </a>
         <figcaption class="rs-bio-caption">
-          Tonton rekaman lengkap pidato yang membuat saya bawa pulang Nintendo Switch di <a href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener">YouTube &rarr;</a>
+          Tonton rekaman lengkap pidato yang membuat Ricky membawa pulang Nintendo Switch di <a href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener">YouTube &rarr;</a>
         </figcaption>
       </figure>
     </div>
 
     <div class="rs-bio-books">
       <p class="rs-eyebrow">Buku</p>
-      <h3>Dua buku yang saya tulis</h3>
+      <h3>Dua buku yang ditulis Ricky</h3>
 
       <div class="rs-books-grid">
         <a class="rs-book-col" href="https://3pillarsofagile.github.io/" target="_blank" rel="noopener">
@@ -98,12 +107,13 @@ lang: id
 
     <ul class="rs-proof-strip">
       <li><span class="num">13</span><span class="label">Tahun mendampingi organisasi</span></li>
-      <li><span class="num">2</span><span class="label">Buku karya saya</span></li>
+      <li><span class="num">2</span><span class="label">Buku karya Ricky</span></li>
       <li><span class="num">0</span><span class="label">Rupiah untuk aplikasi cerdas yang bisa kamu pakai atau kamu jual hasilnya ke klien &mdash; pelajari cara penggunaannya di <a href="/agentic-indonesia/">grup WA Agentic Indonesia</a></span></li>
     </ul>
   </section>
 
   <section class="rs-section rs-closing">
+    {% include visuals/grow.html id="close" %}
     <h2>Dari khawatir jadi bersyukur</h2>
     <p>AI bisa jadi hal terbaik untuk kariermu, asal kamu tahu cara memakainya. Mulai dari grup WhatsApp gratis, hari ini.</p>
     <a class="rs-btn rs-btn--primary" href="/agentic-indonesia/#grup-wa">Gabung Grup WA Agentic Indonesia</a>

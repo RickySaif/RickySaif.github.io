@@ -2,7 +2,7 @@
 # footer.html, head.html and the case-study templates.
 # Header order is: Agentic Indonesia, Events (set in header.html).
 en:
-  identity: "Helping CEOs Capitalizing Tech"
+  identity: "Securing Income Using AI"
   tagline: "Free AI tools. More sales, more revenue."
   consulting: "Consulting"
   cases: "Cases"
@@ -50,7 +50,7 @@ en:
   events_none_past: "Nothing here yet."
 
 id:
-  identity: "Helping CEOs Capitalizing Tech"
+  identity: "Securing Income Using AI"
   tagline: "Tools AI gratis. Sales naik, pendapatan tumbuh."
   consulting: "Konsultasi"
   cases: "Studi Kasus"

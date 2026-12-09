@@ -10,13 +10,13 @@ lang: en
   <section class="rs-hero">
     <div class="rs-hero-grid">
       <div class="rs-hero-content">
-        <p class="rs-hero-name">Ricky Saif &middot; AI career training for Indonesians</p>
-        <h1>Make AI Save Your Career</h1>
+        <h1 class="rs-hero-title"><span class="rs-hero-struck"><s>Your Job Stolen by AI</s>;</span> AI Gives You Steady Income</h1>
         <p class="rs-hero-subhead">Worried AI will replace you? That worry is fair, but it is only half the story. The professionals who master AI become the ones companies cannot replace. <strong>Ricky Saif trains Indonesians to turn AI into career security, along one of two paths.</strong></p>
       </div>
 
       <div class="rs-hero-portrait-wrap">
-        <img class="rs-hero-portrait" src="{{ "/assets/images/ricky-portrait.jpg" | relative_url }}" alt="Ricky Saif" width="260" height="325">
+        <div class="rs-hero-photo"><img class="rs-hero-portrait" src="{{ "/assets/images/ricky-portrait.jpg" | relative_url }}" alt="Ricky Saif" width="260" height="325"></div>
+        <p class="rs-hero-name">Ricky Saif &middot; Islamic Game Developer "Kebun Makna"</p>
       </div>
     </div>
   </section>
@@ -25,18 +25,27 @@ lang: en
     <p class="rs-eyebrow">Two paths</p>
     <h2>Pick the one that fits you</h2>
     <div class="rs-paths">
-      <a class="rs-card rs-path" href="/en/agentic-indonesia/">
-        <span class="rs-path-num">1</span>
-        <h3>Become an AI Consultant</h3>
-        <p>Your years of industry experience are the asset. Learn to put AI agents to work for companies, and get paid for knowing where AI really helps their business.</p>
-        <span class="rs-path-link">Join the free WA group &rarr;</span>
-      </a>
-      <a class="rs-card rs-path" href="/en/ai-era-web-dev-bootcamp/">
-        <span class="rs-path-num">2</span>
-        <h3>Build a premium app or game</h3>
-        <p>Ship your own product with AI agents, without a team of developers. One person, one product that accepts payment from its first day.</p>
-        <span class="rs-path-link">See the AI-Era Web Dev bootcamp &rarr;</span>
-      </a>
+      <article class="rs-card rs-path">
+        <div class="rs-path-head"><span class="rs-path-num">1</span><h3>Become an AI Consultant</h3></div>
+        <p>Your experience in the office is your main asset. You understand the situation on the ground before the AI era and after it has been optimized with AI. Companies &amp; other professionals pay you because you have proven you can increase their income or reduce their expenses.</p>
+        <div class="rs-path-visual">
+          {% include visuals/lever.html id="path" %}
+        </div>
+        <div class="rs-path-links">
+          <a class="rs-path-link" href="/en/agentic-indonesia/"><span>Join the free WA group</span><span class="rs-path-arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="rs-path-link" href="https://github.com/RickySaif" target="_blank" rel="noopener"><span>Free tools from Ricky Saif's Github</span><span class="rs-path-arrow" aria-hidden="true">&nearr;</span></a>
+        </div>
+      </article>
+      <article class="rs-card rs-path">
+        <div class="rs-path-head"><span class="rs-path-num">2</span><h3>Build a premium app or game</h3></div>
+        <p>Release your own product with the help of AI, with no big capital and no payroll for a team. Add QRIS to accept payments inside your app or game. A machine that earns you money while you sleep. Prefer building a merit machine like Ricky Saif? Just make it free. If the quality is good enough, you can also use a nonprofit business model so you can focus on developing your social product.</p>
+        <div class="rs-path-visual">
+          {% include visuals/ship.html aria="Your product can be for-profit, or non-profit: find a sponsor or patron, and gain a new portfolio piece for your CV" source_1="Your" source_2="product" profit="For-profit" nonprofit="Non-profit" np_1="Find a sponsor/patron" np_2="New CV portfolio piece" %}
+        </div>
+        <div class="rs-path-links">
+          <a class="rs-path-link" href="/en/ai-era-web-dev-bootcamp/"><span>Join the AI-Era Web Dev bootcamp (Dec 19)</span><span class="rs-path-arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -61,14 +70,14 @@ lang: en
           </span>
         </a>
         <figcaption class="rs-bio-caption">
-          Watch my full 8-minute winning speech on <a href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener">YouTube &rarr;</a>
+          Watch Ricky's full 8-minute winning speech on <a href="https://www.youtube.com/watch?v=_ycD1M2eW5g" target="_blank" rel="noopener">YouTube &rarr;</a>
         </figcaption>
       </figure>
     </div>
 
     <div class="rs-bio-books">
       <p class="rs-eyebrow">Books</p>
-      <h3>The two books I authored</h3>
+      <h3>The two books Ricky authored</h3>
 
       <div class="rs-books-grid">
         <a class="rs-book-col" href="https://3pillarsofagile.github.io/" target="_blank" rel="noopener">
@@ -103,6 +112,7 @@ lang: en
   </section>
 
   <section class="rs-section rs-closing">
+    {% include visuals/grow.html id="close" from_label="worried" to_label="grateful" aria="From worried to grateful: a tangled line slowly unwinds into calm, then a seedling grows" %}
     <h2>From worried to grateful</h2>
     <p>AI is the best thing that can happen to your career, once you know how to use it. Start in the free WhatsApp group, today.</p>
     <a class="rs-btn rs-btn--primary" href="/en/agentic-indonesia/#grup-wa">Join Grup WA Agentic Indonesia</a>
