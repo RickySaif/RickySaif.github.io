@@ -1,31 +1,69 @@
 # Words for /ai-era-web-dev-bootcamp/ (page name: AI-Era Web Dev) (template: _includes/opc-bootcamp.html).
-# Source: trainings/Agentic Web Development/proposal-harga.html. Prices and the
-# early-bird date live under "numbers" so both languages stay in step.
+# Source: trainings/Agentic Web Development/proposal-harga.html. Prices (bootcamp and
+# add-on) live under "numbers" so both languages stay in step.
+# Narrative: a free lead magnet first (10 web app ideas for office workers' side hustles,
+# sent by WhatsApp), then the paid bootcamp as the next step. Audience: digital
+# entrepreneurs who want a cash-making web app without paying a programmer.
 numbers:
   register_url: "https://s.id/awd26"
-  price_regular: "Rp 4.700.000"
-  price_early: "Rp 3.500.000"
-  early_until: "10 Desember 2026"
-  early_until_en: "10 December 2026"
-  save: "Rp 1.200.000"
+  price_regular: "Rp 2.100.000"   # the one-day bootcamp
+  price_guidance: "Rp 4.100.000"  # add-on: one-month end-to-end product guidance
 
 id:
   hero:
-    badge: "Bootcamp 1 hari · 1 orang, 1 produk"
-    title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
-    lead: "Kamu Scrum Master, Project Manager, atau Product Manager. Ada dua kemungkinan yang sama-sama merugikan kamu: developer kamu sudah pakai agen AI, tapi sengaja ditutupi sebagian agar pekerjaan tidak ditambah banyak, ATAU developer kamu sama sekali belum pernah mencoba agen AI, hanya menggunakan chat AI untuk tanya-tanya. Inti keduanya sama: produktivitas tim kamu belum optimal.<br><span class='cc-lead-gap'></span>Solusinya sederhana. Kamu harus rasakan sendiri kecepatan dan ketepatan agen AI dalam mengembangkan produk. Senin pagi besok, pamerkan aplikasi buatan kamu yang bahkan sudah bisa menerima uang lewat QRIS. Mau tidak mau mereka akan belajar."
-    cta_primary: "Daftar sekarang"
-    cta_secondary: "Lihat agenda"
-    early_html: "Early bird <strong>Rp 3,5 jt</strong> sampai 10 Des 2026"
+    badge: "Gratis · 10 ide web app untuk side hustle karyawan kantoran"
+    title_html: 'Bangun web app yang menghasilkan uang, <span class="cc-grad">tanpa membayar programmer</span>'
+    lead: "Mulai dari 10 ide web app yang lahir dari pekerjaan kantor: siapa pembelinya, berapa harga wajarnya, dan cara mengetesnya sebelum kamu membangun. Setelah memilih satu, bangun sendiri dengan agen AI. Kamu yang menjelaskan, agen AI yang menulis kodenya."
+    cta_primary: "Kirim “IDE” via WhatsApp"
+    cta_secondary: "Lihat bootcamp"
+    small: "Gratis. Daftar idenya dikirim lewat WhatsApp. Tidak perlu bisa coding."
     img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
     chip: "Tidak perlu bisa coding"
-  monday:
-    eyebrow: "Senin pagi"
-    title: "Bayangkan rapat Senin pagi minggu depan"
+  freebie_url: "https://wa.me/6289678601060?text=IDE%20-%20saya%20mau%2010%20ide%20web%20app%20untuk%20side%20hustle"
+  problem:
+    eyebrow: "Masalahnya"
+    title: "Punya ide aplikasi, tapi dua jalan yang biasa dipilih sama-sama mahal"
     items:
-      - { icon: globe, title: "Produkmu sudah di production", text: "Bukan mockup, bukan slide. Link yang bisa dibuka siapa saja di ruangan itu." }
-      - { icon: store, title: "Sudah bisa menerima uang", text: "Pembayaran lewat QRIS tersambung. Scan, bayar, dan transaksinya tercatat." }
-      - { icon: shield, title: "Kamu tahu kenapa ia aman", text: "Test, backup, dan pemantauan error. Kamu bisa menjelaskan pengamannya, bukan sekadar bilang 'AI yang bikin'." }
+      - { icon: briefcase, title: "Membayar programmer atau vendor", text: "Rp 4,9 juta sampai Rp 50 juta untuk satu aplikasi, sebelum kamu tahu ada yang mau membayar atau tidak. Setiap revisi ditagih lagi." }
+      - { icon: clock, title: "Belajar coding sendiri", text: "Berbulan-bulan tutorial di sela jam kantor. Sering kali semangatnya habis duluan sebelum aplikasinya jadi." }
+      - { icon: chart, title: "Hasilnya sama", text: "Idenya tetap di catatan HP, dan belum ada rupiah yang masuk. Daftar ide ini membantu kamu memilih ide yang layak dibangun." }
+  freebie:
+    eyebrow: "Isi daftar idenya"
+    title: "10 ide web app untuk side hustle karyawan kantoran, lengkap dengan cara mengetesnya"
+    items:
+      - { title: "10 ide dari masalah sehari-hari di kantor", text: "Masalah yang kamu temui setiap hari di kantor sering juga dialami kantor lain. Di situlah calon pembelimu." }
+      - { title: "Siapa pembelinya dan berapa harganya", text: "Untuk setiap ide: siapa yang membayar, kisaran harga yang wajar, dan model bayarnya, sekali bayar atau langganan." }
+      - { title: "Cukup kecil untuk dibangun dalam satu hari", text: "Semua ide dipilih supaya versi pertamanya bisa kamu bangun sendiri dengan agen AI, tanpa programmer." }
+      - { title: "Cara tes permintaan sebelum membangun", text: "Tawarkan dulu lewat satu halaman sederhana dan minta pre-order. Kalau belum ada yang mau membayar, kamu hemat waktu berminggu-minggu." }
+      - { title: "Rambu supaya aman dengan kantor", text: "Yang perlu kamu cek supaya side hustle tidak bentrok dengan pekerjaan utama: kontrak kerja, data perusahaan, dan jam kerja." }
+  fit:
+    eyebrow: "Untuk siapa"
+    title: "Cocok untuk kamu yang punya ide, bukan yang ingin jadi programmer"
+    good_title: "Cocok kalau kamu"
+    good:
+      - "Karyawan kantoran atau digital entrepreneur yang ingin punya penghasilan tambahan dari produk sendiri"
+      - "Punya ide aplikasi, atau sedang mencari ide, tapi tidak mau membayar programmer"
+      - "Siap menawarkan idenya ke calon pembeli sebelum membangun"
+    bad_title: "Kurang cocok kalau kamu"
+    bad:
+      - "Mencari cara cepat kaya tanpa kerja. Aplikasi tetap perlu dijual dan dirawat."
+      - "Developer yang mencari tutorial teknis agen AI"
+  get:
+    eyebrow: "Cara mendapatkannya"
+    title: "Tiga langkah, kurang dari satu menit"
+    steps:
+      - { icon: spark, title: "1. Kirim “IDE”", text: "Klik tombol WhatsApp. Pesannya sudah terisi, tinggal kirim." }
+      - { icon: chat, title: "2. Terima daftarnya", text: "10 ide web app dikirim ke WhatsApp kamu." }
+      - { icon: users, title: "3. Tes satu ide minggu ini", text: "Pilih satu ide, lalu tawarkan ke lima calon pembeli sebelum kamu membangunnya." }
+    cta: "Kirim “IDE” via WhatsApp"
+  monday:
+    eyebrow: "Langkah berikutnya (berbayar)"
+    title: "Daftar ide membantu kamu memilih, lalu bootcamp membuat kamu membangunnya sendiri"
+    intro: "Daftar idenya gratis. Kalau kamu ingin langsung membangun idemu, ada bootcamp AI-Era Web Dev: satu hari, satu orang, satu produk. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya produk sendiri."
+    items:
+      - { icon: globe, title: "Aplikasimu sudah online", text: "Bukan mockup, bukan slide. Link yang bisa langsung kamu kirim ke calon pembeli pertama." }
+      - { icon: store, title: "Sudah bisa menerima uang", text: "Pembayaran lewat QRIS tersambung. Pembeli scan, bayar, dan transaksinya tercatat." }
+      - { icon: shield, title: "Kamu yang memegang kendali", text: "Mau ubah harga atau tambah fitur? Minta agen AI mengerjakannya. Tidak perlu menunggu, apalagi membayar programmer per revisi." }
   why:
     eyebrow: "Kenapa sekarang"
     title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI"
@@ -35,7 +73,7 @@ id:
       - { pct: 25, m: 0, value: ">25%", label: "Okt 2024" }
       - { pct: 50, m: 12, value: "50%", label: "Musim gugur 2025" }
       - { pct: 75, m: 18, value: "75%", label: "Apr 2026" }
-    note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Cara tim bekerja berubah, dan yang memimpin tim harus paham perubahannya. Scrum Master, Project Manager, dan Product Manager yang tidak pernah merasakannya sendiri akan sulit membedakan percepatan yang aman dari yang nekat."
+    note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Artinya, menulis kode bukan lagi syarat untuk punya produk sendiri. Yang kamu butuhkan: tahu apa yang mau dibangun, untuk siapa, dan cara mengecek hasil kerja agen AI. Tiga hal itulah yang kamu latih di bootcamp."
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "Teknologinya"
@@ -74,10 +112,10 @@ id:
         text: "Analisis regulasi berbasis AI untuk pemerintah. Dalam empat bulan: kontrak pemerintah negara bagian dan federal AS, plus pendanaan seed US$11 juta."
         source: "Sumber: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini, bayangkan tim developer kamu."
+    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini, ide side hustle kamu juga bisa jadi produk."
   agenda:
     eyebrow: "Satu hari, satu aplikasi"
-    title: "Dari ide di kepala sampai produk di production, dengan pengaman yang kamu pahami"
+    title: "Dari ide di kepala sampai produk yang menerima uang, dengan pengaman yang kamu pahami"
     sessions:
       - when: "Pagi"
         icon: terminal
@@ -85,8 +123,8 @@ id:
         items: ["Pasang Claude Code, buka folder proyek, belajar mode Plan", "Bangun website pribadi dari satu brief", "Publish ke GitHub Pages: online dengan link sendiri"]
       - when: "Siang"
         icon: spark
-        title: "MVP dari ide aplikasimu"
-        items: ["Dari ide ke brief yang jelas", "Development bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Versi pertama yang sudah bisa dicoba"]
+        title: "MVP dari ide side hustle-mu"
+        items: ["Dari ide ke brief yang jelas", "Development bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Versi pertama yang sudah bisa dicoba calon pembeli"]
       - when: "Sore"
         icon: chart
         title: "QRIS & observability"
@@ -94,63 +132,111 @@ id:
       - when: "Malam"
         icon: shield
         title: "Maintenance & scale-up"
-        items: ["Teknis: regression test, backup, keamanan, dan performa saat pengguna bertambah", "Non-teknis: menampung masukan pengguna, marketing & fundraising"]
+        items: ["Teknis: regression test, backup, keamanan, dan performa saat pengguna bertambah", "Non-teknis: menampung masukan pengguna, marketing, dan mendapatkan pelanggan pertama"]
     note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
-    title: "Bukan sertifikat, tapi produk yang sudah jalan dan cara berpikir baru untuk memimpin tim"
+    title: "Bukan sertifikat, tapi produk yang sudah jalan dan bisa menerima uang"
     items:
       - "Website pribadi dan MVP aplikasimu, online dengan link yang bisa dibagikan."
       - "Database dan login dengan Supabase, plus pembayaran lewat QRIS yang tersambung."
       - "Observability, supaya kamu langsung tahu kalau ada yang error."
       - "Bekal merawat dan mengembangkan aplikasi setelah bootcamp, dari sisi teknis maupun non-teknis."
-      - "Pemahaman langsung soal di mana AI aman mempercepat development, dan di mana tim tetap harus mengecek, untuk dibawa ke sprint berikutnya."
+      - "Kemampuan mengubah dan menambah fitur sendiri dengan agen AI, tanpa menunggu atau membayar programmer."
     who_title: "Untuk siapa"
-    who: "Scrum Master, Project Manager, dan Product Manager yang ingin tetap relevan dan memimpin timnya di era agen AI. Tidak perlu bisa coding."
+    who: "Karyawan kantoran dan digital entrepreneur yang ingin membangun web app penghasil uang tanpa membayar programmer. Tidak perlu bisa coding."
     bring_title: "Yang perlu disiapkan"
-    bring: "Laptop, koneksi internet, dan satu ide aplikasi. Panduan persiapan dikirim sebelum hari H."
+    bring: "Laptop, koneksi internet, dan satu ide aplikasi. Belum punya ide? Ambil dulu 10 ide gratisnya lewat WhatsApp. Panduan persiapan dikirim sebelum hari H."
   price:
     eyebrow: "Investasi"
     title: "Satu hari penuh, satu produk milikmu"
-    early_label: "Early bird · sebelum 10 Desember 2026"
-    early_sub: "per peserta, sekali bayar. Hemat Rp 1.200.000."
-    regular_label: "Harga reguler"
-    regular_sub: "per peserta, sekali bayar"
+    bootcamp_label: "Bootcamp AI-Era Web Dev · 1 hari"
+    bootcamp_sub: "per peserta, sekali bayar"
+    addon_label: "Tambahan · Pendampingan produk 1 bulan"
+    addon_sub: "Opsional, setelah bootcamp. Pendampingan end-to-end selama satu bulan: dari MVP hasil bootcamp sampai produk yang siap dijual dan bisa kamu rawat sendiri."
     cta: "Daftar di s.id/awd26"
-    compare_title: "Bonus: kamu jadi tahu harga wajar sebuah MVP"
-    compare_intro: "Vendor yang sudah memakai AI menagih Rp 4,9 juta sampai Rp 50 juta. Setelah membangunnya sendiri, kamu bisa menilai penawaran vendor dengan lebih jernih."
+    compare_title: "Bandingkan dengan membayar vendor untuk satu aplikasi"
+    compare_intro: "Vendor yang sudah memakai AI menagih Rp 4,9 juta sampai Rp 50 juta untuk satu aplikasi, dan setiap revisi ditagih lagi. Di bootcamp, kamu membayar sekali lalu pulang membawa aplikasinya dan kemampuan membangun yang berikutnya."
     rows:
-      - { label: "Bootcamp ini · early bird", value: "Rp 3,5 jt", juta: 3.5, ours: true }
-      - { label: "Bootcamp ini · reguler", value: "Rp 4,7 jt", juta: 4.7, ours: true }
+      - { label: "Bootcamp ini · 1 hari", value: "Rp 2,1 jt", juta: 2.1, ours: true }
+      - { label: "Bootcamp + pendampingan 1 bulan", value: "Rp 6,2 jt", juta: 6.2, ours: true }
       - { label: "Vendor AI: web app login & formulir, 14 hari", value: "Rp 4,9 jt", juta: 4.9 }
       - { label: "Vendor AI: toko online dengan pembayaran, 30 hari", value: "Rp 9,8 jt", juta: 9.8 }
       - { label: "Vendor AI: aplikasi web kustom, 30 hari", value: "Rp 20 jt", juta: 20 }
       - { label: "Vendor AI: platform skala besar, 60 hari", value: "Rp 50 jt", juta: 50 }
-    compare_note: "Beda utamanya: siapa yang memegang kendali. Vendor menagih per revisi; di bootcamp, kamu membangun dan merawatnya sendiri, lalu mengubah fitur langsung dengan agen AI."
+    compare_note: "Beda utamanya: siapa yang memegang kendali. Vendor menagih per revisi; setelah bootcamp, kamu sendiri yang membangun, merawat, dan mengubah fitur dengan agen AI."
     compare_source: "Harga vendor: Fastwork, “Vibecode Buat Webapps Cepat Murah” (harga awal per paket), dan software house vibe coding WHITE. Diakses Desember 2026. Yang dibangun di bootcamp adalah MVP buatanmu sendiri, bukan sistem enterprise; perbandingan ini soal biaya dan kendali."
+  faq:
+    eyebrow: "Pertanyaan"
+    title: "Yang biasanya ditanyakan"
+    items:
+      - { q: "Daftar 10 idenya benar-benar gratis?", a: "Ya. Kamu tidak perlu membayar apa pun dan tidak wajib ikut bootcamp." }
+      - { q: "Saya tidak bisa coding. Tetap bisa membangun aplikasinya?", a: "Bisa. Kamu menjelaskan apa yang mau dibangun dalam bahasa sehari-hari, agen AI yang menulis dan menjalankan kodenya. Tugasmu menilai hasilnya dan memberi masukan." }
+      - { q: "Apakah side hustle ini aman dengan pekerjaan kantor saya?", a: "Daftar idenya menyertakan rambu: jangan memakai data atau jam kerja kantor, dan cek kontrak kerjamu soal pekerjaan sampingan. Kalau ragu, tanyakan ke HR sebelum mulai menjual." }
+      - { q: "Apakah aplikasinya pasti menghasilkan uang?", a: "Tidak ada yang bisa menjaminnya. Yang kamu dapat: aplikasi yang sudah online dan bisa menerima QRIS, plus cara mengetes permintaan sebelum menghabiskan waktu dan uang." }
+      - { q: "Kenapa lewat WhatsApp?", a: "Supaya daftarnya langsung sampai, dan kamu bisa bertanya kalau ada ide yang ingin didiskusikan." }
   final:
-    title: "Senin pagi, kamu yang demo"
-    lead: "Satu hari cukup untuk merasakan langsung cara kerja tim di era agen AI, dan pulang membawa produk yang sudah di production."
-    cta: "Daftar sekarang"
+    title: "Saatnya idemu menghasilkan uang"
+    lead: "Mulai dari 10 ide gratisnya. Kalau sudah memilih, satu hari bootcamp cukup untuk membangunnya sampai bisa menerima uang."
+    cta: "Kirim “IDE” via WhatsApp"
+    cta_secondary: "Daftar bootcamp"
     small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
 
 en:
   hero:
-    badge: "1-day bootcamp · 1 person, 1 product"
-    title_html: 'AI-Era <span class="cc-grad">Web Dev</span>'
-    lead: "You're a Scrum Master, Project Manager or Product Manager. There are two possibilities, and both cost you: your developers already use AI agents but quietly hide part of it so they don't get handed more work, OR your developers have never tried an AI agent at all and only use chat AI to ask questions. Either way, the bottom line is the same: your team isn't as productive as it could be.<br><span class='cc-lead-gap'></span>The fix is simple. Feel the speed and precision of AI agents in product development yourself. Next Monday morning, show off an app you built that already takes money by QRIS. Like it or not, they'll start learning."
-    cta_primary: "Register now"
-    cta_secondary: "See the agenda"
-    early_html: "Early bird <strong>Rp 3.5M</strong> until 10 Dec 2026"
+    badge: "Free · 10 web app ideas for office workers' side hustles"
+    title_html: 'Build a web app that makes money, <span class="cc-grad">without paying a programmer</span>'
+    lead: "Start with 10 web app ideas that come out of office work: who buys, what a fair price is, and how to test demand before you build. Once you've picked one, build it yourself with an AI agent. You explain, the agent writes the code."
+    cta_primary: "Send “IDEA” on WhatsApp"
+    cta_secondary: "See the bootcamp"
+    small: "Free. The list is sent on WhatsApp. No coding needed."
     img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
     chip: "No coding needed"
-  monday:
-    eyebrow: "Monday morning"
-    title: "Picture next Monday's morning meeting"
+  freebie_url: "https://wa.me/6289678601060?text=IDEA%20-%20I%20want%20the%2010%20web%20app%20side%20hustle%20ideas"
+  problem:
+    eyebrow: "The problem"
+    title: "You have an app idea, but the two usual routes both cost too much"
     items:
-      - { icon: globe, title: "Your product is in production", text: "Not a mockup, not a slide. A link anyone in the room can open." }
-      - { icon: store, title: "It already takes money", text: "QRIS payments are connected. Scan, pay, and the transaction is recorded." }
-      - { icon: shield, title: "You know why it's safe", text: "Tests, backups and error monitoring. You can explain the safeguards, not just say 'AI built it'." }
+      - { icon: briefcase, title: "Paying a programmer or vendor", text: "Rp 4.9 million to Rp 50 million for one app, before you know whether anyone will pay for it. Every revision is billed again." }
+      - { icon: clock, title: "Learning to code yourself", text: "Months of tutorials squeezed around office hours. Often the motivation runs out before the app is done." }
+      - { icon: chart, title: "Same result", text: "The idea stays in your phone's notes, and no money comes in. This list helps you pick an idea worth building." }
+  freebie:
+    eyebrow: "What's in the list"
+    title: "10 web app ideas for office workers' side hustles, with how to test each one"
+    items:
+      - { title: "10 ideas from everyday office problems", text: "The problems you meet at work every day are often shared by other offices. That's where your buyers are." }
+      - { title: "Who buys and what to charge", text: "For each idea: who pays, a fair price range, and how they pay, one-off or subscription." }
+      - { title: "Small enough to build in one day", text: "Every idea is chosen so you can build the first version yourself with an AI agent, without a programmer." }
+      - { title: "How to test demand before building", text: "Offer it first on one simple page and ask for pre-orders. If nobody will pay yet, you've saved weeks." }
+      - { title: "Guardrails to stay safe with your employer", text: "What to check so the side hustle doesn't clash with your main job: your contract, company data and working hours." }
+  fit:
+    eyebrow: "Who it's for"
+    title: "For people with ideas, not people who want to become programmers"
+    good_title: "A good fit if you"
+    good:
+      - "Are an office worker or digital entrepreneur who wants extra income from your own product"
+      - "Have an app idea, or are looking for one, but don't want to pay a programmer"
+      - "Are ready to offer the idea to potential buyers before building it"
+    bad_title: "Not a fit if you"
+    bad:
+      - "Want to get rich quick without work. An app still has to be sold and maintained."
+      - "Are a developer looking for a technical AI-agent tutorial"
+  get:
+    eyebrow: "How to get it"
+    title: "Three steps, under a minute"
+    steps:
+      - { icon: spark, title: "1. Send “IDEA”", text: "Tap the WhatsApp button. The message is filled in, just send it." }
+      - { icon: chat, title: "2. Get the list", text: "The 10 web app ideas arrive on your WhatsApp." }
+      - { icon: users, title: "3. Test one idea this week", text: "Pick one idea and offer it to five potential buyers before you build it." }
+    cta: "Send “IDEA” on WhatsApp"
+  monday:
+    eyebrow: "Next step (paid)"
+    title: "The list helps you choose, then the bootcamp has you build it yourself"
+    intro: "The list is free. If you want to build your idea right away, there's the AI-Era Web Dev bootcamp: one day, one person, one product. Picture next Monday morning: you head to work as usual, but you already have a product of your own."
+    items:
+      - { icon: globe, title: "Your app is online", text: "Not a mockup, not a slide. A link you can send straight to your first potential buyers." }
+      - { icon: store, title: "It already takes money", text: "QRIS payments are connected. The buyer scans, pays, and the transaction is recorded." }
+      - { icon: shield, title: "You're in control", text: "Want to change the price or add a feature? Ask the AI agent to do it. No waiting, let alone paying a programmer per revision." }
   why:
     eyebrow: "Why now"
     title: "At Google, three in four new lines of code are now written by AI"
@@ -160,7 +246,7 @@ en:
       - { pct: 25, m: 0, value: ">25%", label: "Oct 2024" }
       - { pct: 50, m: 12, value: "50%", label: "Fall 2025" }
       - { pct: 75, m: 18, value: "75%", label: "Apr 2026" }
-    note: "Google's engineers aren't idle: they direct agents, check the results and approve them. The way teams work is changing, and whoever leads the team has to understand that change. Scrum Masters, Project Managers and Product Managers who have never felt it first-hand will struggle to tell safe speed from reckless speed."
+    note: "Google's engineers aren't idle: they direct agents, check the results and approve them. So writing code is no longer what stands between you and a product of your own. What you need is to know what to build, who it's for, and how to check the AI agent's work. Those three are what you practise at the bootcamp."
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
     eyebrow: "The technology"
@@ -199,10 +285,10 @@ en:
         text: "AI regulatory analysis for government. In four months: US state and federal contracts, plus an $11M seed round."
         source: "Source: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "If people who aren't programmers can get this far, imagine your development team."
+    lesson: "If people who aren't programmers can get this far, your side-hustle idea can become a product too."
   agenda:
     eyebrow: "One day, one app"
-    title: "From an idea in your head to a product in production, with safeguards you understand"
+    title: "From an idea in your head to a product that takes money, with safeguards you understand"
     sessions:
       - when: "Morning"
         icon: terminal
@@ -210,8 +296,8 @@ en:
         items: ["Install Claude Code, open a project folder, learn Plan mode", "Build a personal website from one brief", "Publish to GitHub Pages: online with your own link"]
       - when: "Midday"
         icon: spark
-        title: "An MVP of your app idea"
-        items: ["From idea to a clear brief", "Building with the agent, step by step", "Database and login with Supabase", "A first version people can try"]
+        title: "An MVP of your side-hustle idea"
+        items: ["From idea to a clear brief", "Building with the agent, step by step", "Database and login with Supabase", "A first version potential buyers can try"]
       - when: "Afternoon"
         icon: chart
         title: "QRIS & observability"
@@ -219,42 +305,52 @@ en:
       - when: "Evening"
         icon: shield
         title: "Maintenance & scale-up"
-        items: ["Technical: regression tests, backups, security, and performance as users grow", "Non-technical: handling user feedback, marketing & fundraising"]
+        items: ["Technical: regression tests, backups, security, and performance as users grow", "Non-technical: handling user feedback, marketing, and landing your first customers"]
     note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian."
   takeaway:
     eyebrow: "What you take home"
-    title: "Not a certificate, but a working product and a new way of thinking about leading your team"
+    title: "Not a certificate, but a working product that takes money"
     items:
       - "Your personal website and app MVP, online with a link you can share."
       - "A database and login with Supabase, plus QRIS payments connected."
       - "Observability, so you know right away when something breaks."
       - "What you need to maintain and grow the app after the bootcamp, technical and non-technical."
-      - "First-hand understanding of where AI can safely speed up development, and where the team still has to check, to take into your next sprint."
+      - "The ability to change and add features yourself with an AI agent, without waiting for or paying a programmer."
     who_title: "Who it's for"
-    who: "Scrum Masters, Project Managers and Product Managers who want to stay relevant and lead their teams in the age of AI agents. No coding needed."
+    who: "Office workers and digital entrepreneurs who want to build a money-making web app without paying a programmer. No coding needed."
     bring_title: "What to bring"
-    bring: "A laptop, an internet connection, and one app idea. A preparation guide is sent before the day."
+    bring: "A laptop, an internet connection, and one app idea. No idea yet? Get the 10 free ideas on WhatsApp first. A preparation guide is sent before the day."
   price:
     eyebrow: "Investment"
     title: "One full day, one product of your own"
-    early_label: "Early bird · before 10 December 2026"
-    early_sub: "per participant, one-time. Save Rp 1,200,000."
-    regular_label: "Regular price"
-    regular_sub: "per participant, one-time"
+    bootcamp_label: "AI-Era Web Dev bootcamp · 1 day"
+    bootcamp_sub: "per participant, one-time"
+    addon_label: "Add-on · 1-month product guidance"
+    addon_sub: "Optional, after the bootcamp. One month of end-to-end guidance: from the MVP you built at the bootcamp to a product that's ready to sell and that you can maintain yourself."
     cta: "Register at s.id/awd26"
-    compare_title: "Bonus: you'll know what an MVP should cost"
-    compare_intro: "Vendors who already use AI charge Rp 4.9 million to Rp 50 million. Once you've built one yourself, you can judge vendor quotes far more clearly."
+    compare_title: "Compare it with paying a vendor for one app"
+    compare_intro: "Vendors who already use AI charge Rp 4.9 million to Rp 50 million for one app, and bill every revision again. At the bootcamp you pay once and go home with the app and the skill to build the next one."
     rows:
-      - { label: "This bootcamp · early bird", value: "Rp 3.5M", juta: 3.5, ours: true }
-      - { label: "This bootcamp · regular", value: "Rp 4.7M", juta: 4.7, ours: true }
+      - { label: "This bootcamp · 1 day", value: "Rp 2.1M", juta: 2.1, ours: true }
+      - { label: "Bootcamp + 1-month guidance", value: "Rp 6.2M", juta: 6.2, ours: true }
       - { label: "AI vendor: web app with login & forms, 14 days", value: "Rp 4.9M", juta: 4.9 }
       - { label: "AI vendor: online store with payments, 30 days", value: "Rp 9.8M", juta: 9.8 }
       - { label: "AI vendor: custom web app, 30 days", value: "Rp 20M", juta: 20 }
       - { label: "AI vendor: large-scale platform, 60 days", value: "Rp 50M", juta: 50 }
-    compare_note: "The real difference: who holds control. A vendor charges per revision; at the bootcamp you build and maintain it yourself, and change features directly with an AI agent."
+    compare_note: "The real difference: who holds control. A vendor charges per revision; after the bootcamp, you build, maintain and change features yourself with an AI agent."
     compare_source: "Vendor prices: Fastwork, “Vibecode Buat Webapps Cepat Murah” (starting price per package), and the vibe-coding software house WHITE. Accessed December 2026. What you build at the bootcamp is your own MVP, not an enterprise system; this comparison is about cost and control."
+  faq:
+    eyebrow: "Questions"
+    title: "What people usually ask"
+    items:
+      - { q: "Is the list of 10 ideas really free?", a: "Yes. You don't pay anything and you don't have to join the bootcamp." }
+      - { q: "I can't code. Can I still build the app?", a: "Yes. You explain what to build in everyday language, and the AI agent writes and runs the code. Your job is to review the result and give feedback." }
+      - { q: "Is this side hustle safe with my office job?", a: "The list includes guardrails: don't use company data or working hours, and check your contract on side work. If in doubt, ask HR before you start selling." }
+      - { q: "Will the app definitely make money?", a: "Nobody can promise that. What you get: an app that's online and takes QRIS payments, plus a way to test demand before you spend time and money." }
+      - { q: "Why WhatsApp?", a: "So the list reaches you right away, and you can ask about any idea you'd like to discuss." }
   final:
-    title: "Monday morning, you do the demo"
-    lead: "One day is enough to experience first-hand how teams work in the age of AI agents, and to go home with a product already in production."
-    cta: "Register now"
+    title: "Time for your idea to make money"
+    lead: "Start with the 10 free ideas. Once you've picked one, one bootcamp day is enough to build it to the point where it takes money."
+    cta: "Send “IDEA” on WhatsApp"
+    cta_secondary: "Register for the bootcamp"
     small: "Want this bootcamp for your team or community? Email"

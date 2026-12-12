@@ -8,67 +8,109 @@
 <link rel="stylesheet" href="{{ "/assets/css/opc.css" | relative_url }}">
 
 <!-- ============================== Hero ============================== -->
+{%- comment -%} Centered, one column, like the lead-magnet page /ai-era-web-dev-guide/. {%- endcomment -%}
 <section class="cc-hero cc-dark opc-hero">
   <div class="cc-hero-bg" aria-hidden="true">
     <span class="cc-glow cc-glow--warm"></span>
     <span class="cc-glow cc-glow--blue"></span>
   </div>
-  <div class="cc-container cc-hero-grid">
-    <div class="cc-hero-copy">
-      <p class="cc-badge" data-reveal><span class="cc-live-dot"></span>{{ o.hero.badge }}</p>
-      <h1 data-reveal style="--d:1">{{ o.hero.title_html }}</h1>
-      <p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead }}</p>
-      <div class="cc-actions" data-reveal style="--d:3">
-        <a class="cc-btn cc-btn--warm" href="{{ num.register_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
-        <a class="cc-btn cc-btn--ghost" href="#agenda">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
-      </div>
-      <p class="opc-early" data-reveal style="--d:4">{% include cc-icon.html name="clock" size=16 %}<span>{{ o.hero.early_html }}</span></p>
+  <div class="cc-container opc-hero-center">
+    <p class="cc-badge" data-reveal><span class="cc-live-dot"></span>{{ o.hero.badge }}</p>
+    <h1 data-reveal style="--d:1">{{ o.hero.title_html }}</h1>
+    <p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead }}</p>
+    <div class="cc-actions" data-reveal style="--d:3">
+      <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
+      <a class="cc-btn cc-btn--ghost cc-btn--lg" href="#bootcamp">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
     </div>
-    {%- comment -%} The app scene from /agentic-indonesia/ (words: _data/claude_code_id.yml terminal.scenes[0]). {%- endcomment -%}
-    {%- assign cid = site.data.claude_code_id[site.active_lang] | default: site.data.claude_code_id.id -%}
-    {%- assign sc = cid.terminal.scenes[0] -%}
-    {%- assign r = sc.result -%}
-    <div class="cc-hero-visual opc-hero-visual" data-reveal style="--d:2">
-      <div class="cc-term" data-cc-terminal>
-        <div class="cc-term-bar">
-          <span class="cc-dots"><i></i><i></i><i></i></span>
-          <span class="cc-term-title"><span data-scene="0" class="is-scene">{{ sc.title }}</span></span>
-          <span class="cc-term-note">{{ cid.terminal.note }}</span>
-        </div>
-        <div class="cc-term-body">
-          <div class="cc-term-scene is-scene" data-scene="0">
-            <p class="cc-term-prompt"><span class="cc-term-caret">&gt;</span> <span data-cc-type>{{ sc.prompt }}</span><span class="cc-cursor" aria-hidden="true"></span></p>
-            <ul class="cc-term-steps">
-              {%- for st in sc.steps %}
-              <li class="cc-term-step{% if forloop.last %} cc-term-step--done{% endif %}">{% if forloop.last %}{% include cc-icon.html name="spark" size=16 %}{% else %}{% include cc-icon.html name="check" size=16 %}{% endif %}<span>{{ st }}</span></li>
-              {%- endfor %}
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="cc-preview cc-preview--app is-scene" data-scene="0" aria-hidden="true">
-        <div class="cc-app">
-          <div class="cc-app-top"><strong>{{ r.title }}</strong><span>{{ r.month }}</span></div>
-          <p class="cc-app-label">{{ r.label }}</p>
-          <p class="cc-app-big">{{ r.value }}</p>
-          <span class="cc-app-meter"><i></i></span>
-          <ul class="cc-app-cats">
-            {%- for cat in r.cats %}<li><i></i>{{ cat.name }}<b>{{ cat.amount }}</b></li>{%- endfor %}
-          </ul>
-          <span class="cc-app-fab">+</span>
-        </div>
-      </div>
-      <span class="cc-chip cc-chip--b cc-chip--app is-scene" data-scene="0">{% include cc-icon.html name=sc.chip_icon size=16 %}{{ sc.chip }}</span>
+    <p class="cc-small" data-reveal style="--d:4">{{ o.hero.small }}</p>
+  </div>
+</section>
+
+<!-- ============================= Problem ============================ -->
+<section class="cc-section">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.problem.eyebrow }}</p>
+      <h2>{{ o.problem.title }}</h2>
+    </header>
+    <div class="cc-features">
+      {%- for f in o.problem.items %}
+      <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
+        <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </article>
+      {%- endfor %}
     </div>
   </div>
 </section>
 
-<!-- ============================= Monday ============================= -->
-<section class="cc-section opc-monday">
+<!-- ============================ Freebie ============================= -->
+<section class="cc-section cc-section--surface">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.freebie.eyebrow }}</p>
+      <h2>{{ o.freebie.title }}</h2>
+    </header>
+    <ol class="opc-list">
+      {%- for f in o.freebie.items %}
+      <li data-reveal style="--d:{{ forloop.index0 }}"><span class="opc-step-num">{{ forloop.index }}</span><div><h3>{{ f.title }}</h3><p>{{ f.text }}</p></div></li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== Fit =============================== -->
+<section class="cc-section">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.fit.eyebrow }}</p>
+      <h2>{{ o.fit.title }}</h2>
+    </header>
+    <div class="opc-split">
+      <article class="opc-info" data-reveal style="--d:1">
+        <span class="opc-info-icon">{% include cc-icon.html name="check" size=22 %}</span>
+        <h3>{{ o.fit.good_title }}</h3>
+        <ul>{% for x in o.fit.good %}<li>{{ x }}</li>{% endfor %}</ul>
+      </article>
+      <article class="opc-info opc-info--muted" data-reveal style="--d:2">
+        <span class="opc-info-icon">{% include cc-icon.html name="cross" size=22 %}</span>
+        <h3>{{ o.fit.bad_title }}</h3>
+        <ul>{% for x in o.fit.bad %}<li>{{ x }}</li>{% endfor %}</ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ Get it ============================== -->
+<section class="cc-section cc-section--surface">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.get.eyebrow }}</p>
+      <h2>{{ o.get.title }}</h2>
+    </header>
+    <div class="cc-features">
+      {%- for f in o.get.steps %}
+      <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
+        <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    <div class="cc-actions cc-actions--center" data-reveal style="margin-top:32px">
+      <a class="cc-btn cc-btn--warm" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{{ o.get.cta }}{% include cc-icon.html name="arrow" size=18 %}</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Next step: the bootcamp ==================== -->
+<section class="cc-section opc-monday" id="bootcamp">
   <div class="cc-container">
     <header class="cc-head" data-reveal>
       <p class="cc-eyebrow">{{ o.monday.eyebrow }}</p>
       <h2>{{ o.monday.title }}</h2>
+      <p class="cc-sub">{{ o.monday.intro }}</p>
     </header>
     <div class="cc-features">
       {%- for f in o.monday.items %}
@@ -226,15 +268,15 @@
     </header>
     <div class="opc-prices">
       <article class="opc-price opc-price--early" data-reveal style="--d:1">
-        <p class="opc-price-label">{{ o.price.early_label }}</p>
-        <p class="opc-price-amount">{{ num.price_early }}</p>
-        <p class="opc-price-sub">{{ o.price.early_sub }}</p>
+        <p class="opc-price-label">{{ o.price.bootcamp_label }}</p>
+        <p class="opc-price-amount">{{ num.price_regular }}</p>
+        <p class="opc-price-sub">{{ o.price.bootcamp_sub }}</p>
         <a class="cc-btn cc-btn--warm" href="{{ num.register_url }}" target="_blank" rel="noopener">{{ o.price.cta }}{% include cc-icon.html name="arrow" size=18 %}</a>
       </article>
-      <article class="opc-price" data-reveal style="--d:2">
-        <p class="opc-price-label">{{ o.price.regular_label }}</p>
-        <p class="opc-price-amount">{{ num.price_regular }}</p>
-        <p class="opc-price-sub">{{ o.price.regular_sub }}</p>
+      <article class="opc-price opc-price--addon" data-reveal style="--d:2">
+        <p class="opc-price-label">{{ o.price.addon_label }}</p>
+        <p class="opc-price-amount">{{ num.price_guidance }}</p>
+        <p class="opc-price-sub">{{ o.price.addon_sub }}</p>
       </article>
     </div>
 
@@ -256,6 +298,21 @@
   </div>
 </section>
 
+<!-- =============================== FAQ ============================== -->
+<section class="cc-section">
+  <div class="cc-container">
+    <header class="cc-head" data-reveal>
+      <p class="cc-eyebrow">{{ o.faq.eyebrow }}</p>
+      <h2>{{ o.faq.title }}</h2>
+    </header>
+    <div class="opc-faq">
+      {%- for f in o.faq.items %}
+      <details data-reveal><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
 <!-- ============================== Final ============================= -->
 <section class="cc-final cc-dark">
   <div class="cc-hero-bg" aria-hidden="true"><span class="cc-glow cc-glow--warm cc-glow--center"></span></div>
@@ -263,7 +320,8 @@
     <h2 data-reveal>{{ o.final.title }}</h2>
     <p class="cc-lead" data-reveal style="--d:1">{{ o.final.lead }}</p>
     <div class="cc-actions cc-actions--center" data-reveal style="--d:2">
-      <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ num.register_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.final.cta }}</a>
+      <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.final.cta }}</a>
+      <a class="cc-btn cc-btn--ghost cc-btn--lg" href="{{ num.register_url }}" target="_blank" rel="noopener">{{ o.final.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
     </div>
     <p class="cc-small" data-reveal style="--d:3">{{ o.final.small }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   </div>
