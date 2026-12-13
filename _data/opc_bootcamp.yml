@@ -1,8 +1,8 @@
 # Words for /ai-era-web-dev-bootcamp/ (page name: AI-Era Web Dev) (template: _includes/opc-bootcamp.html).
 # Source: trainings/Agentic Web Development/proposal-harga.html. Prices (bootcamp and
 # add-on) live under "numbers" so both languages stay in step.
-# Narrative: a free lead magnet first (10 web app ideas for office workers' side hustles,
-# sent by WhatsApp), then the paid bootcamp as the next step. Audience: digital
+# Narrative: a free lead magnet first (PDF: 3 web apps that cut costs Indonesian businesses
+# can't avoid, sent by WhatsApp; source: trainings/.../lead-magnet-ide-side-hustle/hemat-biaya-wajib.pdf), then the paid bootcamp as the next step. Audience: digital
 # entrepreneurs who want a cash-making web app without paying a programmer.
 numbers:
   register_url: "https://s.id/awd26"
@@ -11,31 +11,31 @@ numbers:
 
 id:
   hero:
-    badge: "Gratis · 10 ide web app untuk side hustle karyawan kantoran"
+    badge: "Gratis · PDF 3 web app untuk memangkas biaya wajib UMKM"
     title_html: 'Bangun web app yang menghasilkan uang, <span class="cc-grad">tanpa membayar programmer</span>'
-    lead: "Mulai dari 10 ide web app yang lahir dari pekerjaan kantor: siapa pembelinya, berapa harga wajarnya, dan cara mengetesnya sebelum kamu membangun. Setelah memilih satu, bangun sendiri dengan agen AI. Kamu yang menjelaskan, agen AI yang menulis kodenya."
-    cta_primary: "Kirim “IDE” via WhatsApp"
+    lead: "Mulai dari tiga biaya yang tidak bisa dihindari UMKM: pajak, payroll & BPJS, dan komisi aplikasi pesan-antar. Untuk setiap kasus, kamu lihat solusi yang dipakai sekarang, berapa biayanya, dan web app yang bisa kamu tawarkan jauh lebih murah. Setelah memilih satu, bangun sendiri dengan agen AI. Kamu yang menjelaskan, agen AI yang menulis kodenya."
+    cta_primary: "Kirim “HEMAT” via WhatsApp"
     cta_secondary: "Lihat bootcamp"
-    small: "Gratis. Daftar idenya dikirim lewat WhatsApp. Tidak perlu bisa coding."
+    small: "Gratis. PDF-nya dikirim lewat WhatsApp. Tidak perlu bisa coding."
     img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
     chip: "Tidak perlu bisa coding"
-  freebie_url: "https://wa.me/6289678601060?text=IDE%20-%20saya%20mau%2010%20ide%20web%20app%20untuk%20side%20hustle"
+  freebie_url: "https://wa.me/6289678601060?text=HEMAT%20-%20saya%20mau%20PDF%203%20web%20app%20untuk%20memangkas%20biaya%20wajib%20UMKM"
   problem:
     eyebrow: "Masalahnya"
     title: "Punya ide aplikasi, tapi dua jalan yang biasa dipilih sama-sama mahal"
     items:
       - { icon: briefcase, title: "Membayar programmer atau vendor", text: "Rp 4,9 juta sampai Rp 50 juta untuk satu aplikasi, sebelum kamu tahu ada yang mau membayar atau tidak. Setiap revisi ditagih lagi." }
       - { icon: clock, title: "Belajar coding sendiri", text: "Berbulan-bulan tutorial di sela jam kantor. Sering kali semangatnya habis duluan sebelum aplikasinya jadi." }
-      - { icon: chart, title: "Hasilnya sama", text: "Idenya tetap di catatan HP, dan belum ada rupiah yang masuk. Daftar ide ini membantu kamu memilih ide yang layak dibangun." }
+      - { icon: chart, title: "Hasilnya sama", text: "Idenya tetap di catatan HP, dan belum ada rupiah yang masuk. PDF gratis ini membantu kamu memilih ide yang pembelinya jelas: usaha yang sudah membayar mahal untuk masalah itu." }
   freebie:
-    eyebrow: "Isi daftar idenya"
-    title: "10 ide web app untuk side hustle karyawan kantoran, lengkap dengan cara mengetesnya"
+    eyebrow: "Isi PDF-nya"
+    title: "3 biaya yang tidak bisa dihindari UMKM, dan web app untuk memangkasnya"
     items:
-      - { title: "10 ide dari masalah sehari-hari di kantor", text: "Masalah yang kamu temui setiap hari di kantor sering juga dialami kantor lain. Di situlah calon pembelimu." }
-      - { title: "Siapa pembelinya dan berapa harganya", text: "Untuk setiap ide: siapa yang membayar, kisaran harga yang wajar, dan model bayarnya, sekali bayar atau langganan." }
-      - { title: "Cukup kecil untuk dibangun dalam satu hari", text: "Semua ide dipilih supaya versi pertamanya bisa kamu bangun sendiri dengan agen AI, tanpa programmer." }
-      - { title: "Cara tes permintaan sebelum membangun", text: "Tawarkan dulu lewat satu halaman sederhana dan minta pre-order. Kalau belum ada yang mau membayar, kamu hemat waktu berminggu-minggu." }
-      - { title: "Rambu supaya aman dengan kantor", text: "Yang perlu kamu cek supaya side hustle tidak bentrok dengan pekerjaan utama: kontrak kerja, data perusahaan, dan jam kerja." }
+      - { title: "Pajak UMKM", text: "PPh Final 0,5% wajib disetor tiap bulan lewat Coretax. Banyak usaha membayar jasa pembukuan Rp 500.000–3.000.000/bulan untuk itu. Tawaranmu: asisten pajak Rp 99.000/bulan." }
+      - { title: "Payroll, BPJS & absensi", text: "Iuran BPJS wajib disetor sebelum tanggal 15, dan software payroll menagih per karyawan. Tawaranmu: Rp 99.000/bulan flat sampai 20 karyawan, absensi sudah termasuk." }
+      - { title: "Komisi aplikasi pesan-antar", text: "Kafe dan warung kehilangan 20–30% per pesanan, termasuk dari pelanggan lama. Tawaranmu: halaman pesan langsung Rp 149.000/bulan, tanpa komisi." }
+      - { title: "Solusi sekarang vs tawaranmu", text: "Untuk setiap kasus: biaya solusi yang dipakai sekarang, harga tawaranmu, dan hitungan hemat yang bisa langsung kamu tunjukkan ke calon pembeli." }
+      - { title: "Yang dibangun, cara menjual, dan rambunya", text: "Versi pertama yang bisa kamu bangun dalam satu hari, jalur monetisasi, tes minggu ini, rambu, dan sumber setiap angka." }
   fit:
     eyebrow: "Untuk siapa"
     title: "Cocok untuk kamu yang punya ide, bukan yang ingin jadi programmer"
@@ -52,14 +52,14 @@ id:
     eyebrow: "Cara mendapatkannya"
     title: "Tiga langkah, kurang dari satu menit"
     steps:
-      - { icon: spark, title: "1. Kirim “IDE”", text: "Klik tombol WhatsApp. Pesannya sudah terisi, tinggal kirim." }
-      - { icon: chat, title: "2. Terima daftarnya", text: "10 ide web app dikirim ke WhatsApp kamu." }
-      - { icon: users, title: "3. Tes satu ide minggu ini", text: "Pilih satu ide, lalu tawarkan ke lima calon pembeli sebelum kamu membangunnya." }
-    cta: "Kirim “IDE” via WhatsApp"
+      - { icon: spark, title: "1. Kirim “HEMAT”", text: "Klik tombol WhatsApp. Pesannya sudah terisi, tinggal kirim." }
+      - { icon: chat, title: "2. Terima PDF-nya", text: "PDF tiga kasus dikirim ke WhatsApp kamu." }
+      - { icon: users, title: "3. Tes satu kasus minggu ini", text: "Pilih satu kasus, lalu tanyakan ke 10 calon pembeli berapa yang mereka bayar sekarang." }
+    cta: "Kirim “HEMAT” via WhatsApp"
   monday:
     eyebrow: "Langkah berikutnya (berbayar)"
-    title: "Daftar ide membantu kamu memilih, lalu bootcamp membuat kamu membangunnya sendiri"
-    intro: "Daftar idenya gratis. Kalau kamu ingin langsung membangun idemu, ada bootcamp AI-Era Web Dev: satu hari, satu orang, satu produk. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya produk sendiri."
+    title: "PDF-nya membantu kamu memilih, lalu bootcamp membuat kamu membangunnya sendiri"
+    intro: "PDF-nya gratis. Kalau kamu ingin langsung membangun idemu, ada bootcamp AI-Era Web Dev: satu hari, satu orang, satu produk. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya produk sendiri."
     items:
       - { icon: globe, title: "Aplikasimu sudah online", text: "Bukan mockup, bukan slide. Link yang bisa langsung kamu kirim ke calon pembeli pertama." }
       - { icon: store, title: "Sudah bisa menerima uang", text: "Pembayaran lewat QRIS tersambung. Pembeli scan, bayar, dan transaksinya tercatat." }
@@ -112,7 +112,7 @@ id:
         text: "Analisis regulasi berbasis AI untuk pemerintah. Dalam empat bulan: kontrak pemerintah negara bagian dan federal AS, plus pendanaan seed US$11 juta."
         source: "Sumber: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini, ide side hustle kamu juga bisa jadi produk."
+    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini, kamu juga bisa membangun salah satu dari tiga kasus itu."
   agenda:
     eyebrow: "Satu hari, satu aplikasi"
     title: "Dari ide di kepala sampai produk yang menerima uang, dengan pengaman yang kamu pahami"
@@ -123,7 +123,7 @@ id:
         items: ["Pasang Claude Code, buka folder proyek, belajar mode Plan", "Bangun website pribadi dari satu brief", "Publish ke GitHub Pages: online dengan link sendiri"]
       - when: "Siang"
         icon: spark
-        title: "MVP dari ide side hustle-mu"
+        title: "MVP dari ide pilihanmu"
         items: ["Dari ide ke brief yang jelas", "Development bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Versi pertama yang sudah bisa dicoba calon pembeli"]
       - when: "Sore"
         icon: chart
@@ -146,7 +146,7 @@ id:
     who_title: "Untuk siapa"
     who: "Karyawan kantoran dan digital entrepreneur yang ingin membangun web app penghasil uang tanpa membayar programmer. Tidak perlu bisa coding."
     bring_title: "Yang perlu disiapkan"
-    bring: "Laptop, koneksi internet, dan satu ide aplikasi. Belum punya ide? Ambil dulu 10 ide gratisnya lewat WhatsApp. Panduan persiapan dikirim sebelum hari H."
+    bring: "Laptop, koneksi internet, dan satu ide aplikasi. Belum punya ide? Ambil dulu PDF tiga kasusnya lewat WhatsApp. Panduan persiapan dikirim sebelum hari H."
   price:
     eyebrow: "Investasi"
     title: "Satu hari penuh, satu produk milikmu"
@@ -170,45 +170,45 @@ id:
     eyebrow: "Pertanyaan"
     title: "Yang biasanya ditanyakan"
     items:
-      - { q: "Daftar 10 idenya benar-benar gratis?", a: "Ya. Kamu tidak perlu membayar apa pun dan tidak wajib ikut bootcamp." }
+      - { q: "PDF-nya benar-benar gratis?", a: "Ya. Kamu tidak perlu membayar apa pun dan tidak wajib ikut bootcamp." }
       - { q: "Saya tidak bisa coding. Tetap bisa membangun aplikasinya?", a: "Bisa. Kamu menjelaskan apa yang mau dibangun dalam bahasa sehari-hari, agen AI yang menulis dan menjalankan kodenya. Tugasmu menilai hasilnya dan memberi masukan." }
-      - { q: "Apakah side hustle ini aman dengan pekerjaan kantor saya?", a: "Daftar idenya menyertakan rambu: jangan memakai data atau jam kerja kantor, dan cek kontrak kerjamu soal pekerjaan sampingan. Kalau ragu, tanyakan ke HR sebelum mulai menjual." }
+      - { q: "Apakah side hustle ini aman dengan pekerjaan kantor saya?", a: "Setiap kasus di PDF punya rambunya sendiri, termasuk jangan memakai data atau template kantor. Cek juga kontrak kerjamu soal pekerjaan sampingan. Kalau ragu, tanyakan ke HR sebelum mulai menjual." }
       - { q: "Apakah aplikasinya pasti menghasilkan uang?", a: "Tidak ada yang bisa menjaminnya. Yang kamu dapat: aplikasi yang sudah online dan bisa menerima QRIS, plus cara mengetes permintaan sebelum menghabiskan waktu dan uang." }
-      - { q: "Kenapa lewat WhatsApp?", a: "Supaya daftarnya langsung sampai, dan kamu bisa bertanya kalau ada ide yang ingin didiskusikan." }
+      - { q: "Kenapa lewat WhatsApp?", a: "Supaya PDF-nya langsung sampai, dan kamu bisa bertanya kalau ada kasus yang ingin didiskusikan." }
   final:
     title: "Saatnya idemu menghasilkan uang"
-    lead: "Mulai dari 10 ide gratisnya. Kalau sudah memilih, satu hari bootcamp cukup untuk membangunnya sampai bisa menerima uang."
-    cta: "Kirim “IDE” via WhatsApp"
+    lead: "Mulai dari PDF gratisnya. Kalau sudah memilih satu kasus, satu hari bootcamp cukup untuk membangunnya sampai bisa menerima uang."
+    cta: "Kirim “HEMAT” via WhatsApp"
     cta_secondary: "Daftar bootcamp"
     small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
 
 en:
   hero:
-    badge: "Free · 10 web app ideas for office workers' side hustles"
+    badge: "Free · PDF: 3 web apps that cut costs businesses can't avoid"
     title_html: 'Build a web app that makes money, <span class="cc-grad">without paying a programmer</span>'
-    lead: "Start with 10 web app ideas that come out of office work: who buys, what a fair price is, and how to test demand before you build. Once you've picked one, build it yourself with an AI agent. You explain, the agent writes the code."
-    cta_primary: "Send “IDEA” on WhatsApp"
+    lead: "Start with three costs Indonesian small businesses can't avoid: tax, payroll & BPJS, and food-delivery app commissions. For each case you see what businesses use now, what it costs them, and the web app you can offer for far less. Once you've picked one, build it yourself with an AI agent. You explain, the agent writes the code."
+    cta_primary: "Send “SAVE” on WhatsApp"
     cta_secondary: "See the bootcamp"
-    small: "Free. The list is sent on WhatsApp. No coding needed."
+    small: "Free. The PDF (in Indonesian) is sent on WhatsApp. No coding needed."
     img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
     chip: "No coding needed"
-  freebie_url: "https://wa.me/6289678601060?text=IDEA%20-%20I%20want%20the%2010%20web%20app%20side%20hustle%20ideas"
+  freebie_url: "https://wa.me/6289678601060?text=SAVE%20-%20I%20want%20the%20PDF%20on%203%20web%20apps%20that%20cut%20compulsory%20business%20costs"
   problem:
     eyebrow: "The problem"
     title: "You have an app idea, but the two usual routes both cost too much"
     items:
       - { icon: briefcase, title: "Paying a programmer or vendor", text: "Rp 4.9 million to Rp 50 million for one app, before you know whether anyone will pay for it. Every revision is billed again." }
       - { icon: clock, title: "Learning to code yourself", text: "Months of tutorials squeezed around office hours. Often the motivation runs out before the app is done." }
-      - { icon: chart, title: "Same result", text: "The idea stays in your phone's notes, and no money comes in. This list helps you pick an idea worth building." }
+      - { icon: chart, title: "Same result", text: "The idea stays in your phone's notes, and no money comes in. This free PDF helps you pick an idea with clear buyers: businesses already paying a lot for that problem." }
   freebie:
-    eyebrow: "What's in the list"
-    title: "10 web app ideas for office workers' side hustles, with how to test each one"
+    eyebrow: "What's in the PDF"
+    title: "3 costs Indonesian small businesses can't avoid, and a web app to cut each one"
     items:
-      - { title: "10 ideas from everyday office problems", text: "The problems you meet at work every day are often shared by other offices. That's where your buyers are." }
-      - { title: "Who buys and what to charge", text: "For each idea: who pays, a fair price range, and how they pay, one-off or subscription." }
-      - { title: "Small enough to build in one day", text: "Every idea is chosen so you can build the first version yourself with an AI agent, without a programmer." }
-      - { title: "How to test demand before building", text: "Offer it first on one simple page and ask for pre-orders. If nobody will pay yet, you've saved weeks." }
-      - { title: "Guardrails to stay safe with your employer", text: "What to check so the side hustle doesn't clash with your main job: your contract, company data and working hours." }
+      - { title: "Small-business tax", text: "The 0.5% final income tax must be paid every month through Coretax. Many businesses pay a bookkeeping service Rp 500,000–3,000,000 a month for it. Your offer: a tax assistant at Rp 99,000 a month." }
+      - { title: "Payroll, BPJS & attendance", text: "BPJS contributions are due before the 15th, and payroll software charges per employee. Your offer: Rp 99,000 a month flat for up to 20 employees, attendance included." }
+      - { title: "Food-delivery app commissions", text: "Cafés and food stalls lose 20–30% of every order, even from regulars. Your offer: a direct-order page at Rp 149,000 a month, no commission." }
+      - { title: "Today's solution vs your offer", text: "For each case: what the current solutions cost, your price, and a savings calculation you can show a potential buyer." }
+      - { title: "What to build, how to sell it, and the guardrails", text: "A first version you can build in one day, a path to revenue, a test to run this week, guardrails, and a source for every number." }
   fit:
     eyebrow: "Who it's for"
     title: "For people with ideas, not people who want to become programmers"
@@ -225,14 +225,14 @@ en:
     eyebrow: "How to get it"
     title: "Three steps, under a minute"
     steps:
-      - { icon: spark, title: "1. Send “IDEA”", text: "Tap the WhatsApp button. The message is filled in, just send it." }
-      - { icon: chat, title: "2. Get the list", text: "The 10 web app ideas arrive on your WhatsApp." }
-      - { icon: users, title: "3. Test one idea this week", text: "Pick one idea and offer it to five potential buyers before you build it." }
-    cta: "Send “IDEA” on WhatsApp"
+      - { icon: spark, title: "1. Send “SAVE”", text: "Tap the WhatsApp button. The message is filled in, just send it." }
+      - { icon: chat, title: "2. Get the PDF", text: "The three-case PDF arrives on your WhatsApp." }
+      - { icon: users, title: "3. Test one case this week", text: "Pick one case and ask 10 potential buyers what they pay today." }
+    cta: "Send “SAVE” on WhatsApp"
   monday:
     eyebrow: "Next step (paid)"
-    title: "The list helps you choose, then the bootcamp has you build it yourself"
-    intro: "The list is free. If you want to build your idea right away, there's the AI-Era Web Dev bootcamp: one day, one person, one product. Picture next Monday morning: you head to work as usual, but you already have a product of your own."
+    title: "The PDF helps you choose, then the bootcamp has you build it yourself"
+    intro: "The PDF is free. If you want to build your idea right away, there's the AI-Era Web Dev bootcamp: one day, one person, one product. Picture next Monday morning: you head to work as usual, but you already have a product of your own."
     items:
       - { icon: globe, title: "Your app is online", text: "Not a mockup, not a slide. A link you can send straight to your first potential buyers." }
       - { icon: store, title: "It already takes money", text: "QRIS payments are connected. The buyer scans, pays, and the transaction is recorded." }
@@ -285,7 +285,7 @@ en:
         text: "AI regulatory analysis for government. In four months: US state and federal contracts, plus an $11M seed round."
         source: "Source: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "If people who aren't programmers can get this far, your side-hustle idea can become a product too."
+    lesson: "If people who aren't programmers can get this far, you can build one of these three cases too."
   agenda:
     eyebrow: "One day, one app"
     title: "From an idea in your head to a product that takes money, with safeguards you understand"
@@ -296,7 +296,7 @@ en:
         items: ["Install Claude Code, open a project folder, learn Plan mode", "Build a personal website from one brief", "Publish to GitHub Pages: online with your own link"]
       - when: "Midday"
         icon: spark
-        title: "An MVP of your side-hustle idea"
+        title: "An MVP of the idea you picked"
         items: ["From idea to a clear brief", "Building with the agent, step by step", "Database and login with Supabase", "A first version potential buyers can try"]
       - when: "Afternoon"
         icon: chart
@@ -319,7 +319,7 @@ en:
     who_title: "Who it's for"
     who: "Office workers and digital entrepreneurs who want to build a money-making web app without paying a programmer. No coding needed."
     bring_title: "What to bring"
-    bring: "A laptop, an internet connection, and one app idea. No idea yet? Get the 10 free ideas on WhatsApp first. A preparation guide is sent before the day."
+    bring: "A laptop, an internet connection, and one app idea. No idea yet? Get the three-case PDF on WhatsApp first. A preparation guide is sent before the day."
   price:
     eyebrow: "Investment"
     title: "One full day, one product of your own"
@@ -343,14 +343,14 @@ en:
     eyebrow: "Questions"
     title: "What people usually ask"
     items:
-      - { q: "Is the list of 10 ideas really free?", a: "Yes. You don't pay anything and you don't have to join the bootcamp." }
+      - { q: "Is the PDF really free?", a: "Yes. You don't pay anything and you don't have to join the bootcamp." }
       - { q: "I can't code. Can I still build the app?", a: "Yes. You explain what to build in everyday language, and the AI agent writes and runs the code. Your job is to review the result and give feedback." }
-      - { q: "Is this side hustle safe with my office job?", a: "The list includes guardrails: don't use company data or working hours, and check your contract on side work. If in doubt, ask HR before you start selling." }
+      - { q: "Is this side hustle safe with my office job?", a: "Each case in the PDF has its own guardrails, including not using company data or templates. Also check your contract on side work. If in doubt, ask HR before you start selling." }
       - { q: "Will the app definitely make money?", a: "Nobody can promise that. What you get: an app that's online and takes QRIS payments, plus a way to test demand before you spend time and money." }
-      - { q: "Why WhatsApp?", a: "So the list reaches you right away, and you can ask about any idea you'd like to discuss." }
+      - { q: "Why WhatsApp?", a: "So the PDF reaches you right away, and you can ask about any case you'd like to discuss." }
   final:
     title: "Time for your idea to make money"
-    lead: "Start with the 10 free ideas. Once you've picked one, one bootcamp day is enough to build it to the point where it takes money."
-    cta: "Send “IDEA” on WhatsApp"
+    lead: "Start with the free PDF. Once you've picked a case, one bootcamp day is enough to build it to the point where it takes money."
+    cta: "Send “SAVE” on WhatsApp"
     cta_secondary: "Register for the bootcamp"
     small: "Want this bootcamp for your team or community? Email"
