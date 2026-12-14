@@ -159,7 +159,7 @@ id:
     addon_label: "Upgrade · 1 bulan product setup & marketing"
     addon_sub: "Opsional, setelah bootcamp. Satu bulan penuh: product setup, harga, halaman penawaran, dan marketing, sampai aplikasimu siap ditawarkan ke pembeli pertama. Bootcamp untuk membuat, upgrade untuk menjual."
     cta: "Daftar di s.id/awd26"
-    compare_title: "Berapa harga tiga aplikasi ini kalau dipesan ke vendor?"
+    compare_title: "Berapa harga tiga aplikasi ini kalau kamu pesan ke vendor (sub-con)?"
     compare_intro: "Kami pakai harga awal paket vendor yang sudah memakai AI, untuk aplikasi yang paling mirip. Totalnya lebih dari Rp 34 juta, dan setiap revisi ditagih lagi. Di bootcamp, akses ketiganya termasuk dalam Rp 1,5 juta."
     rows:
       - { label: "Bootcamp ini · 1 hari, 3 repo", value: "Rp 1,5 jt", juta: 1.5, ours: true }
