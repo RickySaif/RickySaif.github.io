@@ -1,7 +1,7 @@
 # Words for /ai-era-web-dev-bootcamp/ (page name: AI-Era Web Dev) (template: _includes/opc-bootcamp.html).
 # Prices (bootcamp and upgrade) live under "numbers" so both languages stay in step.
-# Offer (Dec 2026): 1-day bootcamp Rp 1 jt = learn the how-to + access to 3 private repos
-# (tax assistant, payroll & BPJS, direct order), white-label allowed. Upgrade +Rp 2,5 jt =
+# Offer (Dec 2026): 1-day bootcamp Rp 1,5 jt = learn the how-to + access to 3 private repos
+# (tax assistant, payroll & BPJS, direct order), white-label allowed. Upgrade +Rp 3,2 jt =
 # one month of product setup & marketing. Repo value = Fastwork vendor starting prices
 # (Rp 4,9 + 20 + 9,8 jt = Rp 34,7 jt).
 # Narrative: a free lead magnet first (PDF: 3 web apps that cut costs Indonesian businesses
@@ -9,13 +9,13 @@
 # entrepreneurs who want a cash-making web app without paying a programmer.
 numbers:
   register_url: "https://s.id/awd26"
-  price_regular: "Rp 1.000.000"   # the one-day bootcamp, includes the 3 private repos
-  price_guidance: "+Rp 2.500.000" # upgrade: one month of product setup & marketing
+  price_regular: "Rp 1.500.000"   # the one-day bootcamp, includes the 3 private repos
+  price_guidance: "+Rp 3.200.000" # upgrade: one month of product setup & marketing
 
 id:
   hero:
     badge: "Gratis · PDF “Rp 3 juta per bulan dari biaya wajib UMKM”"
-    title_html: 'Tiga aplikasi siap jual senilai Rp&nbsp;34&nbsp;juta+, <span class="cc-grad">cukup bayar Rp&nbsp;1&nbsp;juta</span>'
+    title_html: 'Tiga aplikasi siap jual senilai Rp&nbsp;34&nbsp;juta+, <span class="cc-grad">cukup bayar Rp&nbsp;1,5&nbsp;juta</span>'
     lead: "Asisten pajak, payroll & BPJS, dan halaman pesan langsung tanpa komisi: tiga web app yang memangkas biaya wajib UMKM. Ikut bootcamp satu hari, dapat akses repo privatnya, pasang merekmu sendiri, lalu jual ke usaha di sekitarmu. Mulai dari PDF gratisnya: biaya, harga, dan pembeli untuk setiap kasus."
     cta_primary: "Kirim “HEMAT” via WhatsApp"
     cta_secondary: "Lihat bootcamp"
@@ -62,11 +62,11 @@ id:
   monday:
     eyebrow: "Langkah berikutnya (berbayar)"
     title: "PDF-nya menunjukkan peluangnya, bootcamp memberimu aplikasinya"
-    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya aplikasi yang siap ditawarkan."
+    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1,5 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya aplikasi yang siap ditawarkan."
     items:
       - { icon: globe, title: "3 repo privat siap pakai", text: "Asisten pajak, payroll & BPJS, dan halaman pesan langsung. Kalau dipesan ke vendor, harga awalnya saja lebih dari Rp 34 juta." }
       - { icon: store, title: "Boleh di-white-label", text: "Pasang nama, logo, dan harga milikmu, lalu jual ke usaha di sekitarmu. Pembayaran lewat QRIS sudah tersambung." }
-      - { icon: shield, title: "Upgrade 1 bulan untuk menjual", text: "Bootcamp untuk membuat, upgrade untuk menjual. Tambah Rp 2,5 juta untuk satu bulan penuh product setup dan marketing." }
+      - { icon: shield, title: "Upgrade 1 bulan untuk menjual", text: "Bootcamp untuk membuat, upgrade untuk menjual. Tambah Rp 3,2 juta untuk satu bulan penuh product setup dan marketing." }
   why:
     eyebrow: "Kenapa sekarang"
     title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI"
@@ -152,17 +152,17 @@ id:
     bring: "Laptop, koneksi internet, dan akun GitHub. Belum tahu mau mulai dari aplikasi yang mana? Ambil dulu PDF gratisnya lewat WhatsApp. Panduan persiapan dikirim sebelum hari H."
   price:
     eyebrow: "Investasi"
-    title: "Rp 1 juta untuk tiga aplikasi siap jual"
+    title: "Rp 1,5 juta untuk tiga aplikasi siap jual"
     bootcamp_label: "Bootcamp AI-Era Web Dev · 1 hari"
     bootcamp_sub: "per peserta, sekali bayar. Termasuk akses 3 repo privat yang boleh di-white-label."
     addon_label: "Upgrade · 1 bulan product setup & marketing"
     addon_sub: "Opsional, setelah bootcamp. Satu bulan penuh: product setup, harga, halaman penawaran, dan marketing, sampai aplikasimu siap ditawarkan ke pembeli pertama. Bootcamp untuk membuat, upgrade untuk menjual."
     cta: "Daftar di s.id/awd26"
     compare_title: "Berapa harga tiga aplikasi ini kalau dipesan ke vendor?"
-    compare_intro: "Kami pakai harga awal paket vendor yang sudah memakai AI, untuk aplikasi yang paling mirip. Totalnya lebih dari Rp 34 juta, dan setiap revisi ditagih lagi. Di bootcamp, akses ketiganya termasuk dalam Rp 1 juta."
+    compare_intro: "Kami pakai harga awal paket vendor yang sudah memakai AI, untuk aplikasi yang paling mirip. Totalnya lebih dari Rp 34 juta, dan setiap revisi ditagih lagi. Di bootcamp, akses ketiganya termasuk dalam Rp 1,5 juta."
     rows:
-      - { label: "Bootcamp ini · 1 hari, 3 repo", value: "Rp 1 jt", juta: 1, ours: true }
-      - { label: "Bootcamp + upgrade 1 bulan", value: "Rp 3,5 jt", juta: 3.5, ours: true }
+      - { label: "Bootcamp ini · 1 hari, 3 repo", value: "Rp 1,5 jt", juta: 1.5, ours: true }
+      - { label: "Bootcamp + upgrade 1 bulan", value: "Rp 4,7 jt", juta: 4.7, ours: true }
       - { label: "Asisten pajak · vendor AI: web app login & formulir", value: "Rp 4,9 jt", juta: 4.9 }
       - { label: "Halaman pesan langsung · vendor AI: toko online dengan pembayaran", value: "Rp 9,8 jt", juta: 9.8 }
       - { label: "Payroll & BPJS · vendor AI: aplikasi web kustom", value: "Rp 20 jt", juta: 20 }
@@ -182,7 +182,7 @@ id:
       - { q: "Kenapa lewat WhatsApp?", a: "Supaya PDF-nya langsung sampai, dan kamu bisa bertanya kalau ada kasus yang ingin didiskusikan." }
   final:
     title: "Biaya wajib UMKM bisa jadi penghasilanmu"
-    lead: "Mulai dari PDF gratisnya. Kalau sudah yakin, ikut bootcamp satu hari: Rp 1 juta, akses tiga repo privat, dan pulang dengan aplikasi yang siap kamu tawarkan."
+    lead: "Mulai dari PDF gratisnya. Kalau sudah yakin, ikut bootcamp satu hari: Rp 1,5 juta, akses tiga repo privat, dan pulang dengan aplikasi yang siap kamu tawarkan."
     cta: "Kirim “HEMAT” via WhatsApp"
     cta_secondary: "Daftar bootcamp"
     small: "Mau bootcamp ini untuk tim atau komunitasmu? Email ke"
@@ -190,7 +190,7 @@ id:
 en:
   hero:
     badge: "Free · PDF “Rp 3 million a month from costs small businesses can't avoid”"
-    title_html: 'Three ready-to-sell apps worth Rp&nbsp;34M+, <span class="cc-grad">for just Rp&nbsp;1&nbsp;million</span>'
+    title_html: 'Three ready-to-sell apps worth Rp&nbsp;34M+, <span class="cc-grad">for just Rp&nbsp;1.5&nbsp;million</span>'
     lead: "A tax assistant, payroll & BPJS, and a commission-free direct-order page: three web apps that cut Indonesian small businesses' compulsory costs. Join the one-day bootcamp, get access to the private repos, put your own brand on them, and sell to businesses near you. Start with the free PDF: costs, prices and buyers for each case."
     cta_primary: "Send “SAVE” on WhatsApp"
     cta_secondary: "See the bootcamp"
@@ -237,11 +237,11 @@ en:
   monday:
     eyebrow: "Next step (paid)"
     title: "The PDF shows you the opportunity, the bootcamp gives you the apps"
-    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1 million. You get access to three private repos and learn how to use them with an AI agent. Picture next Monday morning: you head to work as usual, but you already have an app ready to offer."
+    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1.5 million. You get access to three private repos and learn how to use them with an AI agent. Picture next Monday morning: you head to work as usual, but you already have an app ready to offer."
     items:
       - { icon: globe, title: "3 ready-to-use private repos", text: "A tax assistant, payroll & BPJS, and a direct-order page. Ordered from a vendor, their starting prices alone add up to more than Rp 34 million." }
       - { icon: store, title: "White-label allowed", text: "Put on your own name, logo and price, then sell to businesses near you. QRIS payments are already connected." }
-      - { icon: shield, title: "A one-month upgrade to sell", text: "The bootcamp is for building, the upgrade is for selling. Add Rp 2.5 million for a full month of product setup and marketing." }
+      - { icon: shield, title: "A one-month upgrade to sell", text: "The bootcamp is for building, the upgrade is for selling. Add Rp 3.2 million for a full month of product setup and marketing." }
   why:
     eyebrow: "Why now"
     title: "At Google, three in four new lines of code are now written by AI"
@@ -327,17 +327,17 @@ en:
     bring: "A laptop, an internet connection, and a GitHub account. Not sure which app to start with? Get the free PDF on WhatsApp first. A preparation guide is sent before the day."
   price:
     eyebrow: "Investment"
-    title: "Rp 1 million for three ready-to-sell apps"
+    title: "Rp 1.5 million for three ready-to-sell apps"
     bootcamp_label: "AI-Era Web Dev bootcamp · 1 day"
     bootcamp_sub: "per participant, one-time. Includes access to 3 private repos you may white-label."
     addon_label: "Upgrade · 1 month of product setup & marketing"
     addon_sub: "Optional, after the bootcamp. A full month of product setup, pricing, an offer page and marketing, until your app is ready to offer to its first buyer. The bootcamp is for building, the upgrade is for selling."
     cta: "Register at s.id/awd26"
     compare_title: "What would these three apps cost from a vendor?"
-    compare_intro: "We used the starting package prices of vendors who already use AI, for the closest matching app. The total is more than Rp 34 million, and every revision is billed again. At the bootcamp, access to all three is included in Rp 1 million."
+    compare_intro: "We used the starting package prices of vendors who already use AI, for the closest matching app. The total is more than Rp 34 million, and every revision is billed again. At the bootcamp, access to all three is included in Rp 1.5 million."
     rows:
-      - { label: "This bootcamp · 1 day, 3 repos", value: "Rp 1M", juta: 1, ours: true }
-      - { label: "Bootcamp + 1-month upgrade", value: "Rp 3.5M", juta: 3.5, ours: true }
+      - { label: "This bootcamp · 1 day, 3 repos", value: "Rp 1.5M", juta: 1.5, ours: true }
+      - { label: "Bootcamp + 1-month upgrade", value: "Rp 4.7M", juta: 4.7, ours: true }
       - { label: "Tax assistant · AI vendor: web app with login & forms", value: "Rp 4.9M", juta: 4.9 }
       - { label: "Direct-order page · AI vendor: online store with payments", value: "Rp 9.8M", juta: 9.8 }
       - { label: "Payroll & BPJS · AI vendor: custom web app", value: "Rp 20M", juta: 20 }
@@ -357,7 +357,7 @@ en:
       - { q: "Why WhatsApp?", a: "So the PDF reaches you right away, and you can ask about any case you'd like to discuss." }
   final:
     title: "Small businesses' compulsory costs can become your income"
-    lead: "Start with the free PDF. When you're ready, join the one-day bootcamp: Rp 1 million, access to three private repos, and you go home with an app ready to offer."
+    lead: "Start with the free PDF. When you're ready, join the one-day bootcamp: Rp 1.5 million, access to three private repos, and you go home with an app ready to offer."
     cta: "Send “SAVE” on WhatsApp"
     cta_secondary: "Register for the bootcamp"
     small: "Want this bootcamp for your team or community? Email"
