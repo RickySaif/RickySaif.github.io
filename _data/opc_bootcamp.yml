@@ -63,7 +63,7 @@ id:
   monday:
     eyebrow: "Langkah berikutnya (berbayar)"
     title: "PDF-nya menunjukkan peluangnya, bootcamp memberimu aplikasinya"
-    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1,5 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya aplikasi yang siap ditawarkan."
+    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1,5 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya aplikasi yang siap ditawarkan. Punya ide aplikasi sendiri? Di bootcamp yang sama kamu juga belajar membangunnya dari nol bersama agen AI."
     items:
       - { icon: globe, title: "3 repo privat siap pakai", text: "Asisten pajak, payroll & BPJS, dan halaman pesan langsung. Kalau dipesan ke vendor, harga awalnya saja lebih dari Rp 34 juta." }
       - { icon: store, title: "Boleh di-white-label", text: "Pasang nama, logo, dan harga milikmu, lalu jual ke usaha di sekitarmu. Pembayaran lewat QRIS sudah tersambung." }
@@ -239,7 +239,7 @@ en:
   monday:
     eyebrow: "Next step (paid)"
     title: "The PDF shows you the opportunity, the bootcamp gives you the apps"
-    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1.5 million. You get access to three private repos and learn how to use them with an AI agent. Picture next Monday morning: you head to work as usual, but you already have an app ready to offer."
+    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1.5 million. You get access to three private repos and learn how to use them with an AI agent. Picture next Monday morning: you head to work as usual, but you already have an app ready to offer. Have your own app idea? At the same bootcamp you also learn to build it from scratch with an AI agent."
     items:
       - { icon: globe, title: "3 ready-to-use private repos", text: "A tax assistant, payroll & BPJS, and a direct-order page. Ordered from a vendor, their starting prices alone add up to more than Rp 34 million." }
       - { icon: store, title: "White-label allowed", text: "Put on your own name, logo and price, then sell to businesses near you. QRIS payments are already connected." }
