@@ -14,11 +14,12 @@ numbers:
 
 id:
   hero:
-    badge: "Gratis · PDF “Rp 3 juta per bulan dari biaya wajib UMKM”"
-    title_html: 'Tiga aplikasi siap jual senilai Rp&nbsp;34&nbsp;juta+, <span class="cc-grad">cukup bayar Rp&nbsp;1,5&nbsp;juta</span>'
-    lead: "Asisten pajak, payroll & BPJS, dan halaman pesan langsung tanpa komisi: tiga web app yang memangkas biaya wajib UMKM. Ikut bootcamp satu hari, dapat akses repo privatnya, pasang merekmu sendiri, lalu jual ke usaha di sekitarmu. Mulai dari PDF gratisnya: biaya, harga, dan pembeli untuk setiap kasus."
-    cta_primary: "Kirim “HEMAT” via WhatsApp"
-    cta_secondary: "Lihat bootcamp"
+    badge: "Bootcamp satu hari “AI-Era Web Development”"
+    title_html: 'Peluang besar: jual solusi digital ke pebisnis. Software senilai Rp&nbsp;34&nbsp;juta+ kami sediakan, <span class="cc-grad">kamu hanya bayar bootcamp Rp&nbsp;1,5&nbsp;juta</span>'
+    lead: "Pebisnis harus bayar sampai berjuta-juta untuk urusan pajak, payroll, BPJS, dan promosi. Dengan software dari kami, kamu bisa memberikan solusi yang lebih baik & lebih murah ke mereka. Mereka hemat berjuta-juta, kamu dapat penghasilan ratusan ribu sampai jutaan tiap bulan. Ini bukan affiliate atau reseller. Kami ajarkan dari A sampai Z. Kamu bebas set harga dan ambil untung 100%."
+    lead2: "Lebih tertarik membuat aplikasi untuk individu dan menerima pembayaran QRIS? Caranya juga kami ajarkan di bootcamp “AI-Era Web Development”. Butuh bantuan setup pemasaran produk? Bisa beli add-on pendampingan satu bulan."
+    cta_primary: "PDF Gratis: Tiga Aplikasi Mesin Uang Seharga Rp 34 juta+"
+    cta_secondary: "Daftar Bootcamp"
     small: "Gratis. PDF-nya dikirim lewat WhatsApp. Tidak perlu bisa coding."
     img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
     chip: "Tidak perlu bisa coding"

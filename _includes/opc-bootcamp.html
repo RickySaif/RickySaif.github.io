@@ -18,6 +18,7 @@
     <p class="cc-badge" data-reveal><span class="cc-live-dot"></span>{{ o.hero.badge }}</p>
     <h1 data-reveal style="--d:1">{{ o.hero.title_html }}</h1>
     <p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead }}</p>
+    {% if o.hero.lead2 %}<p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead2 }}</p>{% endif %}
     <div class="cc-actions" data-reveal style="--d:3">
       <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
       <a class="cc-btn cc-btn--ghost cc-btn--lg" href="#bootcamp">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
