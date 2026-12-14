@@ -190,11 +190,12 @@ id:
 
 en:
   hero:
-    badge: "Free · PDF “Rp 3 million a month from costs small businesses can't avoid”"
-    title_html: 'Three ready-to-sell apps worth Rp&nbsp;34M+, <span class="cc-grad">for just Rp&nbsp;1.5&nbsp;million</span>'
-    lead: "A tax assistant, payroll & BPJS, and a commission-free direct-order page: three web apps that cut Indonesian small businesses' compulsory costs. Join the one-day bootcamp, get access to the private repos, put your own brand on them, and sell to businesses near you. Start with the free PDF: costs, prices and buyers for each case."
-    cta_primary: "Send “SAVE” on WhatsApp"
-    cta_secondary: "See the bootcamp"
+    badge: "One-day bootcamp “AI-Era Web Development”"
+    title_html: 'A big opportunity: sell digital solutions to businesses. We provide software worth Rp&nbsp;34M+, <span class="cc-grad">you only pay Rp&nbsp;1.5&nbsp;million for the bootcamp</span>'
+    lead: "Businesses pay millions of rupiah for tax, payroll, BPJS and promotion. With our software, you can give them a better and cheaper solution. They save millions, and you earn hundreds of thousands to millions of rupiah every month. This isn't affiliate marketing or reselling. We teach you everything from A to Z. You set your own price and keep 100% of the profit."
+    lead2: "More interested in building apps for individuals and taking QRIS payments? We teach that too at the “AI-Era Web Development” bootcamp. Need help setting up your product marketing? Add one month of mentoring."
+    cta_primary: "Free PDF: Three Money-Making Apps Worth Rp 34M+"
+    cta_secondary: "Join the Bootcamp"
     small: "Free. The PDF (in Indonesian) is sent on WhatsApp. No coding needed."
     img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
     chip: "No coding needed"
