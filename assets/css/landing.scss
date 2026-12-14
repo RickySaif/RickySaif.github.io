@@ -2841,3 +2841,6 @@
   transition: transform .35s var(--cc-ease);
 }
 .cc-format:hover .cc-format-icon { transform: rotate(-8deg) scale(1.08); }
+
+/* Smaller second line inside a hero h1 (AI-Era Web Dev) */
+.cc-h1-sub { display: block; margin-top: .45em; font-size: .5em; line-height: 1.3; font-weight: 400; }
