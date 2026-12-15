@@ -64,7 +64,8 @@ id:
   monday:
     eyebrow: "Langkah berikutnya (berbayar)"
     title: "PDF-nya menunjukkan peluangnya, bootcamp memberimu aplikasinya"
-    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1,5 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan Senin pagi minggu depan: kamu tetap berangkat kerja seperti biasa, tapi sudah punya aplikasi yang siap ditawarkan. Punya ide aplikasi sendiri? Di bootcamp yang sama kamu juga belajar membangunnya dari nol bersama agen AI."
+    intro: "Bootcamp AI-Era Web Dev: satu hari, Rp 1,5 juta. Kamu dapat akses ke tiga repo privat dan belajar cara memakainya bersama agen AI. Bayangkan sudah bisa menawarkan penghematan ke rekan-rekan kamu."
+    outro: "Punya ide aplikasi sendiri? Di bootcamp yang sama kamu juga belajar membangunnya dari nol bersama agen AI."
     items:
       - { icon: globe, title: "3 repo privat siap pakai", text: "Asisten pajak, payroll & BPJS, dan halaman pesan langsung. Kalau dipesan ke vendor, harga awalnya saja lebih dari Rp 34 juta." }
       - { icon: store, title: "Boleh di-white-label", text: "Pasang nama, logo, dan harga milikmu, lalu jual ke usaha di sekitarmu. Pembayaran lewat QRIS sudah tersambung." }
@@ -81,13 +82,8 @@ id:
     note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Artinya, menulis kode bukan lagi syarat untuk punya produk sendiri. Yang kamu butuhkan: tahu apa yang mau dibangun, untuk siapa, dan cara mengecek hasil kerja agen AI. Tiga hal itulah yang kamu latih di bootcamp, langsung di atas tiga aplikasi siap jual."
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
-    eyebrow: "Teknologinya"
-    title: "Agen AI adalah robot di dalam komputer: kamu menjelaskan, dia yang mengerjakan"
-    steps:
-      - "Kamu menjelaskan tujuannya, dalam bahasa sehari-hari."
-      - "AI membuat file, menulis kode, dan mengolah data."
-      - "AI menjalankan hasilnya di browser dan mengeceknya sendiri."
-      - "Kamu menilai dan memberi masukan. Sebelum melakukan hal penting, AI minta izin dulu."
+    eyebrow: "Merasa sudah jago AI?"
+    title: "Ini bukan bootcamp ChatGPT. Bukan belajar AI penjawab pertanyaan, tapi AI pembuat aplikasi."
     chat_label: "Chat AI"
     chat_title: "Konsultan di telepon"
     chat_text: "Sarannya bagus, tapi kamu sendiri yang menyalin kode, mencoba, dan memperbaiki kalau error."
@@ -117,7 +113,14 @@ id:
         text: "Analisis regulasi berbasis AI untuk pemerintah. Dalam empat bulan: kontrak pemerintah negara bagian dan federal AS, plus pendanaan seed US$11 juta."
         source: "Sumber: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "Kalau mereka yang bukan programmer bisa sejauh ini dari nol, kamu yang mulai dari tiga aplikasi siap pakai bisa lebih cepat."
+    feature:
+      who: "Pengajar bootcamp ini"
+      name: "Papan · Ricky Saif"
+      text: "Whiteboard online untuk brainstorming tim, dibangun bersama agen AI dan sudah menghasilkan uang. Sticky note, panah, frame, dan kursor rekan terlihat langsung, tanpa daftar akun. Tim yang biasa membayar Miro bisa pindah dengan biaya jauh lebih kecil."
+      before: "Miro $8/bulan"
+      after: "Papan $0,1/bulan"
+      link: "papan.web.app"
+      url: "https://papan.web.app"
   agenda:
     eyebrow: "Setiap peserta buat 1 web personal & 1 aplikasi web"
     title: "Dari folder kosong sampai aplikasi web yang online, dengan pengaman yang kamu pahami"
@@ -241,7 +244,8 @@ en:
   monday:
     eyebrow: "Next step (paid)"
     title: "The PDF shows you the opportunity, the bootcamp gives you the apps"
-    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1.5 million. You get access to three private repos and learn how to use them with an AI agent. Picture next Monday morning: you head to work as usual, but you already have an app ready to offer. Have your own app idea? At the same bootcamp you also learn to build it from scratch with an AI agent."
+    intro: "The AI-Era Web Dev bootcamp: one day, Rp 1.5 million. You get access to three private repos and learn how to use them with an AI agent. Picture being able to offer savings to the people you know."
+    outro: "Have your own app idea? At the same bootcamp you also learn to build it from scratch with an AI agent."
     items:
       - { icon: globe, title: "3 ready-to-use private repos", text: "A tax assistant, payroll & BPJS, and a direct-order page. Ordered from a vendor, their starting prices alone add up to more than Rp 34 million." }
       - { icon: store, title: "White-label allowed", text: "Put on your own name, logo and price, then sell to businesses near you. QRIS payments are already connected." }
@@ -258,13 +262,8 @@ en:
     note: "Google's engineers aren't idle: they direct agents, check the results and approve them. So writing code is no longer what stands between you and a product of your own. What you need is to know what to build, who it's for, and how to check the AI agent's work. Those three are what you practise at the bootcamp, on three ready-to-sell apps."
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
-    eyebrow: "The technology"
-    title: "An AI agent is a robot inside your computer: you explain, it does the work"
-    steps:
-      - "You explain the goal, in everyday language."
-      - "The AI creates files, writes code and processes data."
-      - "The AI runs the result in a browser and checks it itself."
-      - "You review and give feedback. Before anything important, the AI asks permission first."
+    eyebrow: "Think you're already good at AI?"
+    title: "This isn't a ChatGPT bootcamp. Not AI that answers questions, but AI that builds apps."
     chat_label: "Chat AI"
     chat_title: "A consultant on the phone"
     chat_text: "Good advice, but you copy the code, try it, and fix it yourself when it breaks."
@@ -294,7 +293,14 @@ en:
         text: "AI regulatory analysis for government. In four months: US state and federal contracts, plus an $11M seed round."
         source: "Source: claude.com, Nov 2025"
         url: "https://claude.com/blog/building-companies-with-claude-code"
-    lesson: "If people who aren't programmers can get this far from scratch, you can move faster starting from three ready-made apps."
+    feature:
+      who: "This bootcamp's instructor"
+      name: "Papan · Ricky Saif"
+      text: "An online whiteboard for team brainstorming, built with an AI agent and already making money. Sticky notes, arrows, frames and live teammate cursors, no sign-up. Teams that pay for Miro can switch for a fraction of the cost."
+      before: "Miro $8/month"
+      after: "Papan $0.1/month"
+      link: "papan.web.app"
+      url: "https://papan.web.app"
   agenda:
     eyebrow: "Every participant builds 1 personal website & 1 web app"
     title: "From an empty folder to a web app online, with safeguards you understand"

@@ -154,6 +154,7 @@
       </article>
       {%- endfor %}
     </div>
+    {% if o.monday.outro %}<p class="cc-sub" data-reveal style="text-align:center;margin:32px auto 0;max-width:46rem">{{ o.monday.outro }}</p>{% endif %}
   </div>
 </section>
 
@@ -200,11 +201,6 @@
       <p class="cc-eyebrow">{{ o.tech.eyebrow }}</p>
       <h2>{{ o.tech.title }}</h2>
     </header>
-    <ol class="opc-steps">
-      {%- for s in o.tech.steps %}
-      <li data-reveal style="--d:{{ forloop.index }}"><span class="opc-step-num">{{ forloop.index }}</span><p>{{ s }}</p></li>
-      {%- endfor %}
-    </ol>
     <div class="opc-vs">
       <article class="opc-vs-card" data-reveal style="--d:1">
         <span class="opc-vs-icon">{% include cc-icon.html name="phone" size=22 %}</span>
@@ -241,7 +237,16 @@
       </article>
       {%- endfor %}
     </div>
-    <p class="opc-story-lesson" data-reveal>{{ o.proof.lesson }}</p>
+    {%- assign f = o.proof.feature %}
+    {% if f %}<article class="opc-proof-row" data-reveal>
+      <div>
+        <p class="opc-proof-who">{{ f.who }}</p>
+        <div class="opc-proof-person"><img src="{{ '/assets/images/ricky-portrait.jpg' | relative_url }}" alt=""><h3>{{ f.name }}</h3></div>
+        <p>{{ f.text }}</p>
+        <div class="opc-proof-save"><s>{{ f.before }}</s><span>→</span><strong>{{ f.after }}</strong><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.link }}</a></div>
+      </div>
+      <a class="opc-proof-row-img" href="{{ f.url }}" target="_blank" rel="noopener"><img src="{{ '/assets/images/opc/papan.png' | relative_url }}" alt="{{ f.name }}" loading="lazy"></a>
+    </article>{% endif %}
   </div>
 </section>
 
