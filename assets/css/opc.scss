@@ -353,3 +353,12 @@
 .opc-lg-line { width: 18px; height: 4px; border-radius: 2px; background: var(--cc-warm); }
 @media (max-width: 600px) { .opc-road-chart .opc-xtick, .opc-road-n { font-size: 24px; } .opc-road-tag { font-size: 24px; } .opc-road-tag--end { font-size: 30px; } }
 @media (prefers-reduced-motion: reduce) { .opc-road-bar, .opc-road-n, .opc-road-end, .opc-road-tag--end { transition: none; } }
+
+/* Hero: top-aligned and tighter, so the whole block (incl. the small print) fits a laptop screen */
+.cc .cc-hero.opc-hero { min-height: 0; align-items: flex-start; padding: clamp(40px, 7vh, 72px) 0 clamp(40px, 6vh, 64px); }
+.cc .opc-hero .opc-hero-center { padding-top: 0; }
+.cc .opc-hero .cc-badge { margin-bottom: 16px !important; }
+.cc .opc-hero .cc-lead { margin-top: 14px !important; font-size: clamp(15px, 2vh, 17px) !important; }
+.cc .opc-hero .cc-lead + .cc-lead { margin-top: 10px !important; }
+.cc .opc-hero .cc-actions { margin-top: 22px; }
+.cc .opc-hero .cc-small { margin-top: 12px !important; }
