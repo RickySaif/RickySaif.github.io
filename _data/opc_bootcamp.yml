@@ -15,8 +15,9 @@ numbers:
 id:
   hero:
     badge: "Bootcamp satu hari “AI-Era Web Development”"
-    title_html: 'Peluang besar: Bikin pakai AI, jual hasilnya ke pebisnis<span class="cc-h1-sub">Software senilai Rp&nbsp;34&nbsp;juta+ kami sediakan, kamu hanya bayar bootcamp <span class="cc-grad">Rp&nbsp;1,5&nbsp;juta</span></span>'
+    title_html: 'Peluang besar: Bikin pakai AI, jual hasilnya ke pebisnis<span class="cc-h1-sub">Software senilai Rp&nbsp;34&nbsp;juta+ kami sediakan, kamu hanya hadiri bootcamp senilai <span class="cc-grad">Rp&nbsp;1,5&nbsp;juta</span></span>'
     lead: "Pebisnis harus bayar sampai berjuta-juta untuk urusan pajak, payroll, BPJS, dan promosi. Dengan software dari kami, kamu bisa memberikan solusi yang lebih baik & lebih murah ke mereka. Mereka hemat berjuta-juta, kamu dapat penghasilan ratusan ribu sampai jutaan tiap bulan. Ini bukan affiliate atau reseller. Pengelolaan & modifikasi aplikasi kami pandu dari A sampai Z. Milikmu seutuhnya. Kamu bebas set harga dan ambil untung 100%."
+    reveal: "Lho, Kenapa Ini Peluang Besar?"
     lead2: "Lebih tertarik membuat aplikasi untuk individu dan menerima pembayaran QRIS? Caranya juga kami ajarkan di bootcamp “AI-Era Web Development”. Butuh bantuan setup pemasaran produk? Bisa beli add-on pendampingan satu bulan."
     cta_primary: "PDF Gratis: Tiga Aplikasi Mesin Uang Seharga Rp 34 juta+"
     cta_secondary: "Daftar Bootcamp"
@@ -27,7 +28,7 @@ id:
   freebie_url: "https://wa.me/6289678601060?text=Halo%20Ricky%2C%20saya%20mau%20PDF%20gratis%20%22Tiga%20Aplikasi%20Mesin%20Uang%22.%20Saya%20tertarik%20membuat%20aplikasi%20web%20sendiri%20pakai%20AI%20dan%20menjualnya."
   freebie:
     eyebrow: "Isi PDF gratisnya"
-    title: "Pebisnis bayar mahal tiap bulan. Kamu bisa jadi solusinya."
+    title: "Pebisnis bayar mahal tiap bulan, kamu bisa jadi solusinya"
     sub: "Tiga biaya yang tidak bisa dihindari UMKM, totalnya bisa Rp 3 juta per bulan. Di setiap kasus, kamu datang dengan aplikasi yang lebih murah."
     now_label: "Mereka bayar sekarang"
     you_label: "Tawaranmu"
@@ -39,7 +40,7 @@ id:
     cta_note: "Dikirim dari WhatsApp pengajar bootcamp."
   roadmap:
     eyebrow: "Terus bertambah"
-    title: "Tiap bulan ada aplikasi baru. Harga bootcamp ikut naik."
+    title: "Tiap bulan ada aplikasi baru, harga bootcamp ikut naik"
     text: "Tiga aplikasi ini baru permulaan. Kami terus merilis aplikasi siap jual setiap bulan, dan peserta bootcamp mendapat akses ke repo-nya. Semakin banyak aplikasinya, harga bootcamp akan lebih dari Rp 1,5 juta. Karena itu, sekarang saat terbaik untuk bergabung, selagi harganya masih murah."
     months: ["Des", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun"]
     apps_label: "aplikasi"
@@ -82,8 +83,8 @@ id:
     note: "Insinyur Google tidak menganggur: mereka mengarahkan agen, memeriksa hasilnya, dan menyetujuinya. Artinya, menulis kode bukan lagi syarat untuk punya produk sendiri. Yang kamu butuhkan: tahu apa yang mau dibangun, untuk siapa, dan cara mengecek hasil kerja agen AI. Tiga hal itulah yang kamu latih di bootcamp, langsung di atas tiga aplikasi siap jual."
     source: "Sumber: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Okt 2024; Cloud Next, 22 Apr 2026)."
   tech:
-    eyebrow: "Merasa sudah jago AI?"
-    title: "Ini bukan bootcamp ChatGPT. Bukan belajar AI penjawab pertanyaan, tapi AI pembuat aplikasi."
+    eyebrow: "Bukan bootcamp ChatGPT atau prompting"
+    title: "Bukan belajar AI penjawab pertanyaan, tapi AI pembuat aplikasi"
     chat_label: "Chat AI"
     chat_title: "Konsultan di telepon"
     chat_text: "Sarannya bagus, tapi kamu sendiri yang menyalin kode, mencoba, dan memperbaiki kalau error."
@@ -123,7 +124,7 @@ id:
       url: "https://papan.web.app"
   agenda:
     eyebrow: "Setiap peserta buat 1 web personal & 1 aplikasi web"
-    title: "Dari folder kosong sampai aplikasi web yang online, dengan pengaman yang kamu pahami"
+    title: "Dari folder kosong sampai aplikasi web level dunia"
     sessions:
       - when: "Pagi"
         icon: terminal
@@ -144,11 +145,11 @@ id:
     note: "Bootcamp berakhir pukul 18.00. Usulan agenda, bisa disesuaikan dengan peserta. Karena kamu sudah membangun aplikasi sendiri dari nol, menyesuaikan tiga repo siap jual akan terasa mudah. Marketing dan product setup dibahas penuh di upgrade 1 bulan."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
-    title: "Bukan sertifikat, tapi tiga produk yang siap kamu jual"
+    title: "Bukan sertifikat, tapi empat produk yang siap kamu jual"
     items:
+      - "Satu web personal dan satu aplikasi web buatanmu sendiri dari nol, sudah online, lengkap dengan database, login, dan QRIS."
       - "Akses ke 3 repo privat: asisten pajak, payroll & BPJS, dan halaman pesan langsung, senilai lebih dari Rp 34 juta kalau dipesan ke vendor."
       - "Hak white-label: jual dengan nama, logo, dan harga milikmu."
-      - "Satu web personal dan satu aplikasi web buatanmu sendiri dari nol, sudah online, lengkap dengan database, login, dan QRIS."
       - "Observability, supaya kamu langsung tahu kalau ada yang error."
       - "Kemampuan membangun, mengubah, dan menambah fitur sendiri dengan agen AI, termasuk menyesuaikan tiga repo siap jual, tanpa menunggu atau membayar programmer."
     who_title: "Untuk siapa"
@@ -161,7 +162,7 @@ id:
     bootcamp_label: "Bootcamp AI-Era Web Dev · 1 hari"
     bootcamp_sub: "per peserta, sekali bayar. Termasuk akses 3 repo privat yang boleh di-white-label."
     addon_label: "Upgrade · 1 bulan product setup & marketing"
-    addon_sub: "Opsional, setelah bootcamp. Satu bulan penuh: product setup, harga, halaman penawaran, dan marketing, sampai aplikasimu siap ditawarkan ke pembeli pertama. Bootcamp untuk membuat, upgrade untuk menjual."
+    addon_sub: "Opsional, setelah bootcamp. Hasil bootcamp sudah bisa langsung kamu jual; upgrade ini untuk menjualnya lebih luas. Panduan privat 1 bulan bersama Ricky: beli dan pasang domain sendiri, video editing tanpa editing (karena pakai AI), batching konten sosial media, tingkatkan SEO & GEO, dan cara marketing yang efektif dan efisien dengan AI."
     cta: "Daftar di s.id/awd26"
     compare_title: "Berapa harga tiga aplikasi ini kalau kamu pesan ke vendor (sub-con)?"
     compare_intro: "Kami pakai harga awal paket vendor yang sudah memakai AI, untuk aplikasi yang paling mirip. Totalnya lebih dari Rp 34 juta, dan setiap revisi ditagih lagi. Di bootcamp, akses ketiganya termasuk dalam Rp 1,5 juta."
@@ -195,8 +196,9 @@ id:
 en:
   hero:
     badge: "One-day bootcamp “AI-Era Web Development”"
-    title_html: 'A big opportunity: sell digital solutions to businesses. We provide software worth Rp&nbsp;34M+, <span class="cc-grad">you only pay Rp&nbsp;1.5&nbsp;million for the bootcamp</span>'
+    title_html: 'A big opportunity: sell digital solutions to businesses<span class="cc-h1-sub">We provide software worth Rp&nbsp;34M+, you only attend a bootcamp worth <span class="cc-grad">Rp&nbsp;1.5&nbsp;million</span></span>'
     lead: "Businesses pay millions of rupiah for tax, payroll, BPJS and promotion. With our software, you can give them a better and cheaper solution. They save millions, and you earn hundreds of thousands to millions of rupiah every month. This isn't affiliate marketing or reselling. We guide you through running and modifying the apps from A to Z. They're fully yours. You set your own price and keep 100% of the profit."
+    reveal: "Wait, why is this a big opportunity?"
     lead2: "More interested in building apps for individuals and taking QRIS payments? We teach that too at the “AI-Era Web Development” bootcamp. Need help setting up your product marketing? Add one month of mentoring."
     cta_primary: "Free PDF: Three Money-Making Apps Worth Rp 34M+"
     cta_secondary: "Join the Bootcamp"
@@ -207,7 +209,7 @@ en:
   freebie_url: "https://wa.me/6289678601060?text=Hi%20Ricky%2C%20I'd%20like%20the%20free%20%22Three%20Money-Making%20Apps%22%20PDF.%20I'm%20interested%20in%20building%20my%20own%20web%20app%20with%20AI%20and%20selling%20it."
   freebie:
     eyebrow: "What's in the free PDF"
-    title: "Businesses pay a lot every month. You can be the solution."
+    title: "Businesses pay a lot every month, and you can be the solution"
     sub: "Three costs small businesses can't avoid, adding up to Rp 3 million a month. In each case, you show up with a cheaper app."
     now_label: "What they pay today"
     you_label: "Your offer"
@@ -219,7 +221,7 @@ en:
     cta_note: "Sent from the bootcamp instructor's WhatsApp."
   roadmap:
     eyebrow: "Always growing"
-    title: "New apps every month. The bootcamp price rises with them."
+    title: "New apps every month, and the bootcamp price rises with them"
     text: "These three apps are just the start. We keep releasing ready-to-sell apps every month, and bootcamp participants get access to their repos. As the library grows, the bootcamp will cost more than Rp 1.5 million. That's why now is the best time to join, while it's still cheap."
     months: ["Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]
     apps_label: "apps"
@@ -262,8 +264,8 @@ en:
     note: "Google's engineers aren't idle: they direct agents, check the results and approve them. So writing code is no longer what stands between you and a product of your own. What you need is to know what to build, who it's for, and how to check the AI agent's work. Those three are what you practise at the bootcamp, on three ready-to-sell apps."
     source: "Source: Sundar Pichai, blog.google (Q3 2024 earnings, 29 Oct 2024; Cloud Next, 22 Apr 2026)."
   tech:
-    eyebrow: "Think you're already good at AI?"
-    title: "This isn't a ChatGPT bootcamp. Not AI that answers questions, but AI that builds apps."
+    eyebrow: "Not a ChatGPT or prompting bootcamp"
+    title: "Not learning AI that answers questions, but AI that builds apps"
     chat_label: "Chat AI"
     chat_title: "A consultant on the phone"
     chat_text: "Good advice, but you copy the code, try it, and fix it yourself when it breaks."
@@ -303,7 +305,7 @@ en:
       url: "https://papan.web.app"
   agenda:
     eyebrow: "Every participant builds 1 personal website & 1 web app"
-    title: "From an empty folder to a web app online, with safeguards you understand"
+    title: "From an empty folder to a world-class web app"
     sessions:
       - when: "Morning"
         icon: terminal
@@ -324,11 +326,11 @@ en:
     note: "The bootcamp ends at 6 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian. Once you've built your own app from scratch, customising the three ready-to-sell repos comes easily. Marketing and product setup are covered in full in the one-month upgrade."
   takeaway:
     eyebrow: "What you take home"
-    title: "Not a certificate, but three products ready to sell"
+    title: "Not a certificate, but four products ready to sell"
     items:
+      - "A personal website and a web app you built yourself from scratch, online, with a database, login and QRIS."
       - "Access to 3 private repos: a tax assistant, payroll & BPJS, and a direct-order page, worth more than Rp 34 million if ordered from a vendor."
       - "White-label rights: sell under your own name, logo and price."
-      - "A personal website and a web app you built yourself from scratch, online, with a database, login and QRIS."
       - "Observability, so you know right away when something breaks."
       - "The ability to build, change and add features yourself with an AI agent, including customising the three ready-to-sell repos, without waiting for or paying a programmer."
     who_title: "Who it's for"
@@ -341,7 +343,7 @@ en:
     bootcamp_label: "AI-Era Web Dev bootcamp · 1 day"
     bootcamp_sub: "per participant, one-time. Includes access to 3 private repos you may white-label."
     addon_label: "Upgrade · 1 month of product setup & marketing"
-    addon_sub: "Optional, after the bootcamp. A full month of product setup, pricing, an offer page and marketing, until your app is ready to offer to its first buyer. The bootcamp is for building, the upgrade is for selling."
+    addon_sub: "Optional, after the bootcamp. What you build at the bootcamp is ready to sell; the upgrade helps you sell it further. One month of private guidance with Ricky: buying and setting up your own domain, video editing without editing (because AI does it), batching social media content, improving SEO & GEO, and effective, efficient marketing with AI."
     cta: "Register at s.id/awd26"
     compare_title: "What would these three apps cost from a vendor?"
     compare_intro: "We used the starting package prices of vendors who already use AI, for the closest matching app. The total is more than Rp 34 million, and every revision is billed again. At the bootcamp, access to all three is included in Rp 1.5 million."

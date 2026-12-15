@@ -18,13 +18,33 @@
   <div class="cc-container opc-hero-center">
     <p class="cc-badge" data-reveal><span class="cc-live-dot"></span>{{ o.hero.badge }}</p>
     <h1 data-reveal style="--d:1">{{ o.hero.title_html }}</h1>
-    <p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead }}</p>
-    {% if o.hero.lead2 %}<p class="cc-lead" data-reveal style="--d:2">{{ o.hero.lead2 }}</p>{% endif %}
-    <div class="cc-actions" data-reveal style="--d:3">
+    <div class="opc-why-wrap" data-reveal style="--d:2">
+      <div class="opc-why-btn-wrap"><div><button type="button" class="opc-why-btn" aria-expanded="false" aria-controls="opc-why-text">{{ o.hero.reveal }}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div></div>
+      <div class="opc-why-text" id="opc-why-text" aria-hidden="true">
+        <div class="opc-why-inner">
+          <p class="cc-lead">{{ o.hero.lead }}</p>
+          {% if o.hero.lead2 %}<p class="cc-lead">{{ o.hero.lead2 }}</p>{% endif %}
+      <div class="cc-actions">
       <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
       <a class="cc-btn cc-btn--ghost cc-btn--lg" href="#bootcamp">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
     </div>
-    <p class="cc-small" data-reveal style="--d:4">{{ o.hero.small }}{% if o.hero.small2 %}<br>{{ o.hero.small2 }}{% endif %}</p>
+    <p class="cc-small">{{ o.hero.small }}{% if o.hero.small2 %}<br>{{ o.hero.small2 }}{% endif %}</p>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var w = document.querySelector('.opc-why-wrap'), b = w && w.querySelector('.opc-why-btn'), t = document.getElementById('opc-why-text');
+        if (!b || !t) return;
+        t.inert = true;
+        b.addEventListener('click', function () {
+          b.setAttribute('aria-expanded', 'true');
+          t.inert = false; t.setAttribute('aria-hidden', 'false');
+          w.classList.add('is-open');
+        });
+      })();
+    </script>
+
   </div>
 </section>
 
