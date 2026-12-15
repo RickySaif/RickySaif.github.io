@@ -6,6 +6,7 @@
 {%- assign o = od[site.active_lang] | default: od.id -%}
 {%- assign num = od.numbers -%}
 <link rel="stylesheet" href="{{ "/assets/css/opc.css" | relative_url }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
 
 <!-- ============================== Hero ============================== -->
 {%- comment -%} Centered, one column, like the lead-magnet page /ai-era-web-dev-guide/. {%- endcomment -%}
@@ -23,46 +24,95 @@
       <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.hero.cta_primary }}</a>
       <a class="cc-btn cc-btn--ghost cc-btn--lg" href="#bootcamp">{{ o.hero.cta_secondary }}{% include cc-icon.html name="arrow" size=18 %}</a>
     </div>
-    <p class="cc-small" data-reveal style="--d:4">{{ o.hero.small }}</p>
+    <p class="cc-small" data-reveal style="--d:4">{{ o.hero.small }}{% if o.hero.small2 %}<br>{{ o.hero.small2 }}{% endif %}</p>
   </div>
 </section>
 
-<!-- ============================= Problem ============================ -->
-<section class="cc-section">
-  <div class="cc-container">
-    <header class="cc-head" data-reveal>
-      <p class="cc-eyebrow">{{ o.problem.eyebrow }}</p>
-      <h2>{{ o.problem.title }}</h2>
-    </header>
-    <div class="cc-features">
-      {%- for f in o.problem.items %}
-      <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
-        <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
-        <h3>{{ f.title }}</h3>
-        <p>{{ f.text }}</p>
-      </article>
-      {%- endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- ============================ Freebie ============================= -->
-<section class="cc-section cc-section--surface">
+<!-- ======================= Freebie: be the solution ================= -->
+<section class="cc-section opc-solve">
+  <div class="opc-solve-glow" aria-hidden="true"></div>
   <div class="cc-container">
     <header class="cc-head" data-reveal>
       <p class="cc-eyebrow">{{ o.freebie.eyebrow }}</p>
       <h2>{{ o.freebie.title }}</h2>
+      <p class="cc-sub">{{ o.freebie.sub }}</p>
     </header>
-    <ol class="opc-list">
+    <div class="opc-solve-grid">
       {%- for f in o.freebie.items %}
-      <li data-reveal style="--d:{{ forloop.index0 }}"><span class="opc-step-num">{{ forloop.index }}</span><div><h3>{{ f.title }}</h3><p>{{ f.text }}</p></div></li>
+      <article class="opc-solve-card" data-reveal style="--d:{{ forloop.index }}">
+        <div class="opc-solve-top">
+          <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=24 %}</span>
+          <span class="opc-solve-num">0{{ forloop.index }}</span>
+        </div>
+        <h3>{{ f.title }}</h3>
+        <p class="opc-solve-pain">{{ f.pain }}</p>
+        <div class="opc-solve-now">
+          <span class="opc-solve-label">{{ o.freebie.now_label }}</span>
+          <s>{{ f.now }}</s>
+          <small>{{ f.now_note }}</small>
+        </div>
+        <div class="opc-solve-arrow" aria-hidden="true">{% include cc-icon.html name="arrow" size=18 %}</div>
+        <div class="opc-solve-you">
+          <span class="opc-solve-label">{{ o.freebie.you_label }}</span>
+          <strong>{{ f.offer }}</strong>
+          <small>{{ f.offer_note }}</small>
+        </div>
+      </article>
       {%- endfor %}
-    </ol>
+    </div>
+
+    {%- comment -%} Roadmap: bars = apps available (3 now, +1 a month), line = bootcamp price, rising.
+      Plot area x 60–680, y 30–250 in a 720×300 box. No price numbers beyond today's. {%- endcomment -%}
+    <div class="opc-road" data-reveal>
+      <div class="opc-road-copy">
+        <p class="cc-eyebrow">{{ o.roadmap.eyebrow }}</p>
+        <h3>{{ o.roadmap.title }}</h3>
+        <p>{{ o.roadmap.text }}</p>
+        <a class="cc-btn cc-btn--ghost" href="#price">{{ o.roadmap.cta }}{% include cc-icon.html name="arrow" size=18 %}</a>
+      </div>
+      <figure class="opc-chart opc-road-chart">
+        <svg viewBox="0 0 720 300" role="img" aria-label="{{ o.roadmap.title }}">
+          {%- for g in (0..3) %}{% assign gy = g | times: 55 %}{% assign gy = 250 | minus: gy %}
+          <line class="opc-grid" x1="40" x2="700" y1="{{ gy }}" y2="{{ gy }}"/>
+          {%- endfor %}
+          {%- assign path = "" -%}
+          {%- for m in o.roadmap.months %}
+          {%- assign i = forloop.index0 -%}{%- assign bx = i | times: 100 | plus: 50 -%}{%- assign n = i | plus: 3 -%}{%- assign bh = n | times: 18 -%}{%- assign by = 250 | minus: bh -%}
+          <rect class="opc-road-bar" x="{{ bx | minus: 22 }}" y="{{ by }}" width="44" height="{{ bh }}" rx="8" style="--i:{{ i }}"/>
+          <text class="opc-road-n" x="{{ bx }}" y="{{ by | minus: 8 }}" text-anchor="middle" style="--i:{{ i }}">{{ n }}</text>
+          <text class="opc-xtick" x="{{ bx }}" y="276" text-anchor="middle">{{ m }}</text>
+          {%- assign py = i | times: 16 | minus: 150 | times: -1 -%}
+          {%- capture seg %}{% if forloop.first %}M{% else %} L{% endif %}{{ bx }} {{ py }}{% endcapture %}{%- assign path = path | append: seg -%}
+          {%- endfor %}
+          <path class="opc-line opc-road-line" d="{{ path }}" pathLength="1"/>
+          <circle class="opc-dot" cx="50" cy="150" r="8"/>
+          <text class="opc-road-tag" x="40" y="126">{{ o.roadmap.now_label }}</text>
+          <circle class="opc-dot opc-road-end" cx="650" cy="54" r="8"/>
+          <g class="opc-hand" aria-hidden="true">
+            <path pathLength="1" d="M28 156 C 18 132, 74 126, 78 148 C 82 168, 30 176, 22 152" />
+            <text x="120" y="22">{% for l in o.roadmap.hand %}<tspan x="{% if forloop.first %}120{% else %}128{% endif %}" dy="{% if forloop.first %}0{% else %}26{% endif %}">{{ l }}</tspan>{% endfor %}</text>
+            <path pathLength="1" d="M34 136 C 22 100, 60 40, 112 14" />
+            <path pathLength="1" d="M392 64 C 470 40, 560 44, 628 84" />
+            <path pathLength="1" d="M612 70 L 630 86 L 606 92" />
+          </g>
+          <text class="opc-road-tag opc-road-tag--end" x="650" y="30" text-anchor="end">{{ o.roadmap.later_label }}</text>
+        </svg>
+        <figcaption class="opc-road-legend">
+          <span><i class="opc-lg-bar"></i>{{ o.roadmap.legend_apps }}</span>
+          <span><i class="opc-lg-line"></i>{{ o.roadmap.legend_price }}</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="cc-actions cc-actions--center" data-reveal style="margin-top:40px">
+      <a class="cc-btn cc-btn--warm cc-btn--lg" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.freebie.cta }}</a>
+    </div>
+    {% if o.freebie.cta_note %}<p class="cc-small" style="text-align:center;margin-top:12px">{{ o.freebie.cta_note }}</p>{% endif %}
   </div>
 </section>
 
 <!-- ============================== Fit =============================== -->
-<section class="cc-section">
+<section class="cc-section cc-section--surface">
   <div class="cc-container">
     <header class="cc-head" data-reveal>
       <p class="cc-eyebrow">{{ o.fit.eyebrow }}</p>
@@ -80,28 +130,10 @@
         <ul>{% for x in o.fit.bad %}<li>{{ x }}</li>{% endfor %}</ul>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ============================ Get it ============================== -->
-<section class="cc-section cc-section--surface">
-  <div class="cc-container">
-    <header class="cc-head" data-reveal>
-      <p class="cc-eyebrow">{{ o.get.eyebrow }}</p>
-      <h2>{{ o.get.title }}</h2>
-    </header>
-    <div class="cc-features">
-      {%- for f in o.get.steps %}
-      <article class="cc-feature" data-reveal style="--d:{{ forloop.index }}">
-        <span class="cc-feature-icon">{% include cc-icon.html name=f.icon size=26 %}</span>
-        <h3>{{ f.title }}</h3>
-        <p>{{ f.text }}</p>
-      </article>
-      {%- endfor %}
-    </div>
     <div class="cc-actions cc-actions--center" data-reveal style="margin-top:32px">
-      <a class="cc-btn cc-btn--warm" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{{ o.get.cta }}{% include cc-icon.html name="arrow" size=18 %}</a>
+      <a class="cc-btn cc-btn--warm" href="{{ o.freebie_url }}" target="_blank" rel="noopener">{% include cc-icon.html name="spark" size=20 %}{{ o.freebie.cta }}</a>
     </div>
+    {% if o.freebie.cta_note %}<p class="cc-small" style="text-align:center;margin-top:12px">{{ o.freebie.cta_note }}</p>{% endif %}
   </div>
 </section>
 

@@ -5,7 +5,7 @@
 # one month of product setup & marketing. Repo value = Fastwork vendor starting prices
 # (Rp 4,9 + 20 + 9,8 jt = Rp 34,7 jt).
 # Narrative: a free lead magnet first (PDF: 3 web apps that cut costs Indonesian businesses
-# can't avoid, sent by WhatsApp; source: trainings/.../lead-magnet-ide-side-hustle/hemat-biaya-wajib.pdf), then the paid bootcamp as the next step. Audience: digital
+# can't avoid, sent by WhatsApp; source: trainings/.../lead-magnet-ide-side-hustle/tiga-aplikasi-mesin-uang.pdf), then the paid bootcamp as the next step. Audience: digital
 # entrepreneurs who want a cash-making web app without paying a programmer.
 numbers:
   register_url: "https://s.id/awd26"
@@ -16,33 +16,42 @@ id:
   hero:
     badge: "Bootcamp satu hari “AI-Era Web Development”"
     title_html: 'Peluang besar: Bikin pakai AI, jual hasilnya ke pebisnis<span class="cc-h1-sub">Software senilai Rp&nbsp;34&nbsp;juta+ kami sediakan, kamu hanya bayar bootcamp <span class="cc-grad">Rp&nbsp;1,5&nbsp;juta</span></span>'
-    lead: "Pebisnis harus bayar sampai berjuta-juta untuk urusan pajak, payroll, BPJS, dan promosi. Dengan software dari kami, kamu bisa memberikan solusi yang lebih baik & lebih murah ke mereka. Mereka hemat berjuta-juta, kamu dapat penghasilan ratusan ribu sampai jutaan tiap bulan. Ini bukan affiliate atau reseller. Kami ajarkan dari A sampai Z. Kamu bebas set harga dan ambil untung 100%."
+    lead: "Pebisnis harus bayar sampai berjuta-juta untuk urusan pajak, payroll, BPJS, dan promosi. Dengan software dari kami, kamu bisa memberikan solusi yang lebih baik & lebih murah ke mereka. Mereka hemat berjuta-juta, kamu dapat penghasilan ratusan ribu sampai jutaan tiap bulan. Ini bukan affiliate atau reseller. Pengelolaan & modifikasi aplikasi kami pandu dari A sampai Z. Milikmu seutuhnya. Kamu bebas set harga dan ambil untung 100%."
     lead2: "Lebih tertarik membuat aplikasi untuk individu dan menerima pembayaran QRIS? Caranya juga kami ajarkan di bootcamp “AI-Era Web Development”. Butuh bantuan setup pemasaran produk? Bisa beli add-on pendampingan satu bulan."
     cta_primary: "PDF Gratis: Tiga Aplikasi Mesin Uang Seharga Rp 34 juta+"
     cta_secondary: "Daftar Bootcamp"
-    small: "Gratis. PDF-nya dikirim lewat WhatsApp. Tidak perlu bisa coding."
+    small: "Gratis. PDF-nya dikirim lewat WhatsApp."
+    small2: "Bootcamp ini tentang penggunaan AI, jadi tidak perlu bisa coding."
     img_alt: "Dari bagan organisasi berlapis menjadi satu orang yang memimpin tiga agen: dokumen, data, dan pengecekan"
     chip: "Tidak perlu bisa coding"
-  freebie_url: "https://wa.me/6289678601060?text=HEMAT%20-%20saya%20mau%20PDF%20Rp%203%20juta%20per%20bulan%20dari%20biaya%20wajib%20UMKM"
-  problem:
-    eyebrow: "Masalahnya"
-    title: "Mau punya produk sendiri, tapi dua jalan yang biasa dipilih sama-sama mahal"
-    items:
-      - { icon: briefcase, title: "Membayar programmer atau vendor", text: "Rp 4,9 juta sampai Rp 50 juta untuk satu aplikasi, sebelum kamu tahu ada yang mau membayar atau tidak. Setiap revisi ditagih lagi." }
-      - { icon: clock, title: "Belajar coding sendiri", text: "Berbulan-bulan tutorial di sela jam kantor. Sering kali semangatnya habis duluan sebelum aplikasinya jadi." }
-      - { icon: chart, title: "Hasilnya sama", text: "Idenya tetap di catatan HP, dan belum ada rupiah yang masuk. Padahal ada usaha di sekitarmu yang setiap bulan membayar mahal untuk masalah yang bisa diselesaikan web app sederhana." }
+  freebie_url: "https://wa.me/6289678601060?text=HEMAT%20-%20saya%20mau%20PDF%20Tiga%20Aplikasi%20Mesin%20Uang"
   freebie:
     eyebrow: "Isi PDF gratisnya"
-    title: "Rp 3 juta per bulan dari biaya yang tidak bisa dihindari UMKM"
+    title: "Pebisnis bayar mahal tiap bulan. Kamu bisa jadi solusinya."
+    sub: "Tiga biaya yang tidak bisa dihindari UMKM, totalnya bisa Rp 3 juta per bulan. Di setiap kasus, kamu datang dengan aplikasi yang lebih murah."
+    now_label: "Mereka bayar sekarang"
+    you_label: "Tawaranmu"
     items:
-      - { title: "Pajak UMKM", text: "PPh Final 0,5% wajib disetor tiap bulan lewat Coretax. Banyak usaha membayar jasa pembukuan Rp 500.000–3.000.000/bulan untuk itu. Tawaranmu: asisten pajak Rp 99.000/bulan." }
-      - { title: "Payroll, BPJS & absensi", text: "Iuran BPJS wajib disetor sebelum tanggal 15, dan software payroll menagih per karyawan. Tawaranmu: Rp 99.000/bulan flat sampai 20 karyawan, absensi sudah termasuk." }
-      - { title: "Komisi aplikasi pesan-antar", text: "Kafe dan warung kehilangan 20–30% per pesanan, termasuk dari pelanggan lama. Tawaranmu: halaman pesan langsung Rp 149.000/bulan, tanpa komisi." }
-      - { title: "Solusi sekarang vs tawaranmu", text: "Untuk setiap kasus: biaya solusi yang dipakai sekarang, harga tawaranmu, dan hitungan hemat yang bisa langsung kamu tunjukkan ke calon pembeli." }
-      - { title: "Cara menjual dan rambunya", text: "Isi versi pertama, jalur monetisasi, tes minggu ini, rambu, dan sumber setiap angka." }
+      - { icon: briefcase, title: "Pajak UMKM", pain: "PPh Final 0,5% wajib disetor tiap bulan lewat Coretax.", now: "Rp 500rb–3 jt/bln", now_note: "jasa pembukuan", offer: "Rp 99rb/bln", offer_note: "asisten pajak" }
+      - { icon: users, title: "Payroll, BPJS & absensi", pain: "Iuran BPJS wajib disetor sebelum tanggal 15, software payroll menagih per karyawan.", now: "Ditagih per karyawan", now_note: "software payroll", offer: "Rp 99rb/bln", offer_note: "flat sampai 20 karyawan, absensi termasuk" }
+      - { icon: store, title: "Komisi aplikasi pesan-antar", pain: "Kafe dan warung kehilangan komisi di setiap pesanan, termasuk dari pelanggan lama.", now: "20–30% per pesanan", now_note: "komisi aplikasi", offer: "Rp 149rb/bln", offer_note: "halaman pesan langsung, tanpa komisi" }
+    cta: "Dapatkan PDF gratisnya"
+    cta_note: "Dikirim dari WhatsApp pengajar bootcamp."
+  roadmap:
+    eyebrow: "Terus bertambah"
+    title: "Tiap bulan ada aplikasi baru. Harga bootcamp ikut naik."
+    text: "Tiga aplikasi ini baru permulaan. Kami terus merilis aplikasi siap jual setiap bulan, dan peserta bootcamp mendapat akses ke repo-nya. Semakin banyak aplikasinya, harga bootcamp akan lebih dari Rp 1,5 juta. Karena itu, sekarang saat terbaik untuk bergabung, selagi harganya masih murah."
+    months: ["Des", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun"]
+    apps_label: "aplikasi"
+    now_label: "Rp 1,5 jt · sekarang"
+    later_label: "> Rp 1,5 jt"
+    legend_apps: "Jumlah aplikasi siap jual"
+    legend_price: "Harga bootcamp"
+    hand: ["Beli di Desember:", "lebih murah, dan dapat", "6 aplikasi baru sampai Juni"]
+    cta: "Daftar selagi Rp 1,5 juta"
   fit:
     eyebrow: "Untuk siapa"
-    title: "Cocok untuk kamu yang punya ide, bukan yang ingin jadi programmer"
+    title: "Cocok buat kamu yang kreatif dan suka jualan"
     good_title: "Cocok kalau kamu"
     good:
       - "Karyawan kantoran atau digital entrepreneur yang ingin punya penghasilan tambahan dari produk sendiri"
@@ -52,14 +61,6 @@ id:
     bad:
       - "Mencari cara cepat kaya tanpa kerja. Aplikasi tetap perlu dijual dan dirawat."
       - "Developer yang mencari tutorial teknis agen AI"
-  get:
-    eyebrow: "Cara mendapatkannya"
-    title: "Tiga langkah, kurang dari satu menit"
-    steps:
-      - { icon: spark, title: "1. Kirim “HEMAT”", text: "Klik tombol WhatsApp. Pesannya sudah terisi, tinggal kirim." }
-      - { icon: chat, title: "2. Terima PDF-nya", text: "PDF tiga kasus dikirim ke WhatsApp kamu." }
-      - { icon: users, title: "3. Tes satu kasus minggu ini", text: "Pilih satu kasus, lalu tanyakan ke 10 calon pembeli berapa yang mereka bayar sekarang." }
-    cta: "Kirim “HEMAT” via WhatsApp"
   monday:
     eyebrow: "Langkah berikutnya (berbayar)"
     title: "PDF-nya menunjukkan peluangnya, bootcamp memberimu aplikasinya"
@@ -69,7 +70,7 @@ id:
       - { icon: store, title: "Boleh di-white-label", text: "Pasang nama, logo, dan harga milikmu, lalu jual ke usaha di sekitarmu. Pembayaran lewat QRIS sudah tersambung." }
       - { icon: shield, title: "Upgrade 1 bulan untuk menjual", text: "Bootcamp untuk membuat, upgrade untuk menjual. Tambah Rp 3,2 juta untuk satu bulan penuh product setup dan marketing." }
   why:
-    eyebrow: "Kenapa sekarang"
+    eyebrow: "Memang AI bisa diandalkan?"
     title: "Di Google, tiga dari empat baris kode baru sekarang ditulis AI"
     intro: "Porsi kode baru di Google yang dihasilkan AI, lalu ditinjau dan disetujui insinyur."
     axis: ["Okt 2024", "Apr 2025", "Okt 2025", "Apr 2026"]
@@ -118,37 +119,37 @@ id:
         url: "https://claude.com/blog/building-companies-with-claude-code"
     lesson: "Kalau mereka yang bukan programmer bisa sejauh ini dari nol, kamu yang mulai dari tiga aplikasi siap pakai bisa lebih cepat."
   agenda:
-    eyebrow: "Satu hari, tiga aplikasi"
-    title: "Dari repo siap pakai sampai aplikasi yang online atas merekmu, dengan pengaman yang kamu pahami"
+    eyebrow: "Setiap peserta buat 1 web personal & 1 aplikasi web"
+    title: "Dari folder kosong sampai aplikasi web yang online, dengan pengaman yang kamu pahami"
     sessions:
       - when: "Pagi"
         icon: terminal
-        title: "Setup & mengenal tiga repo"
-        items: ["Pasang Claude Code, buka folder proyek, belajar mode Plan", "Menjalankan asisten pajak, payroll & BPJS, dan halaman pesan langsung di laptopmu", "Membaca isi repo bersama agen: apa yang ada, dan di mana mengubahnya"]
+        title: "Setup & web personal pertamamu"
+        items: ["Pasang Claude Code, buka folder proyek, belajar mode Plan", "Membuat web personal dari nol bersama agen: profil, portofolio, dan kontak", "Online dengan link sendiri sebelum makan siang"]
       - when: "Siang"
         icon: spark
-        title: "White-label untuk pembeli pertamamu"
-        items: ["Pilih satu aplikasi dan satu calon pembeli", "Ganti nama, logo, harga, dan fitur bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Online dengan link sendiri, siap dicoba calon pembeli"]
+        title: "Aplikasi web dari nol"
+        items: ["Pilih satu masalah dan satu calon pengguna", "Merancang dan membangun fiturnya bersama agen, selangkah demi selangkah", "Database dan login dengan Supabase", "Online, siap dicoba calon pengguna"]
       - when: "Sore"
         icon: chart
         title: "QRIS & observability"
         items: ["Menyambungkan pembayaran lewat QRIS", "Memantau aplikasi: error, pemakaian, dan kesehatannya", "Exploratory bug hunting"]
-      - when: "Malam"
+      - when: "Magrib"
         icon: shield
         title: "Maintenance & scale-up"
-        items: ["Teknis: regression test, backup, keamanan, dan performa saat pengguna bertambah", "Memasang aplikasi yang sama untuk pembeli berikutnya"]
-    note: "Bootcamp berlangsung sampai pukul 19.00. Usulan agenda, bisa disesuaikan dengan peserta. Marketing dan product setup dibahas penuh di upgrade 1 bulan."
+        items: ["Teknis: regression test, backup, keamanan, dan performa saat pengguna bertambah", "Kenapa setelah ini tiga repo siap jual jadi mudah kamu sesuaikan: caranya sama dengan yang baru kamu kerjakan"]
+    note: "Bootcamp berakhir pukul 18.00. Usulan agenda, bisa disesuaikan dengan peserta. Karena kamu sudah membangun aplikasi sendiri dari nol, menyesuaikan tiga repo siap jual akan terasa mudah. Marketing dan product setup dibahas penuh di upgrade 1 bulan."
   takeaway:
     eyebrow: "Yang kamu bawa pulang"
     title: "Bukan sertifikat, tapi tiga produk yang siap kamu jual"
     items:
       - "Akses ke 3 repo privat: asisten pajak, payroll & BPJS, dan halaman pesan langsung, senilai lebih dari Rp 34 juta kalau dipesan ke vendor."
       - "Hak white-label: jual dengan nama, logo, dan harga milikmu."
-      - "Satu aplikasi yang sudah kamu sesuaikan dan online, lengkap dengan database, login, dan QRIS."
+      - "Satu web personal dan satu aplikasi web buatanmu sendiri dari nol, sudah online, lengkap dengan database, login, dan QRIS."
       - "Observability, supaya kamu langsung tahu kalau ada yang error."
-      - "Kemampuan mengubah dan menambah fitur sendiri dengan agen AI, tanpa menunggu atau membayar programmer."
+      - "Kemampuan membangun, mengubah, dan menambah fitur sendiri dengan agen AI, termasuk menyesuaikan tiga repo siap jual, tanpa menunggu atau membayar programmer."
     who_title: "Untuk siapa"
-    who: "Karyawan kantoran dan digital entrepreneur yang ingin punya produk untuk dijual ke UMKM tanpa membayar programmer. Tidak perlu bisa coding."
+    who: "Karyawan kantoran dan digital entrepreneur yang ingin membuat mesin uang dari produk aplikasi web sendiri, baik yang dijual ke UMKM maupun ke individu. Tidak perlu bisa coding."
     bring_title: "Yang perlu disiapkan"
     bring: "Laptop, koneksi internet, dan akun GitHub. Belum tahu mau mulai dari aplikasi yang mana? Ambil dulu PDF gratisnya lewat WhatsApp. Panduan persiapan dikirim sebelum hari H."
   price:
@@ -192,33 +193,42 @@ en:
   hero:
     badge: "One-day bootcamp “AI-Era Web Development”"
     title_html: 'A big opportunity: sell digital solutions to businesses. We provide software worth Rp&nbsp;34M+, <span class="cc-grad">you only pay Rp&nbsp;1.5&nbsp;million for the bootcamp</span>'
-    lead: "Businesses pay millions of rupiah for tax, payroll, BPJS and promotion. With our software, you can give them a better and cheaper solution. They save millions, and you earn hundreds of thousands to millions of rupiah every month. This isn't affiliate marketing or reselling. We teach you everything from A to Z. You set your own price and keep 100% of the profit."
+    lead: "Businesses pay millions of rupiah for tax, payroll, BPJS and promotion. With our software, you can give them a better and cheaper solution. They save millions, and you earn hundreds of thousands to millions of rupiah every month. This isn't affiliate marketing or reselling. We guide you through running and modifying the apps from A to Z. They're fully yours. You set your own price and keep 100% of the profit."
     lead2: "More interested in building apps for individuals and taking QRIS payments? We teach that too at the “AI-Era Web Development” bootcamp. Need help setting up your product marketing? Add one month of mentoring."
     cta_primary: "Free PDF: Three Money-Making Apps Worth Rp 34M+"
     cta_secondary: "Join the Bootcamp"
-    small: "Free. The PDF (in Indonesian) is sent on WhatsApp. No coding needed."
+    small: "Free. The PDF (in Indonesian) is sent on WhatsApp."
+    small2: "This bootcamp is about using AI, so no coding needed."
     img_alt: "From a layered org chart to one person leading three agents: documents, data and checks"
     chip: "No coding needed"
-  freebie_url: "https://wa.me/6289678601060?text=SAVE%20-%20I%20want%20the%20PDF%20on%20Rp%203%20million%20a%20month%20from%20compulsory%20business%20costs"
-  problem:
-    eyebrow: "The problem"
-    title: "You want a product of your own, but the two usual routes both cost too much"
-    items:
-      - { icon: briefcase, title: "Paying a programmer or vendor", text: "Rp 4.9 million to Rp 50 million for one app, before you know whether anyone will pay for it. Every revision is billed again." }
-      - { icon: clock, title: "Learning to code yourself", text: "Months of tutorials squeezed around office hours. Often the motivation runs out before the app is done." }
-      - { icon: chart, title: "Same result", text: "The idea stays in your phone's notes, and no money comes in. Yet businesses near you pay a lot every month for problems a simple web app can solve." }
+  freebie_url: "https://wa.me/6289678601060?text=HEMAT%20-%20I%20want%20the%20Three%20Money-Making%20Apps%20PDF"
   freebie:
     eyebrow: "What's in the free PDF"
-    title: "Rp 3 million a month from costs Indonesian small businesses can't avoid"
+    title: "Businesses pay a lot every month. You can be the solution."
+    sub: "Three costs small businesses can't avoid, adding up to Rp 3 million a month. In each case, you show up with a cheaper app."
+    now_label: "What they pay today"
+    you_label: "Your offer"
     items:
-      - { title: "Small-business tax", text: "The 0.5% final income tax must be paid every month through Coretax. Many businesses pay a bookkeeping service Rp 500,000–3,000,000 a month for it. Your offer: a tax assistant at Rp 99,000 a month." }
-      - { title: "Payroll, BPJS & attendance", text: "BPJS contributions are due before the 15th, and payroll software charges per employee. Your offer: Rp 99,000 a month flat for up to 20 employees, attendance included." }
-      - { title: "Food-delivery app commissions", text: "Cafés and food stalls lose 20–30% of every order, even from regulars. Your offer: a direct-order page at Rp 149,000 a month, no commission." }
-      - { title: "Today's solution vs your offer", text: "For each case: what the current solutions cost, your price, and a savings calculation you can show a potential buyer." }
-      - { title: "How to sell it, and the guardrails", text: "What the first version includes, a path to revenue, a test to run this week, guardrails, and a source for every number." }
+      - { icon: briefcase, title: "Small-business tax", pain: "The 0.5% final income tax must be paid every month through Coretax.", now: "Rp 500K–3M/mo", now_note: "bookkeeping service", offer: "Rp 99K/mo", offer_note: "tax assistant" }
+      - { icon: users, title: "Payroll, BPJS & attendance", pain: "BPJS contributions are due before the 15th, and payroll software charges per employee.", now: "Billed per employee", now_note: "payroll software", offer: "Rp 99K/mo", offer_note: "flat up to 20 employees, attendance included" }
+      - { icon: store, title: "Delivery-app commissions", pain: "Cafés and food stalls lose a commission on every order, even from regulars.", now: "20–30% per order", now_note: "app commission", offer: "Rp 149K/mo", offer_note: "direct-order page, no commission" }
+    cta: "Get the free PDF"
+    cta_note: "Sent from the bootcamp instructor's WhatsApp."
+  roadmap:
+    eyebrow: "Always growing"
+    title: "New apps every month. The bootcamp price rises with them."
+    text: "These three apps are just the start. We keep releasing ready-to-sell apps every month, and bootcamp participants get access to their repos. As the library grows, the bootcamp will cost more than Rp 1.5 million. That's why now is the best time to join, while it's still cheap."
+    months: ["Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]
+    apps_label: "apps"
+    now_label: "Rp 1.5M · now"
+    later_label: "> Rp 1.5M"
+    legend_apps: "Ready-to-sell apps"
+    legend_price: "Bootcamp price"
+    hand: ["Buy in December:", "pay less, and get", "6 new apps through June"]
+    cta: "Register while it's Rp 1.5M"
   fit:
     eyebrow: "Who it's for"
-    title: "For people with ideas, not people who want to become programmers"
+    title: "For creative people who love to sell"
     good_title: "A good fit if you"
     good:
       - "Are an office worker or digital entrepreneur who wants extra income from your own product"
@@ -228,14 +238,6 @@ en:
     bad:
       - "Want to get rich quick without work. An app still has to be sold and maintained."
       - "Are a developer looking for a technical AI-agent tutorial"
-  get:
-    eyebrow: "How to get it"
-    title: "Three steps, under a minute"
-    steps:
-      - { icon: spark, title: "1. Send “SAVE”", text: "Tap the WhatsApp button. The message is filled in, just send it." }
-      - { icon: chat, title: "2. Get the PDF", text: "The three-case PDF arrives on your WhatsApp." }
-      - { icon: users, title: "3. Test one case this week", text: "Pick one case and ask 10 potential buyers what they pay today." }
-    cta: "Send “SAVE” on WhatsApp"
   monday:
     eyebrow: "Next step (paid)"
     title: "The PDF shows you the opportunity, the bootcamp gives you the apps"
@@ -245,7 +247,7 @@ en:
       - { icon: store, title: "White-label allowed", text: "Put on your own name, logo and price, then sell to businesses near you. QRIS payments are already connected." }
       - { icon: shield, title: "A one-month upgrade to sell", text: "The bootcamp is for building, the upgrade is for selling. Add Rp 3.2 million for a full month of product setup and marketing." }
   why:
-    eyebrow: "Why now"
+    eyebrow: "Can AI really be relied on?"
     title: "At Google, three in four new lines of code are now written by AI"
     intro: "The share of new code at Google generated by AI, then reviewed and approved by engineers."
     axis: ["Oct 2024", "Apr 2025", "Oct 2025", "Apr 2026"]
@@ -294,37 +296,37 @@ en:
         url: "https://claude.com/blog/building-companies-with-claude-code"
     lesson: "If people who aren't programmers can get this far from scratch, you can move faster starting from three ready-made apps."
   agenda:
-    eyebrow: "One day, three apps"
-    title: "From ready-made repos to an app online under your brand, with safeguards you understand"
+    eyebrow: "Every participant builds 1 personal website & 1 web app"
+    title: "From an empty folder to a web app online, with safeguards you understand"
     sessions:
       - when: "Morning"
         icon: terminal
-        title: "Setup & getting to know the three repos"
-        items: ["Install Claude Code, open a project folder, learn Plan mode", "Run the tax assistant, payroll & BPJS, and direct-order page on your laptop", "Read the repos with the agent: what's there, and where to change it"]
+        title: "Setup & your first personal website"
+        items: ["Install Claude Code, open a project folder, learn Plan mode", "Build a personal website from scratch with the agent: profile, portfolio and contact", "Online with your own link before lunch"]
       - when: "Midday"
         icon: spark
-        title: "White-label for your first buyer"
-        items: ["Pick one app and one potential buyer", "Change the name, logo, prices and features with the agent, step by step", "Database and login with Supabase", "Online with your own link, ready for a potential buyer to try"]
+        title: "A web app from scratch"
+        items: ["Pick one problem and one potential user", "Design and build its features with the agent, step by step", "Database and login with Supabase", "Online, ready for a potential user to try"]
       - when: "Afternoon"
         icon: chart
         title: "QRIS & observability"
         items: ["Connecting payments via QRIS", "Monitoring the app: errors, usage and health", "Exploratory bug hunting"]
-      - when: "Evening"
+      - when: "Sunset"
         icon: shield
         title: "Maintenance & scale-up"
-        items: ["Technical: regression tests, backups, security, and performance as users grow", "Setting up the same app for your next buyer"]
-    note: "The bootcamp runs until 7 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian. Marketing and product setup are covered in full in the one-month upgrade."
+        items: ["Technical: regression tests, backups, security, and performance as users grow", "Why the three ready-to-sell repos become easy to customise afterwards: it's the same work you just did"]
+    note: "The bootcamp ends at 6 pm. Proposed agenda, adjustable to the participants. Sessions are in Indonesian. Once you've built your own app from scratch, customising the three ready-to-sell repos comes easily. Marketing and product setup are covered in full in the one-month upgrade."
   takeaway:
     eyebrow: "What you take home"
     title: "Not a certificate, but three products ready to sell"
     items:
       - "Access to 3 private repos: a tax assistant, payroll & BPJS, and a direct-order page, worth more than Rp 34 million if ordered from a vendor."
       - "White-label rights: sell under your own name, logo and price."
-      - "One app you've customised and put online, with a database, login and QRIS."
+      - "A personal website and a web app you built yourself from scratch, online, with a database, login and QRIS."
       - "Observability, so you know right away when something breaks."
-      - "The ability to change and add features yourself with an AI agent, without waiting for or paying a programmer."
+      - "The ability to build, change and add features yourself with an AI agent, including customising the three ready-to-sell repos, without waiting for or paying a programmer."
     who_title: "Who it's for"
-    who: "Office workers and digital entrepreneurs who want a product to sell to small businesses without paying a programmer. No coding needed."
+    who: "Office workers and digital entrepreneurs who want their own web-app product as a money machine, sold to small businesses or to individuals. No coding needed."
     bring_title: "What to bring"
     bring: "A laptop, an internet connection, and a GitHub account. Not sure which app to start with? Get the free PDF on WhatsApp first. A preparation guide is sent before the day."
   price:
